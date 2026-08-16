@@ -1,0 +1,10 @@
+{
+  "case_dir": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/injection_freeze_corrected_dt5e10",
+  "frames": 21,
+  "last_timestep": 2000000,
+  "bed_particle_count": 10000,
+  "changed_bed_particle_count": 0,
+  "maximum_bed_displacement_m": 0.0,
+  "maximum_bed_speed_m_s": 0.0,
+  "exact_bed_immutability_passed": true
+}

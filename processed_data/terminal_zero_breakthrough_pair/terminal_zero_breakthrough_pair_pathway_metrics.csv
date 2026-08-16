@@ -1,0 +1,9 @@
+case,metric,metric_label,deep_threshold_m,deep_particle_count,shallow_particle_count,deep_median,shallow_median,deep_to_shallow_median_ratio
+"$d_f/d_p=0.0225$, $u_g=1.5$ m/s",sampled_tortuosity,Tortuosity,0.015,242,2758,1.1540534785907823,1.2958446748743233,0.8905800988090702
+"$d_f/d_p=0.0225$, $u_g=1.5$ m/s",sampled_backtracking_fraction,Backtracking,0.015,242,2758,0.0010575831108783,0.00743015751531545,0.1423365667145483
+"$d_f/d_p=0.0225$, $u_g=1.5$ m/s",sampled_transverse_to_axial_path,Transverse/axial path,0.015,242,2758,0.43378382118671754,0.6606869906611381,0.6565647989415344
+"$d_f/d_p=0.0225$, $u_g=1.5$ m/s",sampled_bed_proximity_fraction,Bed proximity,0.015,242,2758,0.14,0.2765957446808511,0.5061538461538462
+"$d_f/d_p=0.025$, $u_g=1.0$ m/s",sampled_tortuosity,Tortuosity,0.015,55,2945,1.113367624535834,1.3116885672764795,0.84880485529242
+"$d_f/d_p=0.025$, $u_g=1.0$ m/s",sampled_backtracking_fraction,Backtracking,0.015,55,2945,0.0006635158171962,0.0102730948266596,0.06458772438022445
+"$d_f/d_p=0.025$, $u_g=1.0$ m/s",sampled_transverse_to_axial_path,Transverse/axial path,0.015,55,2945,0.3459954175625379,0.664373664731729,0.5207843656810949
+"$d_f/d_p=0.025$, $u_g=1.0$ m/s",sampled_bed_proximity_fraction,Bed proximity,0.015,55,2945,0.1136363636363636,0.2857142857142857,0.39772727272727265

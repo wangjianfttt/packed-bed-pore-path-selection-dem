@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "purpose": "Tested R environment for Paper 1 formal analysis and figure generation",
+  "tested_r_version": "4.6.1",
+  "required_capabilities": [
+    "cairo"
+  ],
+  "packages": {
+    "dplyr": "1.2.1",
+    "ggplot2": "4.0.3",
+    "jsonlite": "2.0.0",
+    "patchwork": "1.3.2",
+    "png": "0.1.9",
+    "ragg": "1.5.2",
+    "scales": "1.4.0",
+    "systemfonts": "1.3.2",
+    "svglite": "2.2.2"
+  },
+  "version_policy": {
+    "default": "require every package and required R capability",
+    "strict": "require the exact tested R and package versions for hash-level figure reproduction"
+  }
+}

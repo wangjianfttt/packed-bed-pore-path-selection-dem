@@ -1,0 +1,197 @@
+{
+  "loading_definition": "Phi_inventory(t)=N_in_domain(t)*(df/dp)^3/N_b; Phi_intended=N_intended*(df/dp)^3/N_b; centre-based in-bed inventory uses N_in_bed(t) in the same expression.",
+  "bed_particle_count": 10000,
+  "scope": "Time-resolved numerical-CT geometry. Running trajectories are intermediate states; hydraulic resistance is porosity-derived. Pooled time points are not independent replicates, so rank correlations are descriptive and no significance test is used.",
+  "source_artifacts": [
+    {
+      "label": "df/dp=0.10; N=3000",
+      "expected_final_step": 15125000,
+      "source_series_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p1_n3000/ct_time_evolution.csv",
+      "source_series_sha256": "bf0ac3b8c20e7249433920441725bc7a3d8a6ed577fdf1e236b1facd35f24612",
+      "source_summary_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p1_n3000/ct_time_evolution_summary.json",
+      "source_summary_sha256": "9cbdf576f42d2840d7000c105e0510b63af10093e0ff63e917a04946f445b76f"
+    },
+    {
+      "label": "df/dp=0.10; N=30000",
+      "expected_final_step": 25125000,
+      "source_series_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p1_n30000/ct_time_evolution.csv",
+      "source_series_sha256": "b3d2d7d90097b727e3601a96d6d64d32942e4f50538a8b906da778840b94837d",
+      "source_summary_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p1_n30000/ct_time_evolution_summary.json",
+      "source_summary_sha256": "1c9f4fcf000bd2d58e9d3442dda85ad0cdc89c3c10cb4188af8ad92ac6a82afe"
+    },
+    {
+      "label": "df/dp=0.20; N=10000",
+      "expected_final_step": 10062500,
+      "source_series_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p2_n10000/ct_time_evolution.csv",
+      "source_series_sha256": "09609deab2f85993c54fd738e246e24a63ec38b5b67235fc008c6dc38235de13",
+      "source_summary_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p2_n10000/ct_time_evolution_summary.json",
+      "source_summary_sha256": "e59d9fe1b7fc7fb1b0350b8374b4cb0cf12ca0c7b86ce31b95e2396ba33dab00"
+    },
+    {
+      "label": "df/dp=0.20; N=3000",
+      "expected_final_step": 7562500,
+      "source_series_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p2_n3000/ct_time_evolution.csv",
+      "source_series_sha256": "3d00d06e76211a3581d17e597f4f34b6a3d3a4d0b2404b17e65d5158ee9c0079",
+      "source_summary_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p2_n3000/ct_time_evolution_summary.json",
+      "source_summary_sha256": "8b157a7dcf7637135837734add607118241537bd9cb0cc985e60497093c7b19a"
+    },
+    {
+      "label": "df/dp=0.20; N=30000",
+      "expected_final_step": 12562500,
+      "source_series_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p2_n30000/ct_time_evolution.csv",
+      "source_series_sha256": "8683dbff94c4c4f010a727cd133ca37ecda5cf9aebd36c5f1c785502325f3cb9",
+      "source_summary_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging_time_evolution/df0p2_n30000/ct_time_evolution_summary.json",
+      "source_summary_sha256": "a707416728f2cb9b5bad6aba5139d5c6f748f4fef343fd0a822693b078cca17a"
+    },
+    {
+      "label": "df/dp=0.20; N=375",
+      "expected_final_step": 7562500,
+      "source_series_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/ct_time_evolution_df0p2_n375_equal_volume_complete/ct_time_evolution.csv",
+      "source_series_sha256": "c0c42aa6be983aaabfc842c448be79c93fdcfeddec9d16e2168aeac7d4670c6e",
+      "source_summary_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/ct_time_evolution_df0p2_n375_equal_volume_complete/ct_time_evolution_summary.json",
+      "source_summary_sha256": "225944687bf077451f2f706603430c6ec1ce334974c41decba05cdc85cdd57d7"
+    }
+  ],
+  "final_states": [
+    {
+      "label": "df/dp=0.10; N=3000",
+      "df_over_dp": 0.1,
+      "intended_count": 3000,
+      "bed_particle_count": 10000,
+      "trajectory_status": "complete",
+      "time_s": 0.0605,
+      "fine_particles_in_frame": 3000,
+      "fine_centres_upstream": 1064,
+      "fine_centres_in_packed_section": 1936,
+      "intended_fine_to_bed_solid_volume_ratio": 0.0003000000000000001,
+      "observed_inventory_to_bed_solid_volume_ratio": 0.0003000000000000001,
+      "in_bed_centres_to_bed_solid_volume_ratio": 0.00019360000000000004,
+      "upstream_fraction": 0.3546666666666667,
+      "centre_based_bed_entry_fraction": 0.6453333333333333,
+      "mean_local_porosity_loss": 0.0002748803058142,
+      "max_local_porosity_loss": 0.0093233507557564,
+      "localization_factor": 33.91785645806993,
+      "connectivity_loss": 0.0003042626581899,
+      "kozeny_carman_resistance_increase": 0.0012878488860406
+    },
+    {
+      "label": "df/dp=0.10; N=30000",
+      "df_over_dp": 0.1,
+      "intended_count": 30000,
+      "bed_particle_count": 10000,
+      "trajectory_status": "complete",
+      "time_s": 0.1005,
+      "fine_particles_in_frame": 30000,
+      "fine_centres_upstream": 15384,
+      "fine_centres_in_packed_section": 14616,
+      "intended_fine_to_bed_solid_volume_ratio": 0.0030000000000000005,
+      "observed_inventory_to_bed_solid_volume_ratio": 0.0030000000000000005,
+      "in_bed_centres_to_bed_solid_volume_ratio": 0.0014616000000000004,
+      "upstream_fraction": 0.5128,
+      "centre_based_bed_entry_fraction": 0.4872,
+      "mean_local_porosity_loss": 0.0019459762174774,
+      "max_local_porosity_loss": 0.0535522443832033,
+      "localization_factor": 27.51947526502864,
+      "connectivity_loss": 0.0022569941966958,
+      "kozeny_carman_resistance_increase": 0.0090852088259374
+    },
+    {
+      "label": "df/dp=0.20; N=10000",
+      "df_over_dp": 0.2,
+      "intended_count": 10000,
+      "bed_particle_count": 10000,
+      "trajectory_status": "complete",
+      "time_s": 0.0805,
+      "fine_particles_in_frame": 10000,
+      "fine_centres_upstream": 9167,
+      "fine_centres_in_packed_section": 833,
+      "intended_fine_to_bed_solid_volume_ratio": 0.008000000000000002,
+      "observed_inventory_to_bed_solid_volume_ratio": 0.008000000000000002,
+      "in_bed_centres_to_bed_solid_volume_ratio": 0.0006664000000000002,
+      "upstream_fraction": 0.9167,
+      "centre_based_bed_entry_fraction": 0.0833,
+      "mean_local_porosity_loss": 0.0007587542078202,
+      "max_local_porosity_loss": 0.056614759647935,
+      "localization_factor": 74.61541440485935,
+      "connectivity_loss": 0.000994896156794,
+      "kozeny_carman_resistance_increase": 0.0032423677535378
+    },
+    {
+      "label": "df/dp=0.20; N=3000",
+      "df_over_dp": 0.2,
+      "intended_count": 3000,
+      "bed_particle_count": 10000,
+      "trajectory_status": "complete",
+      "time_s": 0.0605,
+      "fine_particles_in_frame": 3000,
+      "fine_centres_upstream": 2659,
+      "fine_centres_in_packed_section": 341,
+      "intended_fine_to_bed_solid_volume_ratio": 0.0024000000000000007,
+      "observed_inventory_to_bed_solid_volume_ratio": 0.0024000000000000007,
+      "in_bed_centres_to_bed_solid_volume_ratio": 0.00027280000000000007,
+      "upstream_fraction": 0.8863333333333333,
+      "centre_based_bed_entry_fraction": 0.11366666666666667,
+      "mean_local_porosity_loss": 0.0003187874861232,
+      "max_local_porosity_loss": 0.0232092078537576,
+      "localization_factor": 72.80463902773168,
+      "connectivity_loss": 0.0004130630054544,
+      "kozeny_carman_resistance_increase": 0.0013909692257929
+    },
+    {
+      "label": "df/dp=0.20; N=30000",
+      "df_over_dp": 0.2,
+      "intended_count": 30000,
+      "bed_particle_count": 10000,
+      "trajectory_status": "complete",
+      "time_s": 0.1005,
+      "fine_particles_in_frame": 30000,
+      "fine_centres_upstream": 28138,
+      "fine_centres_in_packed_section": 1862,
+      "intended_fine_to_bed_solid_volume_ratio": 0.024000000000000004,
+      "observed_inventory_to_bed_solid_volume_ratio": 0.024000000000000004,
+      "in_bed_centres_to_bed_solid_volume_ratio": 0.0014896000000000004,
+      "upstream_fraction": 0.9379333333333333,
+      "centre_based_bed_entry_fraction": 0.062066666666666666,
+      "mean_local_porosity_loss": 0.0016887954295051,
+      "max_local_porosity_loss": 0.1326878808395397,
+      "localization_factor": 78.5695404673281,
+      "connectivity_loss": 0.0022351710748847,
+      "kozeny_carman_resistance_increase": 0.0076502372902145
+    },
+    {
+      "label": "df/dp=0.20; N=375",
+      "df_over_dp": 0.2,
+      "intended_count": 375,
+      "bed_particle_count": 10000,
+      "trajectory_status": "complete",
+      "time_s": 0.0605,
+      "fine_particles_in_frame": 375,
+      "fine_centres_upstream": 297,
+      "fine_centres_in_packed_section": 78,
+      "intended_fine_to_bed_solid_volume_ratio": 0.0003000000000000001,
+      "observed_inventory_to_bed_solid_volume_ratio": 0.0003000000000000001,
+      "in_bed_centres_to_bed_solid_volume_ratio": 6.240000000000001e-05,
+      "upstream_fraction": 0.792,
+      "centre_based_bed_entry_fraction": 0.208,
+      "mean_local_porosity_loss": 6.943835482729982e-05,
+      "max_local_porosity_loss": 0.0063524685879769,
+      "localization_factor": 91.48356990565414,
+      "connectivity_loss": 9.034001789914094e-05,
+      "kozeny_carman_resistance_increase": 0.0002882342257271
+    }
+  ],
+  "associations": {
+    "observed_inventory_ratio_vs_mean_porosity_loss": {
+      "n": 30,
+      "rho": 0.4793805199522813
+    },
+    "mean_porosity_loss_vs_connectivity_loss": {
+      "n": 23,
+      "rho": 0.9990118577075099
+    },
+    "mean_porosity_loss_vs_resistance_increase": {
+      "n": 23,
+      "rho": 0.9901185770750988
+    }
+  }
+}

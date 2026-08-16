@@ -1,0 +1,35 @@
+{
+  "status": "complete",
+  "interpretation_scope": "Finite-sample uncertainty conditional on particles already collected; uncollected particles are not imputed.",
+  "crossed_particles": 2833,
+  "outside_50mm_particles": 0,
+  "resamples": 2000,
+  "seed": 20260715,
+  "intervals": {
+    "mean_radius_mm": {
+      "median": 17.1381927285563,
+      "ci95_lower": 16.810757147899754,
+      "ci95_upper": 17.48678521002471
+    },
+    "r50_mm": {
+      "median": 17.5,
+      "ci95_lower": 17.5,
+      "ci95_upper": 17.5
+    },
+    "r90_mm": {
+      "median": 32.5,
+      "ci95_lower": 32.5,
+      "ci95_upper": 32.5
+    },
+    "total_variation_distance": {
+      "median": 0.15376188025800314,
+      "ci95_lower": 0.1364187417619424,
+      "ci95_upper": 0.1713669659103471
+    },
+    "wasserstein_distance_mm": {
+      "median": 3.226612403739823,
+      "ci95_lower": 2.8855428661471656,
+      "ci95_upper": 3.546517737264601
+    }
+  }
+}

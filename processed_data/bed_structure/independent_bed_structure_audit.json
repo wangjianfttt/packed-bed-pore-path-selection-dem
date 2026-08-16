@@ -1,0 +1,22 @@
+{
+  "bed_count": 3,
+  "coordinate_hashes_unique": true,
+  "macroscopic_structure_comparable": true,
+  "pore_network_comparable": true,
+  "packing_fraction_mean": 0.5935375019689507,
+  "packing_fraction_sd": 0.00019152174338560088,
+  "coordination_mean": 5.492066666666666,
+  "coordination_sd": 0.019205554752032828,
+  "coordination_definition": "centre distance <= 1.01 dp",
+  "contact_coordination_0pct_mean": 4.354466666666667,
+  "near_contact_coordination_5pct_mean": 6.862466666666667,
+  "widest_path_diameter_ratio_mean": 0.2589737322614309,
+  "widest_path_diameter_ratio_sd": 0.0013753613069869268,
+  "rdf_first_peak_r_over_dp_mean": 0.9875000000000002,
+  "rdf_first_peak_r_over_dp_sd": 1.3597399555105182e-16,
+  "fabric_anisotropy_mean": 0.012321610729086078,
+  "fabric_anisotropy_sd": 0.0007411457540302118,
+  "rdf_definition": "edge-safe reference particles; shell counts normalized by occupied-bed number density",
+  "fabric_definition": "unit branch-vector dyads for centre distance <= 1.01 dp",
+  "face_resolution": 30
+}

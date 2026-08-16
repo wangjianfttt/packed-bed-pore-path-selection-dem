@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "backend": "R_only",
+  "panel_count": 9,
+  "common_age_mechanism_panel_count": 3,
+  "common_age_mechanism_metrics": ["landmark_net_axial_displacement_m", "landmark_sampled_transverse_to_axial_path", "landmark_sampled_bed_proximity_fraction"],
+  "physical_size_mm": [183, 176],
+  "export_formats": ["pdf", "svg", "eps", "tiff", "png"],
+  "input_sha256": {
+    "finite_terms": {
+      "path": "PAPER_ROOT/results/production/model_form_physics/terminal_finite_re_terms.csv",
+      "sha256": "806e931b02833b87f20a81ca4a5e0c1ac85178ea70e3c5717ccb6f2dbc1ec032"
+    },
+    "vector_terms": {
+      "path": "PAPER_ROOT/results/production/model_form_physics/terminal_vector_stokes_terms.csv",
+      "sha256": "233394656d9a27de41555c12f1ff2cae04a199df77b4d25256a678fe8465657a"
+    },
+    "dynamic_motion": {
+      "path": "PAPER_ROOT/results/production/model_form_physics/terminal_dynamic_bed_motion.csv",
+      "sha256": "bc0300b25ecc9141c3d724a8aa84928925959f43f02918b934192b0edb92fe20"
+    },
+    "finite_paired": {
+      "path": "PAPER_ROOT/results/production/finite_re/finite_re_drag_paired_differences.csv",
+      "sha256": "0d7e2de55d68bcd38b77d2e833f5a525bc531ec65a6f5ed9608898d4e0acbf04"
+    },
+    "vector_paired": {
+      "path": "PAPER_ROOT/results/production/vector_stokes/vector_stokes_drag_paired_differences.csv",
+      "sha256": "55a7fed101ddcd4286981f19d125ecc93ba3eb10d6670017dbb2492b26e0c0ea"
+    },
+    "dynamic_paired": {
+      "path": "PAPER_ROOT/results/production/dynamic_bed/dynamic_bed_paired_differences.csv",
+      "sha256": "dacf4ce3bfd44d7bb445c7b400114e6464fc696eb8632a7ae2df491f0ac012d0"
+    },
+    "finite_landmark": {
+      "path": "PAPER_ROOT/results/production/finite_re/finite_re_landmark_mechanisms_summary.csv",
+      "sha256": "29d465a66929378bf002af6b6a61edc6dca676052d53951d7f430f952e058185"
+    },
+    "vector_landmark": {
+      "path": "PAPER_ROOT/results/production/vector_stokes/vector_stokes_landmark_mechanisms_summary.csv",
+      "sha256": "ddca732b217c23a5289d225502490e6610f028e5fe8e96b9b7d89c8951e26561"
+    },
+    "dynamic_landmark": {
+      "path": "PAPER_ROOT/results/production/dynamic_bed/dynamic_bed_landmark_mechanisms_summary.csv",
+      "sha256": "9c12e959f58214e5be9a76af9d70e78d78e9c5f856a2e14a59b160f79796f1b6"
+    }
+  },
+  "output_sha256": {
+    "pdf": "4bd7783112c03921c834bd695f62f285f1535bafa054fe4284a889dc9817d8df",
+    "svg": "692382c55af3e17d510b6010bcf912e9c121983d590b69bf4a0210cc98fa5946",
+    "eps": "3eccd91b56c4d23e06aac010cfbb77c688e5bbefcbb4b2260c11f65e068cc2a2",
+    "tiff": "fdd0c3d88f6d9cad456f29f4e1d982d6d1ed61c842a5adf191fe756ec001915e",
+    "png": "03a2127ef44d738a3b5a94600ae03b530769ba0855b99cca2c97efa280abec60"
+  },
+  "max_abs_delta_btc": 0.013333333333333332,
+  "max_abs_relative_rmst_change_point_estimate": 0.0042394099588795118,
+  "max_abs_relative_rmst_change_endpoint_bound": 0.004626699573267128,
+  "max_q95_bed_displacement_over_dp": 0.016441715438214353,
+  "max_bed_displacement_over_dp": 0.14646626765356521
+}

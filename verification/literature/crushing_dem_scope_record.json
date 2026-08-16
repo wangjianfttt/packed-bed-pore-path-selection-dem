@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "status": "complete_crushable_dem_scope_record",
+  "checked_on": "2026-08-12",
+  "citation_key": "Wang2026CrushingEvolution",
+  "title": "Crushing evolution in pebble bed based on a novel method: a crushable DEM study",
+  "journal": "Nuclear Science and Techniques",
+  "volume": "37",
+  "issue": "1",
+  "article_number": "1",
+  "year": 2026,
+  "doi": "10.1007/s41365-025-01806-0",
+  "official_page": "https://www.nst.sinap.ac.cn/article/id/10163",
+  "metadata_verification": {
+    "crossref_api": "https://api.crossref.org/works/10.1007%2Fs41365-025-01806-0",
+    "official_export_fields": "Nuclear Science and Techniques, 37(1), 2026, article/page 1",
+    "author_order": [
+      "Jian Wang",
+      "Ming-Zhun Lei",
+      "Ming-Zong Liu",
+      "Qi-Gang Wu",
+      "Zi-Cong Cai",
+      "Kai-Song Wang",
+      "Hai-Shun Deng"
+    ],
+    "crossref_published_online": "2025-12-05",
+    "bibliographic_year": 2026
+  },
+  "evidence_level": "official publisher full-text HTML and abstract",
+  "directly_supported_scope": [
+    "The study combines fractal theory and a Weibull strength distribution in a crushable DEM framework.",
+    "Crushing is detected from assigned tensile strength and maximum tensile stress, with lost mass replaced by mass-conserving sub-particles.",
+    "The uniaxial-compression calculation reports load-dependent crushing and an influence of particle arrangement on crushing occurrence.",
+    "Beyond a strain-dependent limit, the crushing-position distribution tends towards an isotropic distribution over the bed."
+  ],
+  "foundational_context": [
+    {
+      "citation_key": "Wang2021CrushableCeramicBed",
+      "title": "DEM simulation of mechanical behavior in one-dimensional compression of crushable ceramic pebble bed",
+      "journal": "Fusion Engineering and Design",
+      "volume": "168",
+      "article_number": "112606",
+      "year": 2021,
+      "doi": "10.1016/j.fusengdes.2021.112606",
+      "crossref_api": "https://api.crossref.org/works/10.1016%2Fj.fusengdes.2021.112606",
+      "local_publisher_pdf_sha256": "f864fd22242e74f7c48b1666d5815e04428154aff05629bbc87ab8838cac865b",
+      "direct_support": "For prescribed post-failure crushing ratios of 0--2%, the DEM calculation reports bed softening, lower stress at fixed strain and a lower average coordination number as the crushed-particle count increases.",
+      "limitation": "The failure event itself was not simulated; the work prescribed post-failure particles and therefore does not validate the present fine-particle first-passage response."
+    },
+    {
+      "citation_key": "Wang2023PebbleCrushingTheory",
+      "title": "Predicting the crushing behavior of pebbles: Theoretical model and experiment verification",
+      "journal": "Fusion Engineering and Design",
+      "volume": "194",
+      "article_number": "113929",
+      "year": 2023,
+      "doi": "10.1016/j.fusengdes.2023.113929",
+      "crossref_api": "https://api.crossref.org/works/10.1016%2Fj.fusengdes.2023.113929",
+      "local_publisher_pdf_sha256": "68bbe3ab6cac712cb521f68cb47422b3397c8094e95d749e633947506f7a3fb9",
+      "direct_support": "The fractal--Weibull model and impact tests relate crushing extent to the cumulative fragment-size distribution, size-dependent crushing strength and strength variability.",
+      "limitation": "The impact-test system and theoretical fragment distribution do not calibrate crushing properties or transport observables for Paper 1."
+    }
+  ],
+  "paper1_boundary": "Paper 1 uses unbreakable particles and therefore excludes fracture-generated fines and crushing-mediated structural evolution.",
+  "not_transferred_to_paper1": [
+    "No crushing strength, fragment-size law or fracture-event rate is calibrated for the Paper 1 particles.",
+    "The cited uniaxial-compression results do not validate Paper 1 fine-particle breakthrough or numerical-CT response."
+  ]
+}

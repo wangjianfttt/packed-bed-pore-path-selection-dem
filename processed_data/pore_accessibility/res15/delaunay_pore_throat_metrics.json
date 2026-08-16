@@ -1,0 +1,17 @@
+{
+  "bed_particles": 10000,
+  "delaunay_tetrahedra": 61307,
+  "interior_faces": 122447,
+  "bulk_faces": 89158,
+  "face_resolution": 15,
+  "bulk_throat_radius_quantiles_over_dp": {
+    "0.01": 0.0638795677914174,
+    "0.05": 0.06854246622741038,
+    "0.5": 0.13788751103715058,
+    "0.95": 0.23815762360211967,
+    "0.99": 0.34097441903200926
+  },
+  "widest_bulk_path_radius_over_dp": 0.12911191742722739,
+  "widest_bulk_path_diameter_ratio": 0.25822383485445477,
+  "method_boundary": "Delaunay-face geometric accessibility proxy; no flow, drag, contact residence time, or wall channels."
+}

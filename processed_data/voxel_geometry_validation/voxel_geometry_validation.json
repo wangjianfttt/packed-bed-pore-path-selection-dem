@@ -1,0 +1,27 @@
+{
+  "status": "analytic_voxel_geometry_validation_passed",
+  "all_predeclared_checks_passed": true,
+  "geometry_count": 2,
+  "voxel_sizes_um": [
+    200.0,
+    100.0,
+    50.0,
+    25.0
+  ],
+  "predeclared_absolute_relative_error_limits": {
+    "50um": 0.01,
+    "25um": 0.002
+  },
+  "checks": {
+    "max_error_at_50um_within_limit": true,
+    "max_error_at_25um_within_limit": true,
+    "absolute_error_decreases_from_100_to_25um": true
+  },
+  "geometry_convergence_checks": {
+    "overlapping_equal_spheres": true,
+    "single_sphere": true
+  },
+  "maximum_absolute_relative_error_at_50um": 0.008405719430249139,
+  "maximum_absolute_relative_error_at_25um": 0.0012437469911138238,
+  "scope": "Analytic verification of centre-sampled sphere volume and overlap union handling; not validation of experimental CT segmentation."
+}

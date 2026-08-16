@@ -1,0 +1,7 @@
+label,series_csv,summary_json,df_over_dp,intended_count,trajectory_status,expected_final_step
+df/dp=0.10; N=3000,analysis_results/geometric_clogging_time_evolution/df0p1_n3000/ct_time_evolution.csv,analysis_results/geometric_clogging_time_evolution/df0p1_n3000/ct_time_evolution_summary.json,0.10,3000,complete,15125000
+df/dp=0.10; N=30000,analysis_results/geometric_clogging_time_evolution/df0p1_n30000/ct_time_evolution.csv,analysis_results/geometric_clogging_time_evolution/df0p1_n30000/ct_time_evolution_summary.json,0.10,30000,complete,25125000
+df/dp=0.20; N=375,analysis_results/ct_time_evolution_df0p2_n375_equal_volume_complete/ct_time_evolution.csv,analysis_results/ct_time_evolution_df0p2_n375_equal_volume_complete/ct_time_evolution_summary.json,0.20,375,complete,7562500
+df/dp=0.20; N=3000,analysis_results/geometric_clogging_time_evolution/df0p2_n3000/ct_time_evolution.csv,analysis_results/geometric_clogging_time_evolution/df0p2_n3000/ct_time_evolution_summary.json,0.20,3000,complete,7562500
+df/dp=0.20; N=10000,analysis_results/geometric_clogging_time_evolution/df0p2_n10000/ct_time_evolution.csv,analysis_results/geometric_clogging_time_evolution/df0p2_n10000/ct_time_evolution_summary.json,0.20,10000,complete,10062500
+df/dp=0.20; N=30000,analysis_results/geometric_clogging_time_evolution/df0p2_n30000/ct_time_evolution.csv,analysis_results/geometric_clogging_time_evolution/df0p2_n30000/ct_time_evolution_summary.json,0.20,30000,complete,12562500

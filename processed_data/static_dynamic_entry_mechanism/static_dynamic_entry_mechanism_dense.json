@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "status": "complete",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:30:13.975826+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_mechanism_figures.R",
+    "bytes": 63555,
+    "sha256": "cc6f667df122b78988bec8ab966c676a2969ebcd8704515156dbb76f5801bf4e"
+  },
+  "panel_count": 4,
+  "bed_seeds": [
+    401,
+    501,
+    601
+  ],
+  "scope": "Three completed independent packed beds at equal supplied fine-solid volume. Static accessibility, realized entry and dynamic-path metrics are descriptive bed-level comparisons, not population uncertainty.",
+  "input_sha256": {
+    "equal_volume_independent_beds": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_beds_terminal/equal_volume_independent_beds.csv",
+      "bytes": 4929,
+      "sha256": "0d1715f57a4ea2e8b538ebcbeea3899fc1fa96d1774279e8c796fc2456fbeca0"
+    },
+    "static_geometry_transfer": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/static_geometry_transfer_df0p2/static_geometry_transfer_metrics.csv",
+      "bytes": 2940,
+      "sha256": "906dcbc74f82a6215efb50bbf4ecf17961732b887c76a22316992c23882f350e"
+    },
+    "cross_bed_entry_mechanisms": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/cross_bed_entry_mechanisms_df0p2/cross_bed_entry_mechanisms.csv",
+      "bytes": 1871,
+      "sha256": "619132a32860c03be34f3ed29a23829e4311f6893ffb49b746747d138c93d49b"
+    },
+    "independent_r_validation": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/validation_summary/completed_mechanisms_r_validation.json",
+      "bytes": 9506,
+      "sha256": "d2d7c3b773cd07be21073eebeb9c71a2d16b0728c6d7b2b1894e8db021d2836b"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/static_dynamic_entry_mechanism/static_dynamic_entry_mechanism_dense.pdf",
+      "bytes": 26534,
+      "sha256": "c9ab9845ee371fd0a87e9ea359d9bdf882e952d255004b5aa48de397f7e9e1f8"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/static_dynamic_entry_mechanism/static_dynamic_entry_mechanism_dense.eps",
+      "bytes": 81452,
+      "sha256": "5ed4fa210bbf5a394176119da96e46e3cfb80d740e08c3025f76f6fab89384f2"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/static_dynamic_entry_mechanism/static_dynamic_entry_mechanism_dense.tiff",
+      "bytes": 658630,
+      "sha256": "cbad411fdb08dfbeb6c5dc542b7a79c340225f32a72c372ee63c538d680da60c"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/static_dynamic_entry_mechanism/static_dynamic_entry_mechanism_dense.png",
+      "bytes": 245332,
+      "sha256": "f2cc88fd72e6d7da9f4d3af2a269fa3bb2de2dc222d416e4da9517c2725cee28"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/static_dynamic_entry_mechanism/static_dynamic_entry_mechanism_dense.svg",
+      "bytes": 56165,
+      "sha256": "9fe90ed3cd3804db58cca242d61892384477e87c9438248002abbad1fa75cd31"
+    }
+  }
+}

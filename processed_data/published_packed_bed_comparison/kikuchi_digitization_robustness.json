@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "status": "complete_conservative_digitization_robustness_bound",
+  "run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+  "point_count": 9,
+  "acceptance_limit_nrmse": 0.2,
+  "centre_value_rmse": 0.8692569044545541,
+  "centre_value_experimental_range": 3.6845102505694762,
+  "centre_value_nrmse": 0.23592196664948947,
+  "minimum_pointwise_rmse_within_digitization_boxes": 0.8343728561810633,
+  "maximum_possible_experimental_range_within_digitization_boxes": 3.775626423690205,
+  "conservative_nrmse_lower_bound": 0.22098925119969037,
+  "lower_bound_margin_above_acceptance_limit": 0.020989251199690362,
+  "amplitude_acceptance_impossible_within_digitization_boxes": true,
+  "bound_construction": "Each experimental ordinate is independently moved anywhere inside its declared digitization interval to minimize pointwise DEM error, while the normalization range is independently enlarged to the largest value permitted by all intervals. Combining these separately favourable choices gives a rigorous but deliberately non-tight lower bound on range-normalized RMSE.",
+  "interpretation_boundary": "The bound addresses marker-centre digitization resolution only. It does not represent experimental uncertainty, model-form uncertainty, independent-bed variability, or particles uncollected at the finite observation horizon.",
+  "inputs": {
+    "experiment": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/published_dispersion_benchmark_open_v5_clearance_corrected/kikuchi2015_digitized_profile.csv",
+      "sha256": "4dde00fb6d9acbec6573c38050b71b223181dac3e59069daa173fd2f87e60610"
+    },
+    "profile": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/published_dispersion_benchmark_kikuchi_rolling_v1/analysis_results_corrected_selected/radial_collection_profiles.csv",
+      "sha256": "25a8a0a2fc2f41e6bbe084a5d89d96ede604d627820060ddab36c460b2799c39"
+    },
+    "metrics": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/published_dispersion_benchmark_kikuchi_rolling_v1/analysis_results_corrected_selected/published_dispersion_validation_metrics.csv",
+      "sha256": "84ed73d308856d66f3feeb4121369107a1a6b4ab93249191f4366cde9e147571"
+    }
+  },
+  "point_table": {
+    "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/published_dispersion_benchmark_kikuchi_rolling_v1/analysis_results_corrected_selected/kikuchi_digitization_robustness.csv",
+    "rows": 9,
+    "sha256": "38ecff81dbf76e3d6f887441fb42474c34f59d0a5915fd80ec8b92d9850e5758"
+  }
+}

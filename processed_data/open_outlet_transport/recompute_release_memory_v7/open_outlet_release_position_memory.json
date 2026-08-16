@@ -1,0 +1,315 @@
+{
+  "schema_version": 7,
+  "status": "complete_first_saved_cross_section_memory",
+  "scope": "The 42 formal baseline first passages by 0.0400 s. First-state percentiles are defined separately within all 3,000 supplied particles of each crossing condition.",
+  "first_state_definition": "The first saved particle state, no later than 0.00081 s after insertion. It is the closest available release-position proxy, not the exact insertion coordinate.",
+  "formal_event_count": 42,
+  "formal_event_unique_particle_id_count": 42,
+  "condition_count": 7,
+  "source_particle_row_count": 21000,
+  "source_unique_particle_ids_across_conditions": 3000,
+  "first_observation_lag_upper_bound_s": 0.00081,
+  "source_first_observation_lag_unique_values_s": [
+    0.00081
+  ],
+  "event_first_observation_lag_unique_values_s": [
+    0.00081
+  ],
+  "all_source_and_event_particles_share_first_observation_lag_bound": true,
+  "first_observation_lag_interpretation": "All 21,000 supplied-particle rows and all 42 formal events share the same 0.00081 s upper-bound first-frame lag. Unequal first-observation age therefore cannot explain the comparison, although the first saved positions remain release-position proxies rather than exact insertion coordinates.",
+  "events_from_upper_z_quartile": 35,
+  "event_upper_z_quartile_fraction": 0.8333333333333334,
+  "reference_upper_z_quartile_fraction": 0.25,
+  "event_upper_z_quartile_enrichment": 3.3333333333333335,
+  "leave_one_condition_out_upper_z_quartile_enrichment_min": 2.888888888888889,
+  "leave_one_condition_out_upper_z_quartile_enrichment_max": 3.4146341463414633,
+  "top_lid_event_count": 30,
+  "top_lid_events_from_upper_z_quartile": 30,
+  "top_lid_first_saved_z_percentile_median": 0.9821666666666666,
+  "top_lid_first_saved_z_percentile_range": [
+    0.821,
+    0.9996666666666667
+  ],
+  "other_wall_event_count": 12,
+  "other_wall_events_from_upper_z_quartile": 5,
+  "other_wall_first_saved_z_percentile_median": 0.15866666666666668,
+  "top_minus_other_upper_quartile_fraction": 0.5833333333333333,
+  "leave_one_condition_out_top_minus_other_fraction_min": 0.5454545454545454,
+  "leave_one_condition_out_top_minus_other_fraction_max": 0.7,
+  "z_percentile_threshold_sensitivity": {
+    "thresholds": [
+      0.5,
+      0.6,
+      0.7,
+      0.75,
+      0.8,
+      0.9,
+      0.95
+    ],
+    "primary_inference_threshold": 0.75,
+    "secondary_thresholds_are_sensitivity_only": true,
+    "event_count_invariant_from_0p50_through_0p75": true,
+    "events_above_each_threshold_0p50_through_0p75": 35,
+    "events_above_0p80": 34,
+    "top_lid_events_above_0p80": 30,
+    "interpretation": "The upper-cross-section concentration is not created by the 0.75 cutoff: the same 35 of 42 events exceed every fixed threshold from 0.50 through 0.75, and 34 of 42 exceed 0.80, including all 30 top-lid events. Only the 0.75 upper-quartile row receives the finite-source tail calculation; the other rows are descriptive cutoff-sensitivity checks."
+  },
+  "top_lid_clearance_focusing": {
+    "top_lid_event_count": 30,
+    "events_moved_closer_to_top_lid": 28,
+    "events_moved_closer_fraction": 0.9333333333333333,
+    "first_saved_top_lid_clearance_median_over_dp": 0.7800125589,
+    "first_crossing_top_lid_clearance_median_over_dp": 0.14696255890000037,
+    "first_crossing_top_lid_clearance_quartiles_over_dp": [
+      0.09671255890000038,
+      0.24546255889999982
+    ],
+    "first_crossing_within_0p25dp_of_top_lid": 22,
+    "first_crossing_within_0p5dp_of_top_lid": 26,
+    "first_crossing_within_1dp_of_top_lid": 28,
+    "paired_clearance_contraction_median_over_dp": 0.6337499999999998,
+    "paired_clearance_contraction_quartiles_over_dp": [
+      0.46255000000000035,
+      1.0867499999999994
+    ],
+    "paired_clearance_fractional_reduction_median": 0.8084415522565809,
+    "conditions_with_top_lid_event": 5,
+    "conditions_with_majority_moving_closer": 5,
+    "leave_one_condition_out_moved_closer_fraction_range": [
+      0.92,
+      1.0
+    ],
+    "leave_one_condition_out_contraction_median_over_dp_range": [
+      0.6210999999999994,
+      0.6437499999999994
+    ],
+    "interpretation_boundary": "This paired saved-frame comparison directly supports cross-sectional focusing toward the lid between the first available post-insertion state and the first saved post-crossing state. The crossing-clearance counts and contraction quartiles show that the median result is not created by a few extreme trajectories. It does not reconstruct continuous wall following, force histories, or motion before the first frame."
+  },
+  "wall_identity_match_count": 32,
+  "wall_identity_match_fraction": 0.7619047619047619,
+  "expected_wall_identity_match_count": 11.568333333333335,
+  "expected_wall_identity_match_fraction": 0.275436507936508,
+  "wall_identity_match_enrichment": 2.7661720213225753,
+  "leave_one_condition_out_wall_identity_enrichment_min": 2.2771184101573283,
+  "leave_one_condition_out_wall_identity_enrichment_max": 2.8692879914984055,
+  "finite_source_randomization": {
+    "null_definition": "Within each crossing condition, fix the observed event count and endpoint-wall composition, then sample event identities uniformly without replacement from that condition's 3,000 supplied particles. Condition assignments are factorized only to define this finite-source reference.",
+    "upper_z_quartile": {
+      "observed_count": 35,
+      "null_expected_count": 10.499999999999996,
+      "exact_one_sided_tail_probability": 2.695995227050991e-15
+    },
+    "wall_identity_match": {
+      "observed_count": 32,
+      "null_expected_count": 11.568333333333337,
+      "exact_one_sided_tail_probability": 6.223741708987078e-11
+    },
+    "arbitrary_cross_condition_dependence_bounds": {
+      "null_definition": "Retain each condition's exact finite-source count distribution, but allow their joint dependence structure to be arbitrary. A linear program maximizes each observed-or-more tail over all joint distributions with those fixed marginals. This deliberately permits more dependence than the shared-seed design and does not rely on condition independence.",
+      "upper_z_quartile": {
+        "observed_count": 35,
+        "sharp_maximum_one_sided_tail_probability": 2.7775392910696253e-06,
+        "joint_state_count": 40500,
+        "independent_marginal_constraint_count": 43,
+        "maximum_equality_residual": 0.0,
+        "solver": "scipy.optimize.linprog(method='highs')",
+        "solver_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "factorized_reference_tail_probability": 2.695995227050991e-15
+      },
+      "wall_identity_match": {
+        "observed_count": 32,
+        "sharp_maximum_one_sided_tail_probability": 0.00044938351449128527,
+        "joint_state_count": 40500,
+        "independent_marginal_constraint_count": 43,
+        "maximum_equality_residual": 0.0,
+        "solver": "scipy.optimize.linprog(method='highs')",
+        "solver_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "factorized_reference_tail_probability": 6.223741708987078e-11
+      },
+      "interpretation_boundary": "These sharp numerical maxima are conservative conditional reference bounds, not population-level p-values or estimates of the actual cross-condition dependence."
+    },
+    "conditions": [
+      {
+        "run_id": "paper1_rescue_open_df0p0175_ug2p5_b401_r401_t0p04",
+        "supplied_particle_count": 3000,
+        "supplied_upper_z_quartile_count": 750,
+        "fixed_event_count": 4,
+        "fixed_endpoint_wall_counts": {
+          "y_low": 2,
+          "y_high": 0,
+          "z_low": 0,
+          "z_high": 2
+        }
+      },
+      {
+        "run_id": "paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04",
+        "supplied_particle_count": 3000,
+        "supplied_upper_z_quartile_count": 750,
+        "fixed_event_count": 24,
+        "fixed_endpoint_wall_counts": {
+          "y_low": 3,
+          "y_high": 0,
+          "z_low": 1,
+          "z_high": 20
+        }
+      },
+      {
+        "run_id": "paper1_rescue_open_df0p0225_ug3_b401_r401_t0p04",
+        "supplied_particle_count": 3000,
+        "supplied_upper_z_quartile_count": 750,
+        "fixed_event_count": 2,
+        "fixed_endpoint_wall_counts": {
+          "y_low": 0,
+          "y_high": 0,
+          "z_low": 0,
+          "z_high": 2
+        }
+      },
+      {
+        "run_id": "paper1_rescue_open_df0p025_ug2p5_b401_r401_t0p04",
+        "supplied_particle_count": 3000,
+        "supplied_upper_z_quartile_count": 750,
+        "fixed_event_count": 1,
+        "fixed_endpoint_wall_counts": {
+          "y_low": 0,
+          "y_high": 1,
+          "z_low": 0,
+          "z_high": 0
+        }
+      },
+      {
+        "run_id": "paper1_rescue_open_df0p025_ug3_b401_r401_t0p04",
+        "supplied_particle_count": 3000,
+        "supplied_upper_z_quartile_count": 750,
+        "fixed_event_count": 2,
+        "fixed_endpoint_wall_counts": {
+          "y_low": 0,
+          "y_high": 0,
+          "z_low": 1,
+          "z_high": 1
+        }
+      },
+      {
+        "run_id": "paper1_rescue_open_df0p02_ug2p5_b401_r401_t0p04",
+        "supplied_particle_count": 3000,
+        "supplied_upper_z_quartile_count": 750,
+        "fixed_event_count": 1,
+        "fixed_endpoint_wall_counts": {
+          "y_low": 0,
+          "y_high": 0,
+          "z_low": 1,
+          "z_high": 0
+        }
+      },
+      {
+        "run_id": "paper1_rescue_open_df0p02_ug3_b401_r401_t0p04",
+        "supplied_particle_count": 3000,
+        "supplied_upper_z_quartile_count": 750,
+        "fixed_event_count": 8,
+        "fixed_endpoint_wall_counts": {
+          "y_low": 0,
+          "y_high": 2,
+          "z_low": 1,
+          "z_high": 5
+        }
+      }
+    ],
+    "interpretation_boundary": "The factorized exact tails and arbitrary-dependence upper bounds measure extremeness relative to the stated finite-source randomization only. Shared bed and release seed, within-run trajectory dependence and the fixed design prevent their interpretation as population-level p-values."
+  },
+  "event_table_sha256": "4bf1a472fabf8c11d54909a8e47b943ffe6a74c8ae1e11e6d8a66dbc5a489d90",
+  "synthesis_provenance_sha256": "e05ffc191860ad6a187d25afc00a048086406b37168f48fdd62d9e2d41efddc6",
+  "matrix_sha256": "bb41fd49b5882d6cc17e95b805459de534bcd15a714c225fb51d4a84de3e0fb2",
+  "particle_first_passage_sources": [
+    {
+      "run_id": "paper1_rescue_open_df0p0175_ug2p5_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p0175_ug2p5_b401_r401_t0p04/particle_first_passage.csv",
+      "rows": 3000,
+      "sha256": "7c9e341790d3ad3011f5b49979062eb48adac40d46f639d176d87447bcb799ec",
+      "first_observation_lag_unique_values_s": [
+        0.00081
+      ]
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04/particle_first_passage.csv",
+      "rows": 3000,
+      "sha256": "c64e472975b0a9a5243469ccf6d7a33843c98d735d8f87e65792273b35ccb537",
+      "first_observation_lag_unique_values_s": [
+        0.00081
+      ]
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p0225_ug3_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p0225_ug3_b401_r401_t0p04/particle_first_passage.csv",
+      "rows": 3000,
+      "sha256": "bf63e6122804055857b444de04dc56acbb721b9e8fe3d79adf0cb0feffae0b39",
+      "first_observation_lag_unique_values_s": [
+        0.00081
+      ]
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p025_ug2p5_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p025_ug2p5_b401_r401_t0p04/particle_first_passage.csv",
+      "rows": 3000,
+      "sha256": "aac745e6b161828dce986cdcbe12886d9f11ed3872085beb7660df7501eff488",
+      "first_observation_lag_unique_values_s": [
+        0.00081
+      ]
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p025_ug3_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p025_ug3_b401_r401_t0p04/particle_first_passage.csv",
+      "rows": 3000,
+      "sha256": "3d934bb49ffd4a99263724cf9dc863b9e42f1dd0c9520fe516e506891162a537",
+      "first_observation_lag_unique_values_s": [
+        0.00081
+      ]
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p02_ug2p5_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p02_ug2p5_b401_r401_t0p04/particle_first_passage.csv",
+      "rows": 3000,
+      "sha256": "c71b7c33269dbcb2945a3fc59141eb41bcb6c3cc4a28ad85a2895a3dd9d06b25",
+      "first_observation_lag_unique_values_s": [
+        0.00081
+      ]
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p02_ug3_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p02_ug3_b401_r401_t0p04/particle_first_passage.csv",
+      "rows": 3000,
+      "sha256": "9a41b7f085adea6ceace57024b0c11db8e577692cfe5c38be76ffa39f7415b72",
+      "first_observation_lag_unique_values_s": [
+        0.00081
+      ]
+    }
+  ],
+  "outputs": {
+    "events": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/recompute_release_memory_v7/open_outlet_release_position_memory_events.csv",
+      "rows": 42,
+      "sha256": "b0d823d0f8e100d9ee831ac3b70c586c3d7858da44019ffb08aefdd86f98c104"
+    },
+    "conditions": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/recompute_release_memory_v7/open_outlet_release_position_memory_conditions.csv",
+      "rows": 7,
+      "sha256": "b65bf850be4ef1da0b5c9db8d8e42e7b1bfbd0171a947c9ddcdbd6cd586d74b0"
+    },
+    "wall_reference": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/recompute_release_memory_v7/open_outlet_release_position_memory_wall_reference.csv",
+      "rows": 28,
+      "sha256": "41d22096fefdbbd205f944af65afdd3e1a7f6f2ebb6342c82499681bc8dbb282"
+    },
+    "leave_one_condition_out": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/recompute_release_memory_v7/open_outlet_release_position_memory_loro.csv",
+      "rows": 7,
+      "sha256": "91a098b20493fee4d104abf6a1873646013ae2860f4127e8e7a362dae292cb96"
+    },
+    "z_percentile_threshold_sensitivity": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/recompute_release_memory_v7/open_outlet_release_position_memory_threshold_sensitivity.csv",
+      "rows": 7,
+      "sha256": "b38b8d41f7490cb43b4553895d390a53664fce25f6875c9ef72cdc1de64a8c0d"
+    }
+  },
+  "interpretation": "Finite-window first passage strongly selected the initially upper cross-section stratum, and outlet-wall identity usually retained the first saved nearest-wall identity. The z-high result is therefore best interpreted as release-position memory followed by near-lid pathway focusing, not as a bed-generated universal wall channel. Exact finite-source randomization tails quantify how extreme the two selections are under fixed within-condition event counts and endpoint-wall compositions. Sharp upper bounds that allow arbitrary cross-condition dependence remain small and remove any need to treat the shared-seed conditions as independent. All supplied-particle rows and all formal events share the same first-frame lag bound, so unequal first-observation age cannot generate the reported selection. A fixed 0.50--0.95 percentile grid also shows that the upper-position result is not an artifact of selecting the 0.75 cutoff; only the pre-existing upper-quartile row is assigned a finite-source tail reference. Among the 30 top-lid events, paired top-surface clearances decrease for 28 and their median falls from 0.780 to 0.147 bed diameters; 22 are within 0.25 bed diameters and 26 within 0.5 bed diameters at the first saved post-crossing frame. The paired-contraction interquartile range is 0.463--1.087 bed diameters, showing that the focusing result is distributed across the event set rather than created by a few extremes, without implying a continuous wall-contact trajectory. The same release seed and bed are shared across conditions, and the analysis does not establish a population-level probability law."
+}

@@ -1,0 +1,42 @@
+{
+  "paper1_clogging_df0p1_ug0p5_n3000": {
+    "df_over_dp": 0.1,
+    "dt_s": 4e-09,
+    "case_dir": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/geometric_clogging_branch/paper1_clogging_df0p1_ug0p5_n3000",
+    "supplied_count": 3000,
+    "entered_count": 2775,
+    "entered_fraction": 0.925,
+    "returned_upstream_count": 1267,
+    "returned_upstream_fraction_of_entered": 0.4565765765765766,
+    "final_in_bed_count": 1936,
+    "crossed_outlet_count": 0,
+    "median_maximum_penetration_mm": 0.409096,
+    "median_common_age_proximity_fraction": 0.3333333333333333,
+    "median_common_age_overlap_fraction": 0.0,
+    "median_common_age_minimum_clearance_over_df": 0.1954597680804888,
+    "median_inbed_backtracking_fraction": 0.05327678383223476,
+    "median_inbed_transverse_to_axial_path": 1.3114799650061435,
+    "maximum_penetration_vs_common_age_proximity_spearman_rho": -0.03825878186269597,
+    "interpretation_scope": "Particle distributions describe one numerical bed realization per case; they are not independent packing-level replicates."
+  },
+  "paper1_clogging_df0p2_ug0p5_n3000": {
+    "df_over_dp": 0.2,
+    "dt_s": 8e-09,
+    "case_dir": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/geometric_clogging_branch/paper1_clogging_df0p2_ug0p5_n3000",
+    "supplied_count": 3000,
+    "entered_count": 471,
+    "entered_fraction": 0.157,
+    "returned_upstream_count": 160,
+    "returned_upstream_fraction_of_entered": 0.33970276008492567,
+    "final_in_bed_count": 341,
+    "crossed_outlet_count": 0,
+    "median_maximum_penetration_mm": 0.15928599999999998,
+    "median_common_age_proximity_fraction": 0.6666666666666666,
+    "median_common_age_overlap_fraction": 0.0,
+    "median_common_age_minimum_clearance_over_df": 0.13228937980042435,
+    "median_inbed_backtracking_fraction": 0.006676065977241479,
+    "median_inbed_transverse_to_axial_path": 0.9251678515613451,
+    "maximum_penetration_vs_common_age_proximity_spearman_rho": -0.22230008277415664,
+    "interpretation_scope": "Particle distributions describe one numerical bed realization per case; they are not independent packing-level replicates."
+  }
+}

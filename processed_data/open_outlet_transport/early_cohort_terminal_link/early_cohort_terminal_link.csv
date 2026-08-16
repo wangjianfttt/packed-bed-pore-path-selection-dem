@@ -1,0 +1,8 @@
+run_id,early_time_s,status,eligible_particle_count,cohort_particle_count,complement_particle_count,terminal_crossing_count,cohort_crossing_count,complement_crossing_count,cohort_terminal_crossing_fraction,complement_terminal_crossing_fraction,risk_difference,risk_ratio,continuity_corrected_risk_ratio,cohort_crossing_enrichment,fraction_of_terminal_crossers_captured_by_early_cohort
+paper1_rescue_open_df0p0225_ug2_b401_r401_t0p12,0.00648,informative_terminal_crossings,3000,30,2970,298,7,291,0.23333333333333334,0.09797979797979799,0.13535353535353534,2.381443298969072,2.465833010568251,2.348993288590604,0.02348993288590604
+paper1_rescue_open_df0p0225_ug2_b401_r501_t0p12,0.00648,informative_terminal_crossings,3000,30,2970,318,4,314,0.13333333333333333,0.10572390572390572,0.02760942760942761,1.2611464968152866,1.371301092363711,1.2578616352201257,0.012578616352201259
+paper1_rescue_open_df0p0225_ug2_b401_r601_t0p12,0.00648,informative_terminal_crossings,3000,30,2970,280,13,267,0.43333333333333335,0.0898989898989899,0.3434343434343434,4.820224719101124,4.836719927645462,4.642857142857143,0.04642857142857143
+paper1_rescue_open_df0p0225_ug2_b401_r701_t0p04,0.00648,no_terminal_crossings_not_informative,3000,30,2970,0,0,0,0.0,0.0,0.0,,95.83870967741935,,
+paper1_rescue_open_df0p0225_ug2_b401_r801_t0p04,0.00648,no_terminal_crossings_not_informative,3000,30,2970,0,0,0,0.0,0.0,0.0,,95.83870967741935,,
+paper1_rescue_open_df0p0225_ug2_b501_r401_t0p04,0.00648,no_terminal_crossings_not_informative,3000,30,2970,0,0,0,0.0,0.0,0.0,,95.83870967741935,,
+paper1_rescue_open_df0p0225_ug2_b601_r401_t0p04,0.00648,no_terminal_crossings_not_informative,3000,30,2970,0,0,0,0.0,0.0,0.0,,95.83870967741935,,

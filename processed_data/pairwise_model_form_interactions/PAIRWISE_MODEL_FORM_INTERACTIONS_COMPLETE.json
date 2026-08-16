@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "completed_at_utc": "2026-08-06T01:25:29.002544+00:00",
+  "artifact_count": 5,
+  "artifacts": {
+    "pairwise_model_form_metrics.csv": "b230ae977003201b840de81df042f291288ea4374c42842ea2bb6ff2e3297d2e",
+    "pairwise_model_form_interactions.csv": "2158b27447c376a1a340ba6c5c9a3935979c0c641bd0c429703d16600a5749a6",
+    "pairwise_model_form_condition_robustness.csv": "4a04b51878362387d6216e1be61cb32ded813049858a91b9e4dd0f9822f80e84",
+    "pairwise_model_form_interactions_summary.json": "c245f08b8f6ed2343d1fe008e6b014d0b0230d74ec323dbcb6389ab3b15d4789",
+    "pairwise_model_form_interactions_fragment.tex": "6af4332024958bb67f307bc0b5b861ec1a5d586b4d195de8ba6a727879ed7ce5"
+  },
+  "preflight_reproduction": {
+    "path": "pairwise_preflight_reproduction.json",
+    "sha256": "9ddad8a680ab308693bbc65d76cc13b8c03d3fb6b42b300dd072d81275eb1fa4",
+    "status": "terminal_common_horizon_reproduces_preflight",
+    "all_compared_files_byte_identical": true
+  }
+}

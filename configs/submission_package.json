@@ -1,0 +1,111 @@
+{
+  "journal": "Powder Technology",
+  "article_type": "Research paper",
+  "corresponding_author": {
+    "name": "Jian Wang",
+    "email": "wjfttt@mail.ustc.edu.cn",
+    "full_postal_address": "",
+    "phone": ""
+  },
+  "authors": [
+    "Jian Wang",
+    "Mingzhun Lei",
+    "Qigang Wu",
+    "Haishun Deng",
+    "Wei Wen",
+    "Gang Shen"
+  ],
+  "author_affiliations": {
+    "Jian Wang": [1, 2],
+    "Mingzhun Lei": [2],
+    "Qigang Wu": [2],
+    "Haishun Deng": [1],
+    "Wei Wen": [1, 2],
+    "Gang Shen": [1]
+  },
+  "credit_contributions": {
+    "confirmed": false,
+    "authors": {
+      "Jian Wang": [
+        "Conceptualization",
+        "Methodology",
+        "Software",
+        "Investigation",
+        "Formal analysis",
+        "Visualization",
+        "Writing -- original draft"
+      ],
+      "Mingzhun Lei": [
+        "Methodology",
+        "Project administration",
+        "Writing -- review and editing"
+      ],
+      "Qigang Wu": [
+        "Writing -- review and editing"
+      ],
+      "Haishun Deng": [
+        "Validation",
+        "Writing -- review and editing"
+      ],
+      "Wei Wen": [
+        "Data curation",
+        "Visualization",
+        "Writing -- review and editing"
+      ],
+      "Gang Shen": [
+        "Supervision",
+        "Project administration",
+        "Writing -- review and editing"
+      ]
+    }
+  },
+  "affiliations": [
+    "Anhui University of Science and Technology, Huainan, Anhui, China",
+    "Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences, Hefei, Anhui, China"
+  ],
+  "keywords": [
+    "packed bed",
+    "discrete element method",
+    "fine-particle transport",
+    "breakthrough curve",
+    "pore accessibility",
+    "pore-network connectivity"
+  ],
+  "cover_letter": {
+    "salutation": "Dear Editor,",
+    "closing": "Sincerely,",
+    "submission_route": "new_journal",
+    "prior_submission_disclosure": "An earlier version was submitted to Particuology and was not accepted; Elsevier's Article Transfer Service then transferred it to Powder Technology. The manuscript has been substantially rebuilt with component and external checks, independent beds, an expanded predeclared transport design, model-form sensitivity, numerical-CT resolution tests, and explicit separation of outlet release from structural response. No supplementary file is submitted; the supporting evidence is integrated into the main manuscript.",
+    "contribution_points": [
+    "{{STAGEWISE_SELECTION_COVER}}",
+      "Across seven pre-breakthrough runs, initial alignment and widest static-route capacity did not identify early leaders; the 42-event ensemble showed first-saved position memory; 30 were nearest the physical top lid and paths persisted near it; endpoint-wall convergence was generic rather than lid-specific, supporting a release-conditioned pathway rather than a universal wall channel or uniquely identified contact mechanism.",
+      "Held-out size, velocity and packing tests assess the Stokes drag-to-weight ratio as a candidate mobility coordinate rather than a new law or universal threshold.",
+      "A five-case size--loading branch compares physical-outlet breakthrough with local porosity, connected void space and an axial-porosity-only resistance estimate; {{P4_MECHANISM_COVER}}"
+    ],
+    "scope_statement": "The manuscript treats Li4SiO4 as a mechanically stiff ceramic case study and states the limits of the prescribed one-way drag, frozen bed skeleton, noncohesive unbreakable particles and finite observation windows. Transfer requires comparable geometry and dimensionless transport/contact regimes. It does not claim experimental validation of absolute gas-swept breakthrough, two-way gas-solid coupling or a solved pressure drop. The present records do not identify a fractional transport order or an asymptotic residence-time law.",
+    "submission_policy": {
+      "funding_status": "author_source_lists_specific_grants",
+      "funding_statement": "This work was supported by the Fusion Tritium Utilization & Recycling Experiment Platform (2504-000000-04-05-426271), the Anhui Provincial Natural Science Foundation (2408085QA030), the Anhui Intelligent Mine Technology and Equipment Engineering Research Center (AIMTEERC202307), the Science Foundation of the Institute of Plasma Physics, Chinese Academy of Sciences (DSJJ-2025-08), and the China Postdoctoral Science Foundation under Grant No. 2024M753266.",
+      "generative_ai_use_status": "disclosure_required",
+      "generative_ai_declaration": "",
+      "research_process_ai_use_status": "methods_disclosure_required",
+      "research_process_ai_methods_statement": ""
+    },
+    "competing_interests_document_path": "",
+    "declarations": {
+      "authorship_source_conflict_resolved": true,
+      "credit_roles_resolved": false,
+      "corresponding_author_contact_resolved": false,
+      "affiliation_postal_addresses_resolved": false,
+      "funding_acknowledgements_resolved": true,
+      "generative_ai_declaration_resolved": false,
+      "research_process_ai_methods_disclosure_resolved": false,
+      "competing_interests_document_confirmed": false,
+      "submission_route_resolved": true,
+      "original_work_confirmed": false,
+      "all_authors_approved": false,
+      "not_under_consideration_elsewhere": false,
+      "competing_interests_statement": "The authors declare no competing interests."
+    }
+  }
+}

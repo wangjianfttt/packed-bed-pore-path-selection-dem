@@ -1,0 +1,22 @@
+{
+  "paper1_clogging_df0p2_ug0p5_n10000": {
+    "df_over_dp": 0.2,
+    "dt_s": 8e-09,
+    "case_dir": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/geometric_clogging_branch/paper1_clogging_df0p2_ug0p5_n10000",
+    "supplied_count": 10000,
+    "entered_count": 1094,
+    "entered_fraction": 0.1094,
+    "returned_upstream_count": 393,
+    "returned_upstream_fraction_of_entered": 0.3592321755027422,
+    "final_in_bed_count": 833,
+    "crossed_outlet_count": 0,
+    "median_maximum_penetration_mm": 0.166695,
+    "median_common_age_proximity_fraction": 0.8,
+    "median_common_age_overlap_fraction": 0.0,
+    "median_common_age_minimum_clearance_over_df": 0.09429911996529355,
+    "median_inbed_backtracking_fraction": 0.03287106210867377,
+    "median_inbed_transverse_to_axial_path": 1.3226319588230264,
+    "maximum_penetration_vs_common_age_proximity_spearman_rho": -0.1493597979888335,
+    "interpretation_scope": "Particle distributions describe one numerical bed realization per case; they are not independent packing-level replicates."
+  }
+}

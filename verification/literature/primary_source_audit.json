@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "source_count": 4,
+  "all_primary_sources_passed": true,
+  "allowed_gap_statement": "Existing studies report recovery or flow-out, holdup, pressure rise, local blockage, and permeability reduction. In the studies reviewed for this manuscript, a particle-resolved cumulative BTC is not paired with matched structural or hydraulic degradation metrics in the same low-loading rigid bed while observation-window and packing/release stochasticity are controlled.",
+  "allowed_gap_statement_is_bounded": true,
+  "sources": [
+    {
+      "key": "Takahashi2011Permeation",
+      "doi": "10.2355/isijinternational.51.1608",
+      "pdf": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/literature_evidence/source/takahashi2011_isij_51_1608.pdf",
+      "expected_sha256": "1b95209822d23828a5c29bdf6590faec43e3f5baf7f7942db5f6f1da89e9762f",
+      "observed_sha256": "1b95209822d23828a5c29bdf6590faec43e3f5baf7f7942db5f6f1da89e9762f",
+      "evidence_item_count": 3,
+      "passed": true
+    },
+    {
+      "key": "Satou2020Permeation",
+      "doi": "10.2355/isijinternational.ISIJINT-2020-108",
+      "pdf": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/literature_evidence/source/satou2020_isij_60_1551.pdf",
+      "expected_sha256": "6e6f7cbb29e208765cf3e42562e3e0d61a14314e5124a78766983b30a03f02a9",
+      "observed_sha256": "6e6f7cbb29e208765cf3e42562e3e0d61a14314e5124a78766983b30a03f02a9",
+      "evidence_item_count": 3,
+      "passed": true
+    },
+    {
+      "key": "Cui2026MigrationClogging",
+      "doi": "10.1007/s41365-025-01842-w",
+      "pdf": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/literature_evidence/source/cui2026_nst_37_21.pdf",
+      "expected_sha256": "8f3c5185ea5515f3d54a384095c4a68e55e84885377ae0f3e470b4885ca24eb0",
+      "observed_sha256": "8f3c5185ea5515f3d54a384095c4a68e55e84885377ae0f3e470b4885ca24eb0",
+      "evidence_item_count": 3,
+      "passed": true
+    },
+    {
+      "key": "Kikuchi2015PowderMotion",
+      "doi": "10.2355/isijinternational.55.1313",
+      "pdf": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/source/kikuchi2015_isij_55_1313.pdf",
+      "expected_sha256": "f50547be73b3dc87efa0c9c2bd762827e2ff8a306259dcc6a7db483cf55319d7",
+      "observed_sha256": "f50547be73b3dc87efa0c9c2bd762827e2ff8a306259dcc6a7db483cf55319d7",
+      "evidence_item_count": 3,
+      "passed": true
+    }
+  ]
+}

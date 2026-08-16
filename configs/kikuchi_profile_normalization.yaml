@@ -1,0 +1,17 @@
+source:
+  doi: "10.2355/isijinternational.55.1313"
+  equation: 5
+  pdf: "results/published_benchmark/source/kikuchi2015_isij_55_1313.pdf"
+  pdf_sha256: "f50547be73b3dc87efa0c9c2bd762827e2ff8a306259dcc6a7db483cf55319d7"
+  reported_denominator_phrase: "Total amount of powder"
+  terminal_collection_fraction_reported: false
+  post_feed_observation_time_reported: false
+
+profiles:
+  experiment: "results/published_benchmark/kikuchi2015_digitized_profile.csv"
+  published_dem: "results/published_benchmark/kikuchi2015_digitized_calculation_profile.csv"
+  radius_column: "radius_mm"
+  experiment_value_column: "experimental_collection_ratio"
+  published_dem_value_column: "published_calculation_collection_ratio"
+  tolerance_column: "digitization_tolerance_collection_ratio"
+

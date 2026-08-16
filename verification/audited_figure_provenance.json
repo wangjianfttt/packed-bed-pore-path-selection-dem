@@ -1,0 +1,94 @@
+{
+  "generated_utc": "2026-08-16T03:30:18.779186+00:00",
+  "figure_count": 1,
+  "artifact_count": 3,
+  "selected_figures": [
+    "paper1_rescue_fig8_breakthrough_hydraulic.pdf"
+  ],
+  "submission_formats": [
+    "pdf",
+    "eps",
+    "tiff"
+  ],
+  "rendering_backend": "R_only",
+  "all_figures_directly_bound_to_numerical_inputs": true,
+  "general_purpose_generative_image_model_invoked": false,
+  "all_figures_digest_matched": true,
+  "figures": [
+    {
+      "logical_figure": "paper1_rescue_fig8_breakthrough_hydraulic",
+      "format": "pdf",
+      "manuscript_name": "paper1_rescue_fig8_breakthrough_hydraulic.pdf",
+      "source_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_vs_hydraulic_degradation.pdf",
+      "source_sha256": "ab019df2e47b42dbfaea0200efdec5497add0e2293a73c6668eed2795cb6b0e7",
+      "generator_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_terminal_p4_k5_figures.R",
+      "generator_sha256": "374dc991032fbdca0146c9838612f010bc2036d274ba5ce2dcab8da30843e13a",
+      "rendering_policy": {
+        "backend": "R_only",
+        "directly_bound_to_numerical_inputs": true,
+        "general_purpose_generative_image_model_invoked": false,
+        "forbidden_service_references": []
+      },
+      "staged_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/figures/paper1_rescue_fig8_breakthrough_hydraulic.pdf",
+      "staged_sha256": "ab019df2e47b42dbfaea0200efdec5497add0e2293a73c6668eed2795cb6b0e7",
+      "bytes": 22350,
+      "figure_metadata": {
+        "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/terminal_p4_k5_r_figure_binding.json",
+        "sha256": "19650573c7a02b751102a42ac94dfc31a0b60be5f73a0d69bda4c6d5db3bb8cd",
+        "backend": "R_only",
+        "terminal_input_count": 6,
+        "p4_r_validation_check_count": 11
+      }
+    },
+    {
+      "logical_figure": "paper1_rescue_fig8_breakthrough_hydraulic",
+      "format": "eps",
+      "manuscript_name": "paper1_rescue_fig8_breakthrough_hydraulic.eps",
+      "source_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_vs_hydraulic_degradation.eps",
+      "source_sha256": "ecaa4643a6588f63edb7853e45a324b85e96f8af34cc3c1485794c3bad5fa100",
+      "generator_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_terminal_p4_k5_figures.R",
+      "generator_sha256": "374dc991032fbdca0146c9838612f010bc2036d274ba5ce2dcab8da30843e13a",
+      "rendering_policy": {
+        "backend": "R_only",
+        "directly_bound_to_numerical_inputs": true,
+        "general_purpose_generative_image_model_invoked": false,
+        "forbidden_service_references": []
+      },
+      "staged_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/figures/paper1_rescue_fig8_breakthrough_hydraulic.eps",
+      "staged_sha256": "ecaa4643a6588f63edb7853e45a324b85e96f8af34cc3c1485794c3bad5fa100",
+      "bytes": 63709,
+      "figure_metadata": {
+        "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/terminal_p4_k5_r_figure_binding.json",
+        "sha256": "19650573c7a02b751102a42ac94dfc31a0b60be5f73a0d69bda4c6d5db3bb8cd",
+        "backend": "R_only",
+        "terminal_input_count": 6,
+        "p4_r_validation_check_count": 11
+      }
+    },
+    {
+      "logical_figure": "paper1_rescue_fig8_breakthrough_hydraulic",
+      "format": "tiff",
+      "manuscript_name": "paper1_rescue_fig8_breakthrough_hydraulic.tiff",
+      "source_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_vs_hydraulic_degradation.tiff",
+      "source_sha256": "213d4a5f95021cfac0aa4d04d1646b5305260eaf511f6c44b74811ef20c562cd",
+      "generator_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_terminal_p4_k5_figures.R",
+      "generator_sha256": "374dc991032fbdca0146c9838612f010bc2036d274ba5ce2dcab8da30843e13a",
+      "rendering_policy": {
+        "backend": "R_only",
+        "directly_bound_to_numerical_inputs": true,
+        "general_purpose_generative_image_model_invoked": false,
+        "forbidden_service_references": []
+      },
+      "staged_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/figures/paper1_rescue_fig8_breakthrough_hydraulic.tiff",
+      "staged_sha256": "213d4a5f95021cfac0aa4d04d1646b5305260eaf511f6c44b74811ef20c562cd",
+      "bytes": 295360,
+      "figure_metadata": {
+        "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/terminal_p4_k5_r_figure_binding.json",
+        "sha256": "19650573c7a02b751102a42ac94dfc31a0b60be5f73a0d69bda4c6d5db3bb8cd",
+        "backend": "R_only",
+        "terminal_input_count": 6,
+        "p4_r_validation_check_count": 11
+      }
+    }
+  ]
+}

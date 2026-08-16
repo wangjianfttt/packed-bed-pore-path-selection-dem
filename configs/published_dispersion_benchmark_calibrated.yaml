@@ -1,0 +1,83 @@
+acceptance:
+  sample_convergence_n: 12000
+  sample_convergence_range_normalized_rmse_max: 0.1
+  sample_convergence_reference_n: 60000
+  source_count_correlation_min: 0.8
+  source_count_crossing_fraction_min: 0.95
+  source_count_range_normalized_rmse_max: 0.2
+contact:
+  rolling_model: cdt
+  characteristic_velocity_m_s: 1.0
+  characteristic_velocity_values_m_s:
+  - 0.5
+  - 1.0
+  - 2.0
+  friction: 0.5
+  poisson_ratio: 0.24
+  restitution_values:
+  - 0.3
+  - 0.5
+  - 0.7
+  rolling_friction: 0.1
+  youngs_modulus_pa: 400000000000.0
+feeding:
+  mass_rate_kg_s: 0.015
+  request_rate_multiplier: 1.0
+  insertion_algorithm: liggghts_insert_rate_region
+  initial_velocity_m_s:
+  - 0.0
+  - 0.0
+  - 0.0
+  sample_sizes:
+  - 3000
+  - 6000
+  - 12000
+  - 60000
+  calibration_realized_mass_rate_kg_s: 0.0150015577628511
+  calibration_relative_error: 0.0001038508567408
+  calibration_relative_requested_rate_loss: 0.0001038508566287
+  calibration_run_id: kikuchi2015_feedcal_m1_h20mm
+geometry:
+  bed_height_target_m: 0.1
+  bed_top_by_seed_m:
+    '401': 0.106555
+    '501': 0.105466
+    '601': 0.106016
+  counting_plane_m: 0.0
+  open_collector: true
+  cylinder_radius_m: 0.05
+  domain_z_max_m: 0.16
+  domain_z_min_m: -0.02
+  feed_radius_m: 0.0035
+  feed_region_height_m: 0.02
+  funnel_wall_implemented: false
+  insertion_region_shape: cylinder
+  source_funnel_stem_inner_diameter_m: 0.007
+  source_plastic_tube_inner_diameter_m: 0.008
+  source_outlet_clearance_m: 0.01
+  # These fixed bounds belong to the completed feed-rate calibration only.
+  # Formal transport bounds are computed from each realized bed top plus the
+  # source-reported 10 mm outlet clearance.
+  feed_z_max_m: 0.13
+  feed_z_min_m: 0.11
+integration:
+  bed_dt_s: 2.0e-07
+  bed_settle_time_s: 2.0
+  dump_interval_s: 0.005
+  checkpoint_interval_s: 0.1
+  post_feed_time_s: 0.8
+  transport_dt_s: 1.0e-08
+particles:
+  bed_diameter_m: 0.01
+  bed_number: 813
+  density_kg_m3: 3950.0
+  fine_diameter_m: 0.0005
+seeds:
+  bed:
+  - 401
+  - 501
+  - 601
+  release: 401
+source:
+  doi: 10.2355/isijinternational.55.1313
+  figure: 4

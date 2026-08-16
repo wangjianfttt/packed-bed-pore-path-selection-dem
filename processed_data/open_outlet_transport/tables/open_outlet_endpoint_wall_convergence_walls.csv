@@ -1,0 +1,5 @@
+endpoint_wall,event_count,events_moved_closer_to_endpoint_wall,moved_closer_fraction,first_saved_clearance_median_over_dp,endpoint_clearance_median_over_dp,clearance_contraction_median_over_dp,clearance_contraction_q25_over_dp,clearance_contraction_q75_over_dp
+y_low,5,5,1.0,1.49168,0.0196367,1.479648,1.3685532999999999,3.4158245999999997
+y_high,3,3,1.0,2.011,0.03109999999999954,2.010700000000001,1.5067500000000003,2.79725
+z_low,4,4,1.0,1.666775,0.04083895,1.62593605,1.42917265,1.7860224249999999
+z_high,30,28,0.9333333333333333,0.7800125589,0.14696255890000037,0.6337499999999998,0.46255000000000035,1.0867499999999994

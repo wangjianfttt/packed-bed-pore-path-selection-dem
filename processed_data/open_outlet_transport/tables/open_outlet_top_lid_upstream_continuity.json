@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "status": "complete_predeclared_upstream_top_lid_continuity",
+  "formal_event_count": 42,
+  "reporting_horizon_s": 0.04,
+  "upstream_exposure_definition": "At least one saved pre-passage frame with the particle still upstream of the physical outlet and its surface no farther than one fine-particle diameter from the z-high lid. This definition predates the directional outlet analysis.",
+  "top_lid_event_count": 30,
+  "top_lid_events_with_upstream_exposure": 30,
+  "top_lid_upstream_exposure_fraction": 1.0,
+  "other_wall_event_count": 12,
+  "other_wall_events_with_upstream_top_lid_exposure": 5,
+  "other_wall_upstream_top_lid_exposure_fraction": 0.4166666666666667,
+  "exposure_fraction_difference": 0.5833333333333333,
+  "conditions_with_top_lid_event": 5,
+  "conditions_with_all_top_lid_events_preexposed": 5,
+  "leave_one_condition_out_exposure_fraction_difference_min": 0.5454545454545454,
+  "leave_one_condition_out_exposure_fraction_difference_max": 0.7,
+  "event_table_sha256": "4bf1a472fabf8c11d54909a8e47b943ffe6a74c8ae1e11e6d8a66dbc5a489d90",
+  "figure_provenance_sha256": "d7f782a350ba925b9e29ca3f9a9e7ef5109fd3c7fe2e5a759c3e88d3b58fce5e",
+  "particle_first_passage_sources": [
+    {
+      "run_id": "paper1_rescue_open_df0p0175_ug2p5_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p0175_ug2p5_b401_r401_t0p04/particle_first_passage.csv",
+      "sha256": "7c9e341790d3ad3011f5b49979062eb48adac40d46f639d176d87447bcb799ec"
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04/particle_first_passage.csv",
+      "sha256": "c64e472975b0a9a5243469ccf6d7a33843c98d735d8f87e65792273b35ccb537"
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p02_ug2p5_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p02_ug2p5_b401_r401_t0p04/particle_first_passage.csv",
+      "sha256": "c71b7c33269dbcb2945a3fc59141eb41bcb6c3cc4a28ad85a2895a3dd9d06b25"
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p02_ug3_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p02_ug3_b401_r401_t0p04/particle_first_passage.csv",
+      "sha256": "9a41b7f085adea6ceace57024b0c11db8e577692cfe5c38be76ffa39f7415b72"
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p0225_ug3_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p0225_ug3_b401_r401_t0p04/particle_first_passage.csv",
+      "sha256": "bf63e6122804055857b444de04dc56acbb721b9e8fe3d79adf0cb0feffae0b39"
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p025_ug2p5_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p025_ug2p5_b401_r401_t0p04/particle_first_passage.csv",
+      "sha256": "aac745e6b161828dce986cdcbe12886d9f11ed3872085beb7660df7501eff488"
+    },
+    {
+      "run_id": "paper1_rescue_open_df0p025_ug3_b401_r401_t0p04",
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cases/paper1_rescue_open_df0p025_ug3_b401_r401_t0p04/particle_first_passage.csv",
+      "sha256": "3d934bb49ffd4a99263724cf9dc863b9e42f1dd0c9520fe516e506891162a537"
+    }
+  ],
+  "outputs": {
+    "events": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_top_lid_upstream_continuity_events.csv",
+      "rows": 42,
+      "sha256": "9cfa8377e77472083284e1329e7424c67416561d255239d14ade4f589e96fca0"
+    },
+    "conditions": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_top_lid_upstream_continuity_conditions.csv",
+      "rows": 7,
+      "sha256": "8fb6a3cf99b40c862c8f953c6b2180ed53692dcf9ca794694a6051fdaa4b263d"
+    },
+    "leave_one_condition_out": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_top_lid_upstream_continuity_loro.csv",
+      "rows": 7,
+      "sha256": "daef04b0da17abbf32ec7a88232d7e71df0305b0e93c9cf749b13481ce2904c9"
+    }
+  },
+  "interpretation": "Every z-high endpoint event had an upstream, pre-passage top-lid sample under a diagnostic fixed before the directional analysis. The z-high concentration is therefore not confined to the first saved outlet-crossing frame. The binary diagnostic does not prove continuous wall following, exposure duration, a resolved gas-flux channel or cross-bed replication."
+}

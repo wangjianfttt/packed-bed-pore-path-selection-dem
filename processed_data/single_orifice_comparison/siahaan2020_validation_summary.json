@@ -1,0 +1,46 @@
+{
+  "source_doi": "10.2355/isijinternational.ISIJINT-2020-066",
+  "case_count": 36,
+  "complete_parameter_groups": 6,
+  "source_dem_vs_experiment": {
+    "mae_s": 0.05833333333333333,
+    "rmse_s": 0.06867799259345506,
+    "bias_s": 0.011666666666666678,
+    "pearson_r": 0.221703509859007,
+    "predicted_mean_s": 0.4100000000000001,
+    "observed_mean_s": 0.3983333333333334,
+    "mean_relative_error_percent": 2.9288702928870407
+  },
+  "linear_contact_restitution_check": {
+    "status": "complete",
+    "target": 0.92,
+    "measured": 0.9218299999999999,
+    "relative_error_percent": 0.19891304347824862
+  },
+  "predefined_reference_group": {
+    "density_kg_per_m3": 2500.0,
+    "kt_over_kn": 0.2857142857142857,
+    "selection_basis": "Common linear-spring DEM relation selected before comparing transit-time errors; not fitted to the six experimental values.",
+    "metrics": {
+      "mae_s": 0.04702733849670124,
+      "rmse_s": 0.05336566924089542,
+      "bias_s": -0.03602401254670839,
+      "pearson_r": 0.39420350511094226,
+      "predicted_mean_s": 0.36230932078662487,
+      "observed_mean_s": 0.3983333333333334,
+      "mean_relative_error_percent": -9.043685158169499
+    }
+  },
+  "density_sensitivity_predicted_mean_range_s": {
+    "kt_over_kn_0.285714": 0.0009220519951624317,
+    "kt_over_kn_1": 0.0021304406712511215
+  },
+  "validation_scope": "Gravity- and contact-controlled passage through a single three-sphere pore throat; this is not a validation of gas-swept breakthrough curves.",
+  "unreported_source_parameters": [
+    "glass density",
+    "tangential spring stiffness",
+    "tangential damping coefficient",
+    "exact initial vertical velocity at the upper sensor"
+  ],
+  "status": "complete"
+}

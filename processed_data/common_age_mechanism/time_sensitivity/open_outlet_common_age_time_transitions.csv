@@ -1,0 +1,15 @@
+metric,metric_family,expected_sign,earlier_target_age_s,later_target_age_s,retained_expected_direction,gained_expected_direction,lost_expected_direction,nonexpected_at_both_ages,signed_effect_increased,signed_effect_decreased,total_runs
+net_axial_displacement,core,1,0.001,0.0025,8,2,1,0,9,2,11
+net_axial_displacement,core,1,0.0025,0.005,10,0,0,1,9,2,11
+axial_transport_efficiency,core,1,0.001,0.0025,8,2,0,1,8,3,11
+axial_transport_efficiency,core,1,0.0025,0.005,10,0,0,1,9,2,11
+sampled_tortuosity,core,-1,0.001,0.0025,6,3,1,1,9,2,11
+sampled_tortuosity,core,-1,0.0025,0.005,9,2,0,0,8,3,11
+sampled_transverse_to_axial_path,core,-1,0.001,0.0025,4,5,1,1,7,4,11
+sampled_transverse_to_axial_path,core,-1,0.0025,0.005,9,2,0,0,9,2,11
+sampled_bed_proximity_fraction,core,-1,0.001,0.0025,9,1,0,1,10,1,11
+sampled_bed_proximity_fraction,core,-1,0.0025,0.005,10,0,0,1,10,1,11
+sampled_backtracking_fraction,secondary,-1,0.001,0.0025,8,1,1,1,9,2,11
+sampled_backtracking_fraction,secondary,-1,0.0025,0.005,8,0,1,2,9,2,11
+mean_axial_velocity,secondary,1,0.001,0.0025,8,2,0,1,9,2,11
+mean_axial_velocity,secondary,1,0.0025,0.005,8,1,2,0,9,2,11

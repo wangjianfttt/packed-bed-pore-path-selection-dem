@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-08-16T03:32:43.239289+00:00",
+  "status": "scientific_manuscript_complete_author_information_pending",
+  "fully_ready": false,
+  "scientific_manuscript_ready": true,
+  "dimensions": {
+    "model_credibility": {
+      "complete": 15,
+      "total": 15,
+      "ready": true
+    },
+    "benchmarks": {
+      "complete": 3,
+      "total": 3,
+      "pending_ids": [],
+      "ready": true
+    },
+    "parameter_scans": {
+      "complete": 4,
+      "total": 4,
+      "pending_ids": [],
+      "ready": true
+    },
+    "model_form_tests": {
+      "complete": 2,
+      "total": 2,
+      "pending_ids": [],
+      "ready": true
+    },
+    "mechanism_chains": {
+      "complete": 5,
+      "total": 5,
+      "pending_ids": [],
+      "ready": true
+    },
+    "final_results_arguments": {
+      "complete": 6,
+      "total": 6,
+      "pending_ids": [],
+      "ready": true
+    },
+    "reviewer_issues": {
+      "complete": 11,
+      "total": 11,
+      "pending_ids": [],
+      "ready": true
+    },
+    "final_file_checks": {
+      "complete": 305,
+      "total": 305,
+      "active_groups": [],
+      "unexpected_failures": [],
+      "ready": true
+    },
+    "author_information_and_approval": {
+      "complete": 2,
+      "total": 12,
+      "pending_items": [
+        "affiliation_postal_addresses_resolved",
+        "all_authors_approved",
+        "competing_interests_document_confirmed",
+        "corresponding_author_contact_resolved",
+        "credit_roles_resolved",
+        "funding_acknowledgements_resolved",
+        "generative_ai_declaration_resolved",
+        "not_under_consideration_elsewhere",
+        "original_work_confirmed",
+        "research_process_ai_methods_disclosure_resolved"
+      ],
+      "contact_fields_present": false,
+      "credit_mapping_ready": false,
+      "ready": false
+    },
+    "data_and_code_licenses": {
+      "complete": 0,
+      "total": 2,
+      "pending_items": [
+        "code",
+        "processed_data"
+      ],
+      "ready": false
+    },
+    "data_repository": {
+      "complete": 0,
+      "total": 2,
+      "pending_items": [
+        "processed.identifier",
+        "processed.landing_page",
+        "processed.platform",
+        "raw.access_mode",
+        "raw.identifier",
+        "raw.landing_page",
+        "raw.platform"
+      ],
+      "ready": false
+    }
+  },
+  "remaining_scientific_claim_ids": [],
+  "remaining_reviewer_issue_ids": [],
+  "remaining_calculation_or_assembly_groups": [],
+  "remaining_author_items": [
+    "affiliation_postal_addresses_resolved",
+    "all_authors_approved",
+    "competing_interests_document_confirmed",
+    "corresponding_author_contact_resolved",
+    "credit_roles_resolved",
+    "funding_acknowledgements_resolved",
+    "generative_ai_declaration_resolved",
+    "not_under_consideration_elsewhere",
+    "original_work_confirmed",
+    "research_process_ai_methods_disclosure_resolved"
+  ],
+  "remaining_license_items": [
+    "code",
+    "processed_data"
+  ],
+  "remaining_repository_items": [
+    "processed.identifier",
+    "processed.landing_page",
+    "processed.platform",
+    "raw.access_mode",
+    "raw.identifier",
+    "raw.landing_page",
+    "raw.platform"
+  ],
+  "source_files": {
+    "scientific_evidence": {
+      "path": "paper1_rescue_revision/results/reports/scientific_evidence_coverage_current.json",
+      "sha256": "d91decf8f58cddeed3297fd4140988e16a4ea73f723af709445bcbf109fbbccc"
+    },
+    "model_credibility": {
+      "path": "paper1_rescue_revision/results/reports/model_credibility_coverage_current.json",
+      "sha256": "2e9e5f8009fe21454377c3f512072411c8e16449eb3d403e7d062126255ccbf7"
+    },
+    "final_arguments": {
+      "path": "paper1_rescue_revision/results/reports/final_argument_evidence_current.json",
+      "sha256": "1b65a462df9c727f50ea39bc688975f6d74d9a221a6dc58e427351c01d634c3e"
+    },
+    "manuscript_structure": {
+      "path": "paper1_rescue_revision/results/reports/manuscript_structure_current.json",
+      "sha256": "8082ceeac07252f98132228935b8c959f632c4f0217390d68151ea16ccbac00d"
+    },
+    "reviewer_issues": {
+      "path": "paper1_rescue_revision/results/reports/reviewer_closure_current.json",
+      "sha256": "697fd4bdc5f0a7e126b6254f0156a632cf569bcd15d978b6201d50db1c2ea150"
+    },
+    "final_file_checks": {
+      "path": "paper1_rescue_revision/results/reports/submission_gate_current.json",
+      "sha256": "cf42e05d99aee4ca46ea57da2581333ca2a7438fa7f064ad5d91527d59a6d240"
+    },
+    "remaining_check_classification": {
+      "path": "paper1_rescue_revision/results/reports/preterminal_submission_check_classification.json",
+      "sha256": "1497f5c16233c888e664e369e04503a018c7ba4b88cb8d70ea92d9c6c5a91bdb"
+    },
+    "submission_information": {
+      "path": "paper1_rescue_revision/configs/submission_package.json",
+      "sha256": "3d1bf6bfcd9c3bd7186104e6d4f35f1d10a296893dd31b184255151c58f724f4"
+    },
+    "reproducibility_configuration": {
+      "path": "paper1_rescue_revision/configs/reproducibility_package.json",
+      "sha256": "c8ba67bd94d090a5cda4ae99719dc32fcb2421100017f031662dff96aac53404"
+    }
+  }
+}

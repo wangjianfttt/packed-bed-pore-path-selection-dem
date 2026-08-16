@@ -1,0 +1,20 @@
+crop:
+  axial_length_m: 0.005
+  transverse_width_m: 0.015
+  lid_clearance_m: 1.0e-6
+voxel_sizes_m:
+  - 1.0e-4
+  - 5.0e-5
+  - 2.5e-5
+comparison:
+  nominal_voxel_size_m: 5.0e-5
+  finest_voxel_size_m: 2.5e-5
+  relative_difference_limit: 0.05
+bed_particle_radius_m: 5.0e-4
+cases:
+  - run_id: paper1_clogging_df0p1_ug0p5_n3000
+    df_over_dp: 0.10
+    supplied_particles: 3000
+  - run_id: paper1_clogging_df0p2_ug0p5_n3000
+    df_over_dp: 0.20
+    supplied_particles: 3000

@@ -1,0 +1,2 @@
+df_over_dp,gas_velocity_m_s,window_s,n,btc_mean,btc_sd,btc_min,btc_max,mean_x_not_yet_crossed_m_mean,mean_x_not_yet_crossed_m_sd,mean_x_not_yet_crossed_m_min,mean_x_not_yet_crossed_m_max,x99_not_yet_crossed_m_mean,x99_not_yet_crossed_m_sd,x99_not_yet_crossed_m_min,x99_not_yet_crossed_m_max
+0.0225,2.0,0.04,5,0.00013333333333332,0.00029814239699994214,0.0,0.0006666666666666,0.01220243862166934,9.970062340719851e-05,0.0120844870203469,0.0122935461456666,0.025329566799999943,0.0007888453851606013,0.024071091,0.026103853

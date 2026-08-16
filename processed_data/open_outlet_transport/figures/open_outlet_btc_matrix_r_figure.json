@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "backend": "R_only",
+  "input": {
+    "path": "PAPER_ROOT/results/production/open_outlet_evidence/tables/open_outlet_baseline_matrix.csv",
+    "sha256": "bb41fd49b5882d6cc17e95b805459de534bcd15a714c225fb51d4a84de3e0fb2",
+    "rows": 25
+  },
+  "audited_claims": {
+    "path": "PAPER_ROOT/results/production/open_outlet_evidence/tables/open_outlet_audited_claims.json",
+    "sha256": "2273db66acf51b9dde02d84f32de5aa7a30dc8ee5dd8c3f983256e5e62848fa3"
+  },
+  "r_validation": {
+    "path": "PAPER_ROOT/results/production/open_outlet_evidence/figures/open_outlet_btc_matrix_r_validation.json",
+    "sha256": "32b4d3e9b97722db7f6be9510545bea3cd205ec91367a38ac52065a653de1b66",
+    "status": "complete_baseline_parameter_scan_r_validation",
+    "check_count": 18
+  },
+  "declared_design": {
+    "df_over_dp": [0.0175, 0.02, 0.0225, 0.025, 0.03],
+    "gas_velocity_m_s": [1, 1.5, 2, 2.5, 3]
+  },
+  "display": {
+    "fill_limits": [0, 0.01],
+    "palette": "cividis",
+    "adaptive_label_contrast": true,
+    "cell_label_digits": 4,
+    "exact_zero_visually_distinct": true
+  },
+  "outputs": {
+    "open_outlet_btc_matrix.pdf": {
+      "path": "PAPER_ROOT/results/production/open_outlet_evidence/figures/open_outlet_btc_matrix.pdf",
+      "sha256": "d53d9c540ac28e173157ec55d57caa1868713ac79cdbd0708e98897b37edf45c"
+    },
+    "open_outlet_btc_matrix.svg": {
+      "path": "PAPER_ROOT/results/production/open_outlet_evidence/figures/open_outlet_btc_matrix.svg",
+      "sha256": "fdc9ffe6422ff41eb9793dfeb769e155b38aceccdbaf1c71c9c0f30a672cdb7c"
+    },
+    "open_outlet_btc_matrix.eps": {
+      "path": "PAPER_ROOT/results/production/open_outlet_evidence/figures/open_outlet_btc_matrix.eps",
+      "sha256": "753f9c51de7f03e98de62d7493ed3feba849b9a22f296c753a9200d064ad78e1"
+    },
+    "open_outlet_btc_matrix.tiff": {
+      "path": "PAPER_ROOT/results/production/open_outlet_evidence/figures/open_outlet_btc_matrix.tiff",
+      "sha256": "7d26ebb225f0a3c7ad086b367cf2e5c5033b0e75a1ab8e690fcd563a75c9aae2"
+    },
+    "open_outlet_btc_matrix.png": {
+      "path": "PAPER_ROOT/results/production/open_outlet_evidence/figures/open_outlet_btc_matrix.png",
+      "sha256": "b91a1370098d3bbd2934e741319570647bbe1d7780ac0d4ebe2a21b7b5ad662c"
+    }
+  }
+}

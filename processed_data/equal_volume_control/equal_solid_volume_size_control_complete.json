@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-07-15T13:31:01.431014+00:00",
+  "physical_comparison": "df/dp=0.10, N=3000 versus df/dp=0.20, N=375 at equal supplied fine-solid volume and equal injection duration",
+  "files": {
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/entry_dynamics/entry_dynamics_pair_comparison.json": "9c00c1467a1acea022cb81f689c7e1fecbae2ddd2cb885eecffbd7a38830c4f5",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/entry_dynamics/upstream_stokes_reference_particles.csv": "d3cfe45d30a9b3fb96d5e88161303355df0a7bfb7a2a88d90362a0ea790819d9",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/bed_proximity/bed_proximity_pair_comparison.json": "e64160c520801548f49f79e6fa62d9bf65519d10b0626bff93c3e45fedcf1629",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/inlet_geometric_selection/inlet_geometric_selection_summary.json": "be36c45c5d44323bc67b92f3b15f2d3b9261408be4f29f24ee3e2ebeb522aa04",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/stagewise_penetration/stagewise_penetration_selection.json": "c7b80b4acdccfdf03a995b5b4d040a0ffd9af4bd307be0675cebc4a7f3c6155f",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/stagewise_penetration/stagewise_conditional_transitions.csv": "25ffd010a840e919f9a3f6e251d49928e2dddecdc480502286394dd47686fd52",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/stagewise_penetration/static_route_entry_association.csv": "d749ca5a661e1031ba1aa76dd79b348ff94cd50838b8c8ae18d5d15f84497265",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/equal_volume_combined_summary.json": "a95ecb72d18e0239e092831cef4715ba3326c4bc331c1b8888e74d0b53603209",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/stage_bottleneck_decomposition.json": "3f3788b9a4a6494fd47950d6c504ba63a24fd4b861d5675f8b25149302fd9cf9",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/stage_bottleneck_decomposition.csv": "456c12ab11470afa9b351a0f42b2541ba856af3e445ba2e0480693f1d46f7426",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/equal_volume_serial_filtering.pdf": "8810fb97e0d24eca680ab9f41a40854a67a38132144a0411f9baa27a08964b02",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/equal_volume_serial_filtering.eps": "3e8802249a7388957fcadece500772f4703cfb2b766f3567e53ef6aff8616583",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_solid_volume_size_control/equal_volume_serial_filtering.tiff": "616efcd7a2bcbccc4ea28b5cf913a45937ab54d4d1c3e3a5447b44832f60f735"
+  }
+}

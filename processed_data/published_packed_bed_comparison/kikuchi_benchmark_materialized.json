@@ -1,0 +1,16 @@
+{
+  "status": "materialized_not_started",
+  "case_count": 6,
+  "bed_case_count": 1,
+  "rolling_model": "kikuchi",
+  "profile_based_parameter_tuning_used": false,
+  "inputs_sha256": {
+    "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_bed_b401/in.generate_bed": "67467c5307eeab372534fa6c6e993b968d19418881c367b0d0a51d3de282bf49",
+    "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_disp_b401_n6000_e0p3_cv1p0/in.dispersion": "021e7c12d779b49f2f492f91ed5dc47de4d6f82ba5a9c532880f18fd700ed147",
+    "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_disp_b401_n6000_e0p5_cv0p5/in.dispersion": "6b8c346f27ec929b7165f94eb3f3f93b1bba21eaadd2e3221f011b35f26a77ea",
+    "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_disp_b401_n6000_e0p5_cv1p0/in.dispersion": "63e7c5138efc01dad88352e2e3d5cc6b2118c0e53feb74c12ce67a77736675b2",
+    "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed/in.dispersion": "92258bfdce7b3e482f579423a65159e329476fa218e3e9e67324d3a330b2b774",
+    "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_disp_b401_n6000_e0p5_cv2p0/in.dispersion": "68944b7edf844a4e9b36e9ca9241440832bcecd766e1dfe95dc932b6430e6bfc",
+    "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_disp_b401_n6000_e0p7_cv1p0/in.dispersion": "eb8b05dbeb54aa5a694689049b2bdd9b04237dce3871bc2066178373179d6230"
+  }
+}

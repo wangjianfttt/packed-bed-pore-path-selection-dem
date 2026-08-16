@@ -1,0 +1,343 @@
+{
+  "absolute_gas_swept_btc_validated": false,
+  "component_count": 15,
+  "components": [
+    {
+      "component": "Velocity-dependent axial Stokes force",
+      "component_id": "C01",
+      "evidence_class": "analytical_verification",
+      "evidence_status": "passed_numerical_verification",
+      "excluded_claim": "This does not resolve pore-scale gas velocity or pressure feedback.",
+      "manuscript_anchors": [
+        "single-particle relaxation solution"
+      ],
+      "quantitative_check": "normalized RMSE=1.4e-06; n=151",
+      "sources": [
+        {
+          "path": "results/validation/single_particle_stokes_metrics.json",
+          "sha256": "b198d4ac997f281f552018938e102b7be3aa7835c1e5c32fe1f713a3b73846cb"
+        },
+        {
+          "path": "results/production/validation_summary/completed_benchmarks_r_validation.json",
+          "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+        }
+      ],
+      "supported_claim": "The prescribed one-way axial Stokes force is implemented correctly."
+    },
+    {
+      "component": "Orthogonal drag and gravity",
+      "component_id": "C02",
+      "evidence_class": "analytical_verification",
+      "evidence_status": "passed_numerical_verification",
+      "excluded_claim": "This does not validate packed-bed transport magnitude.",
+      "manuscript_anchors": [
+        "contact-free case combined axial",
+        "Orthogonal drag and gravity"
+      ],
+      "quantitative_check": "maximum normalized RMSE=2.67e-05",
+      "sources": [
+        {
+          "path": "results/validation/single_particle_orthogonal_forces_metrics.json",
+          "sha256": "8e98322b0f5dc11dae06963e5bc52a4963ded8d87931c9048db119a618fd2f2e"
+        },
+        {
+          "path": "results/production/validation_summary/completed_benchmarks_r_validation.json",
+          "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+        }
+      ],
+      "supported_claim": "Force direction, integration and drag-to-weight scale identity are correct."
+    },
+    {
+      "component": "Hertz contact and production time step",
+      "component_id": "C03",
+      "evidence_class": "numerical_component_verification",
+      "evidence_status": "passed_numerical_verification",
+      "excluded_claim": "Particles are unbreakable; cohesion, wear, roughness, irregular shape, fracture-generated fines and crushing-mediated structural evolution are outside scope.",
+      "manuscript_anchors": [
+        "head-on Hertz collision",
+        "transport time step is selected"
+      ],
+      "quantitative_check": "e_n=0.499983; dt/t_R=0.06476",
+      "sources": [
+        {
+          "path": "results/validation/fine_bed_collision_limitforce_calibrated/fine_bed_collision_timestep_audit.json",
+          "sha256": "9a87c48506b96984bd457ab415e3a28d305808a4d1a7689a9152469df9ed755c"
+        },
+        {
+          "path": "results/production/validation_summary/completed_benchmarks_r_validation.json",
+          "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+        },
+        {
+          "path": "results/literature_evidence/crushing_dem_scope_record.json",
+          "sha256": "be14c8e88cebfcb6d8e1d836c85aacb8e578190552a7b431282f773293f6c517"
+        },
+        {
+          "path": "../submission_ready/Powder_Technology_upload_ready/source/paper1_references.bib",
+          "sha256": "01d5f04c53dbfc489e705f8b25a418fdac2220c713b11c2c3de30e0506838dd2"
+        },
+        {
+          "path": "../submission_ready/Powder_Technology_upload_ready/source/main_methods_compact.tex",
+          "sha256": "50efae84bd81bec238897c0d6ce9c9692fec3962a67d3f9024237a28ff63cdda"
+        }
+      ],
+      "supported_claim": "The selected dry normal-contact response and fine-particle time step are resolved."
+    },
+    {
+      "component": "Packed-bed preparation and equilibration",
+      "component_id": "C04",
+      "evidence_class": "numerical_integrity",
+      "evidence_status": "passed_numerical_integrity",
+      "excluded_claim": "They are numerical realizations, not experimental packing replicas.",
+      "manuscript_anchors": [
+        "Three independent insertion seeds generate beds that are settled"
+      ],
+      "quantitative_check": "3/3 independently generated 10,000-particle beds passed terminal settling checks",
+      "sources": [
+        {
+          "path": "results/validation/bed_reequilibration_audit.json",
+          "sha256": "30e18ca899cbacb94bb1da5871d341b91c4fd29c7d5b3516e04aa99f34b67fef"
+        }
+      ],
+      "supported_claim": "The retained beds are mechanically settled under the production stiffness."
+    },
+    {
+      "component": "Independent packed-bed structure",
+      "component_id": "C05",
+      "evidence_class": "repeatability_check",
+      "evidence_status": "passed_numerical_integrity",
+      "excluded_claim": "Three beds do not establish population-wide packing uncertainty.",
+      "manuscript_anchors": [
+        "independent b501 and b601 packed beds"
+      ],
+      "quantitative_check": "packing fraction mean=0.593538; SD=0.000192",
+      "sources": [
+        {
+          "path": "results/production/bed_realizations_stage2/independent_bed_structure_audit.json",
+          "sha256": "404bb694bc0e01677a2caae5cecf72c1cb49019eac5fc1a20ea06c73532a58ce"
+        }
+      ],
+      "supported_claim": "Bulk structure and pore-network descriptors are repeatable across three unique beds."
+    },
+    {
+      "component": "Frozen-bed implementation",
+      "component_id": "C06",
+      "evidence_class": "solver_implementation_check",
+      "evidence_status": "passed_numerical_integrity",
+      "excluded_claim": "The baseline does not represent bed rearrangement or stress evolution.",
+      "manuscript_anchors": [
+        "Frozen bed skeleton (baseline)"
+      ],
+      "quantitative_check": "changed bed particles=0; pair-exclusion speedup=7.137",
+      "sources": [
+        {
+          "path": "results/validation/frozen_bed_immutability_audit.json",
+          "sha256": "4ba29fdf053070711d91826f4e9b49a280c3ebcde8469af60daf6e6e755787b6"
+        },
+        {
+          "path": "results/validation/frozen_bed_pair_exclusion_audit.json",
+          "sha256": "0505a989f4a681f820c40d0c7c023c65095458121420cf75dabab4671e7cc0a2"
+        }
+      ],
+      "supported_claim": "The baseline skeleton is exactly immobile and pair exclusion preserves trajectories."
+    },
+    {
+      "component": "Type-selective open outlet",
+      "component_id": "C07",
+      "evidence_class": "solver_boundary_check",
+      "evidence_status": "passed_numerical_integrity",
+      "excluded_claim": "This does not validate the absolute packed-bed breakthrough curve.",
+      "manuscript_anchors": [
+        "type-1-only outlet support"
+      ],
+      "quantitative_check": "bed retained; fine particle crossed without reversal and was removed",
+      "sources": [
+        {
+          "path": "results/validation/type_selective_outlet_support_metrics.json",
+          "sha256": "1e1e38ba17b6a733359126245ee404c64605c7db7684441377ccf4fc5d572bba"
+        }
+      ],
+      "supported_claim": "The outlet support retains type-1 bed particles while permitting type-2 passage."
+    },
+    {
+      "component": "Physical packed section and lid",
+      "component_id": "C08",
+      "evidence_class": "geometry_boundary_check",
+      "evidence_status": "passed_numerical_integrity",
+      "excluded_claim": "Near-wall porosity and wall-adjacent paths remain physical parts of the geometry.",
+      "manuscript_anchors": [
+        "prevents an unintended freeboard bypass"
+      ],
+      "quantitative_check": "clearance=1.000--1.000 um",
+      "sources": [
+        {
+          "path": "results/validation/packed_bed_lid_geometry_audit.json",
+          "sha256": "8fac2985067a561c6b1bcd78355693a7af9574cfbe2147e96dc3a81fcedcbbac"
+        }
+      ],
+      "supported_claim": "The simulated packed section excludes an unintended freeboard bypass."
+    },
+    {
+      "component": "Terminal trajectory integrity and particle accounting",
+      "component_id": "C09",
+      "evidence_class": "campaign_integrity",
+      "evidence_status": "passed_numerical_integrity",
+      "excluded_claim": "Numerical integrity does not provide external validation of BTC magnitude.",
+      "manuscript_anchors": [
+        "baseline 35-trajectory transport design"
+      ],
+      "quantitative_check": "35/35 formal trajectories passed",
+      "sources": [
+        {
+          "path": "results/production/formal_case_gates/formal_case_gate_audit.json",
+          "sha256": "5952fe9ba8d5a31a81c6e7654e02c447218ba6e0b18c003320cb757a9234cc4d"
+        },
+        {
+          "path": "results/production/open_outlet_evidence/tables/open_outlet_synthesis_input_provenance.json",
+          "sha256": "e05ffc191860ad6a187d25afc00a048086406b37168f48fdd62d9e2d41efddc6"
+        }
+      ],
+      "supported_claim": "All principal trajectories have monotone logs, unique execution and hash-bound particle-ID accounting."
+    },
+    {
+      "component": "Delaunay pore accessibility",
+      "component_id": "C10",
+      "evidence_class": "numerical_resolution_check",
+      "evidence_status": "passed_numerical_verification",
+      "excluded_claim": "Static accessibility alone does not determine finite-time passage.",
+      "manuscript_anchors": [
+        "Delaunay tessellation"
+      ],
+      "quantitative_check": "15-vs-30 relative widest-path error=0.006707",
+      "sources": [
+        {
+          "path": "results/production/delaunay_stage2/delaunay_resolution_convergence.json",
+          "sha256": "f9c88e69605f4c3ad150c72bcd1a151ff00702ec6b147828a0441c31985c20d8"
+        }
+      ],
+      "supported_claim": "The reported static accessibility metrics are converged to the declared face resolution."
+    },
+    {
+      "component": "Numerical-CT voxelization",
+      "component_id": "C11",
+      "evidence_class": "analytical_geometry_verification",
+      "evidence_status": "passed_numerical_verification",
+      "excluded_claim": "No experimental CT segmentation or solved pressure field is validated.",
+      "manuscript_anchors": [
+        "Numerical-CT voxelization"
+      ],
+      "quantitative_check": "maximum volume error=0.8406% at 50 um and 0.1244% at 25 um",
+      "sources": [
+        {
+          "path": "results/production/voxel_geometry_validation/voxel_geometry_validation.json",
+          "sha256": "928df42b02cd23fd672b2a9486986885205ab831a3ab3cdee504dc230aaad66e"
+        },
+        {
+          "path": "results/production/validation_summary/completed_benchmarks_r_validation.json",
+          "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+        }
+      ],
+      "supported_claim": "Sphere rasterization and overlap-union volume handling satisfy declared errors."
+    },
+    {
+      "component": "Single pore-throat passage",
+      "component_id": "C12",
+      "evidence_class": "external_component_comparison",
+      "evidence_status": "bounded_external_comparison",
+      "excluded_claim": "The observed release-position response and gas-swept BTC remain unvalidated.",
+      "manuscript_anchors": [
+        "Siahaan et al."
+      ],
+      "quantitative_check": "mean error=-9.04%; RMSE=0.0534 s; position r=0.394; position range=0.00268/0.110 s (2.43%)",
+      "sources": [
+        {
+          "path": "results/production/siahaan2020_single_orifice/siahaan2020_validation_summary.json",
+          "sha256": "4117d58fc05dfd23963dd81cf3e1fd84ee39c8266f92fa2f01ad1ad32e312231"
+        },
+        {
+          "path": "results/production/siahaan2020_single_orifice/siahaan2020_position_response.json",
+          "sha256": "e9acf84299668205e3baeb55c39c2668fe232c324b267e9ed61a3eb673c72839"
+        },
+        {
+          "path": "results/production/validation_summary/completed_benchmarks_r_validation.json",
+          "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+        }
+      ],
+      "supported_claim": "The ensemble gravity/contact passage-time scale is reproduced."
+    },
+    {
+      "component": "Packed-bed radial dispersion",
+      "component_id": "C13",
+      "evidence_class": "external_packed_bed_comparison",
+      "evidence_status": "bounded_external_comparison",
+      "excluded_claim": "The amplitude criterion, absolute recovery and gas-solid coupling are not validated.",
+      "manuscript_anchors": [
+        "Kikuchi et al.",
+        "absolute recovery and gas-solid coupling remain unvalidated"
+      ],
+      "quantitative_check": "r=0.9556; range-normalized RMSE=0.2359; digitization-robust lower bound=0.2210",
+      "sources": [
+        {
+          "path": "results/production/published_benchmark/published_dispersion_validation_metrics.csv",
+          "sha256": "84ed73d308856d66f3feeb4121369107a1a6b4ab93249191f4366cde9e147571"
+        },
+        {
+          "path": "results/production/published_benchmark/kikuchi_digitization_robustness.json",
+          "sha256": "9c79f03499b6c9275a8cdc511cdff07fbcbcf0fc660410cd49aef42c6965b5e9"
+        },
+        {
+          "path": "results/production/validation_summary/completed_benchmarks_r_validation.json",
+          "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+        }
+      ],
+      "supported_claim": "The collection-conditional radial-profile shape is highly correlated with the experiment."
+    },
+    {
+      "component": "Transient outlet and bed-state literature",
+      "component_id": "C14",
+      "evidence_class": "contextual_experimental_comparison",
+      "evidence_status": "contextual_literature_only",
+      "excluded_claim": "Their observables and operating conditions are not transferred as the present cumulative BTC.",
+      "manuscript_anchors": [
+        "Transient outlet response and bed state"
+      ],
+      "quantitative_check": "4 primary sources passed source checks",
+      "sources": [
+        {
+          "path": "results/literature_evidence/primary_source_audit.json",
+          "sha256": "33ea7d6f5d7a90334d6d8946ab305f1e32cd58e3fc5748c6bb7556723e0a0b03"
+        }
+      ],
+      "supported_claim": "Published transient discharge, recovery, holdup and pressure responses establish engineering context."
+    },
+    {
+      "component": "Resolved gas phase and pressure",
+      "component_id": "C15",
+      "evidence_class": "declared_model_boundary",
+      "evidence_status": "explicitly_outside_scope",
+      "excluded_claim": "Local pore flow, pressure feedback, turbulence and absolute pressure drop are outside scope.",
+      "manuscript_anchors": [
+        "Resolved gas phase",
+        "No validation claim"
+      ],
+      "quantitative_check": "No resolved gas-phase solver or pressure-drop validation claim",
+      "sources": [
+        {
+          "path": "../submission_ready/Powder_Technology_upload_ready/source/main_methods_compact.tex",
+          "sha256": "50efae84bd81bec238897c0d6ce9c9692fec3962a67d3f9024237a28ff63cdda"
+        }
+      ],
+      "supported_claim": "The paper reports controlled within-design DEM contrasts and a porosity-only resistance estimate."
+    }
+  ],
+  "external_comparisons_are_bounded": true,
+  "generated_at_utc": "2026-08-16T03:29:51.461164+00:00",
+  "independent_r_benchmark_checks": 27,
+  "independent_r_benchmark_checks_passed": true,
+  "interpretation": "Every represented model component has direct numerical evidence, a bounded external comparison, contextual literature, or an explicit outside-scope declaration. No component row validates absolute gas-swept BTC, pressure drop, or resolved gas-solid coupling.",
+  "pressure_drop_validated": false,
+  "resolved_component_count": 15,
+  "resolved_gas_solid_coupling_validated": false,
+  "schema_version": 1,
+  "status": "complete_model_credibility_coverage",
+  "unresolved_component_ids": []
+}

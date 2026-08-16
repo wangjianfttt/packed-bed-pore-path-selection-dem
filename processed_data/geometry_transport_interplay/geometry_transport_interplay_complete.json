@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "status": "complete",
+  "scope": "terminal K5 numerical tables; formal figure is rendered locally with R",
+  "figure_render_required_locally": true,
+  "artifact_count": 11,
+  "completed_at_utc": "2026-08-16T03:29:23.817643+00:00",
+  "artifacts": {
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay_all_cases.csv": "a9f20fbaaa45a114498fcce447366bf8150f1b75104ff9a3d884f93a907e1125",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay.csv": "3d21411264a7d2b79c2bd4f1d8c94772704cd42b2923e5fbd3b0348b285e3bef",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay.json": "2e3803f417d762936f12b37ee6af2238a6c052a2d0f5801c9ff64f88256b24df",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay.pdf": "f3081d2e0713898a75af2cd2a672d12893b7e1a779f41e1ce9711db4383e3470",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay.eps": "3284467ce93654934357b1ce3161e5dca90701b5cb0a157f1e396c9b8279acfa",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay.tiff": "7584f4bc3039d99aee4135bd83ff73ff5c3717865bccc0a768ad7ae5549680d2",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay.png": "dbf6425298250de98511f145bf31000966654c5b347bd8c5bdf0a1c9f0842fad",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay.svg": "ece597c4c12e2cbf3fbb46140be520e5d6e281a3407d5bd9c25754d79b6e1eb0",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay_figure_source_data.csv": "a135bbcd582853b301195ab7d1c6e691c28bb1752c394d5accc8575763c1edb0",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay_qa.txt": "22cfc96505603cd22f69d4df158ab6ed8c7714187d6ba2d717f94ab93bcde750",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay_r_validation.json": "245cd5c90173f19f2e0d9147f84dc21e845276bdb8b5daa3f0737ff9b41228d6"
+  },
+  "local_figure_render": {
+    "backend": "R_only",
+    "r_script": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_geometry_transport_interplay.R",
+    "r_script_sha256": "0210f30d1503f0f4857912cdd503c5c604c99aa3720416816dc82f2fc5239886",
+    "terminal_mode": true,
+    "source_data_row_count": 5,
+    "static_size_level_count": 2,
+    "loading_shape_check_count": 10,
+    "equal_count_direction_passed": true,
+    "equal_count_direction_classification": "same_direction_realized_stronger",
+    "independent_r_validation": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometry_transport_interplay/geometry_transport_interplay_r_validation.json",
+    "independent_r_validation_sha256": "245cd5c90173f19f2e0d9147f84dc21e845276bdb8b5daa3f0737ff9b41228d6"
+  }
+}

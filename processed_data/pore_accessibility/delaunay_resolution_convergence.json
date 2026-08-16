@@ -1,0 +1,23 @@
+{
+  "delaunay_resolution_convergence_passed": true,
+  "resolutions": [
+    10,
+    15,
+    30
+  ],
+  "reference_resolution": 30,
+  "acceptance_resolution": 15,
+  "predeclared_limits": {
+    "maximum_relative_widest_path_error": 0.02,
+    "maximum_absolute_passable_fraction_error": 0.005,
+    "maximum_absolute_accessible_volume_error": 0.005
+  },
+  "resolution_15_metrics": {
+    "face_resolution": 15,
+    "widest_path_diameter_ratio": 0.25822383485445477,
+    "relative_widest_path_error_vs_30": 0.0067072209236199104,
+    "max_abs_passable_fraction_error_vs_30": 0.00028040108571303346,
+    "max_abs_accessible_volume_error_vs_30": 0.0,
+    "all_formal_sizes_outlet_connected": true
+  }
+}

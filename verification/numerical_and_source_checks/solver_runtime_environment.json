@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-08-16T03:29:03.948102+00:00",
+  "status": "complete_solver_runtime_identity",
+  "solver_family": "LIGGGHTS-INL",
+  "standard_case_count": 58,
+  "standard_version": "4.0.0",
+  "standard_git_commit": "unknown",
+  "standard_executable_sha256": "9e4f427b3692c4ef92bfe9a69707053b9e61cd04a87da24f7d4149ddb17a5efa",
+  "excluded_candidate_sha256": "35946dba19fe3770c3ecb5167a08b21c65a72ccc330cdd530046e6ec46fa1c5d",
+  "excluded_candidate_approved_for_production": false,
+  "retained_kikuchi_executable_sha256": "201946de7e3d589da0d53f96cabaf6938e0c3e07bb298ec880edc20d68942498",
+  "third_party_solver_redistributed": false,
+  "sources": [
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/optimized_binary_validation_20260714/optimized_binary_validation_metrics.json",
+      "sha256": "f0fd9fadffdbf7b20d89fbb14b5549fa720eabaa68f096b23e25bf5612a89bc6",
+      "size_bytes": 783
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/optimized_binary_validation_20260714/README.md",
+      "sha256": "c40f14e4e0969922d3b626377891d258b02e8a4de1497ba27704dc0ef38c6b39",
+      "size_bytes": 1190
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/configs/kikuchi_rolling_stage1_local_mac.yaml",
+      "sha256": "4e55b71a4ef1e6c4956b33d5dee939f422554e53a00d8c24b92cfc67dacaf199",
+      "size_bytes": 2329
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/kikuchi_duplicate_portable/archive/KIKUCHI_ROLLING_STAGE1_COMPLETE.json",
+      "sha256": "bdf78537946da254657e1d1d7fea07ac886c1b019163def71bb8cd0215ccde66",
+      "size_bytes": 1681
+    }
+  ]
+}

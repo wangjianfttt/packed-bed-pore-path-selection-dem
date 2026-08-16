@@ -1,0 +1,617 @@
+{
+  "schema_version": 3,
+  "status": "remaining_scientific_evidence_contract_ready",
+  "pending_claim_ids": [
+    "P4",
+    "K5"
+  ],
+  "check_count": 69,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "name": "P4 interface-resolution relative limit is 0.15",
+      "passed": true
+    },
+    {
+      "name": "P4 Euler absolute limit is 0.5 percentage points",
+      "passed": true
+    },
+    {
+      "name": "P4 Euler relative limit is 0.25",
+      "passed": true
+    },
+    {
+      "name": "P4 box-counting fit minimum is 0.99",
+      "passed": true
+    },
+    {
+      "name": "P4 requires the 25/50/100 micrometre resolution triplet",
+      "passed": true
+    },
+    {
+      "name": "P4 numerical-stability limits are stated in Methods",
+      "passed": true
+    },
+    {
+      "name": "P4 has all three result-independent interpretation outcomes",
+      "passed": true
+    },
+    {
+      "name": "P4 resolution and nine-phase results must share identical terminal sources",
+      "passed": true
+    },
+    {
+      "name": "P4 rejects Euler zero crossings before magnitude interpretation",
+      "passed": true
+    },
+    {
+      "name": "P4 states digital connectivity and finite-domain box conventions",
+      "passed": true
+    },
+    {
+      "name": "K5 retains the declared five size-loading cases",
+      "passed": true
+    },
+    {
+      "name": "K5 near-matched loading tolerance remains 0.25",
+      "passed": true
+    },
+    {
+      "name": "K5 records the 22.2 percent high-loading mismatch",
+      "passed": true
+    },
+    {
+      "name": "K5 near-match requires both intended and achieved loading",
+      "passed": true
+    },
+    {
+      "name": "K5 remains descriptive rather than population-level inference",
+      "passed": true
+    },
+    {
+      "name": "K5 terminal summary binds both scientific input tables by SHA-256",
+      "passed": true
+    },
+    {
+      "name": "M2 remains outcome-blind and locked before first formal output",
+      "passed": true
+    },
+    {
+      "name": "M2 retains the 0.04 s horizon and 3000 matched particle IDs",
+      "passed": true
+    },
+    {
+      "name": "M2 retains seven models, three states and three factor pairs",
+      "passed": true
+    },
+    {
+      "name": "M2 retains the exact BTC contrast and conservative RMST direction rule",
+      "passed": true
+    },
+    {
+      "name": "M2 retains one-particle resolution and excludes three-factor inference",
+      "passed": true
+    },
+    {
+      "name": "M2 design and inference boundary are stated in Methods",
+      "passed": true
+    },
+    {
+      "name": "M2 distinguishes net interaction from particle-identity cancellation",
+      "passed": true
+    },
+    {
+      "name": "P4 terminal particle-ID and exact sphere--slab balance are defined in Methods",
+      "passed": true
+    },
+    {
+      "name": "P4 saved prefixes preserve particle-volume/CT consistency without being promoted to terminal evidence",
+      "passed": true
+    },
+    {
+      "name": "P4 terminal primary results are required by the scientific coverage record",
+      "passed": true
+    },
+    {
+      "name": "K5 terminal primary results are required by the scientific coverage record",
+      "passed": true
+    },
+    {
+      "name": "M2 terminal primary results are required by the scientific coverage record",
+      "passed": true
+    },
+    {
+      "name": "P4 terminal completion records are required by final assembly",
+      "passed": true
+    },
+    {
+      "name": "K5 terminal completion records are required by final assembly",
+      "passed": true
+    },
+    {
+      "name": "M2 terminal completion records are required by final assembly",
+      "passed": true
+    },
+    {
+      "name": "EasyCloud P4 promotion exposes the verified trajectory at the exact corrective-case path used by five-case finalization",
+      "passed": true
+    },
+    {
+      "name": "terminal raw-data inventory accepts the promoted P4 trajectory only through its complete hash-bound lineage and preserved workstation branch",
+      "passed": true
+    },
+    {
+      "name": "raw-data inventory covers every paired saved whole-system frame, states that the type2-named companion contains all particle types, and records how type 2 is selected for all 58 trajectories",
+      "passed": true
+    },
+    {
+      "name": "P4 cloud promotion, continuation provenance and terminal case check remain locally readable through final submission",
+      "passed": true
+    },
+    {
+      "name": "P4 cloud return archive and local download are published only after complete temporary-file verification",
+      "passed": true
+    },
+    {
+      "name": "P4 terminal completion path feeds K5 and remote evidence assembly exactly",
+      "passed": true
+    },
+    {
+      "name": "K5 completion path feeds remote evidence assembly exactly",
+      "passed": true
+    },
+    {
+      "name": "remote evidence completion path feeds local manuscript finalization exactly",
+      "passed": true
+    },
+    {
+      "name": "local finalization checks every declared scientific source before assembly and requires all release outputs after publication",
+      "passed": true
+    },
+    {
+      "name": "M2 analyzer writes every declared analysis product",
+      "passed": true
+    },
+    {
+      "name": "P4 has one evidence-bound Results insertion point: @@INSERT_ACHIEVED_LOADING_AND_INSERTION_SHORTFALL_AUDIT@@",
+      "passed": true
+    },
+    {
+      "name": "P4 has one evidence-bound Results insertion point: @@INSERT_LOCAL_POROSITY_LOSS_AND_CONNECTED_VOID_LOSS@@",
+      "passed": true
+    },
+    {
+      "name": "P4 has one evidence-bound Results insertion point: @@INSERT_CONNECTED_AREA_CONSTRICTION_COMPARISON@@",
+      "passed": true
+    },
+    {
+      "name": "P4 has one evidence-bound Results insertion point: @@INSERT_HIGH_LOADING_TOPOLOGY_RESOLUTION_INTERPRETATION@@",
+      "passed": true
+    },
+    {
+      "name": "P4 has one evidence-bound Results insertion point: @@INSERT_HIGH_LOADING_POSTFEED_VOLUME_BALANCE@@",
+      "passed": true
+    },
+    {
+      "name": "P4 has one evidence-bound Conclusions insertion point: @@INSERT_HIGH_LOADING_TOPOLOGY_CONCLUSION@@",
+      "passed": true
+    },
+    {
+      "name": "P4 has one evidence-bound Conclusions insertion point: @@INSERT_HIGH_LOADING_POSTFEED_MECHANISM_CONCLUSION@@",
+      "passed": true
+    },
+    {
+      "name": "P4 has one evidence-bound Abstract insertion point: @@INSERT_HIGH_LOADING_POSTFEED_MECHANISM_ABSTRACT@@",
+      "passed": true
+    },
+    {
+      "name": "P4 terminal figure is staged and assigned once: paper1_rescue_fig7_clogging_ct.pdf",
+      "passed": true
+    },
+    {
+      "name": "P4 terminal figure is staged and assigned once: paper1_rescue_fig7c_ct_resolution.pdf",
+      "passed": true
+    },
+    {
+      "name": "K5 has one evidence-bound Results insertion point: @@INSERT_SCREENING_CLOGGING_PATHWAY@@",
+      "passed": true
+    },
+    {
+      "name": "K5 has one evidence-bound Results insertion point: @@INSERT_FIVE_CASE_LOADING_BRANCH_SYNTHESIS@@",
+      "passed": true
+    },
+    {
+      "name": "K5 has one evidence-bound Results insertion point: @@INSERT_NEAR_MATCHED_SOLID_LOADING_SIZE_COMPARISON@@",
+      "passed": true
+    },
+    {
+      "name": "K5 has one evidence-bound Results insertion point: @@INSERT_KOZENY_CARMAN_RESISTANCE_RATIO_AND_RELATION_TO_CONNECTIVITY_LOSS@@",
+      "passed": true
+    },
+    {
+      "name": "K5 has one evidence-bound Conclusions insertion point: @@INSERT_FIVE_CASE_LOADING_BRANCH_CONCLUSION@@",
+      "passed": true
+    },
+    {
+      "name": "K5 has one evidence-bound Abstract insertion point: @@INSERT_K5_EQUAL_COUNT_DIRECTION_ABSTRACT@@",
+      "passed": true
+    },
+    {
+      "name": "K5 terminal figure is staged and assigned once: paper1_rescue_fig7b_screening_clogging_pathway.pdf",
+      "passed": true
+    },
+    {
+      "name": "K5 terminal figure is staged and assigned once: paper1_rescue_fig8_breakthrough_hydraulic.pdf",
+      "passed": true
+    },
+    {
+      "name": "M2 has one evidence-bound Results insertion point: @@INSERT_PAIRWISE_MODEL_FORM_INTERACTIONS@@",
+      "passed": true
+    },
+    {
+      "name": "M2 has one evidence-bound Abstract insertion point: @@INSERT_PAIRWISE_MODEL_FORM_ABSTRACT_RESULT@@",
+      "passed": true
+    },
+    {
+      "name": "M2 conclusion macro is generated from terminal evidence: \\RescuePairwiseInteractionCount{}",
+      "passed": true
+    },
+    {
+      "name": "M2 conclusion macro is generated from terminal evidence: \\RescuePairwiseMaxInteractionParticles{}",
+      "passed": true
+    },
+    {
+      "name": "M2 conclusion macro is generated from terminal evidence: \\RescuePairwiseInteractionsAboveOneParticle{}",
+      "passed": true
+    },
+    {
+      "name": "M2 conclusion macro is generated from terminal evidence: \\RescuePairwiseResolvedRMSTDirections{}",
+      "passed": true
+    },
+    {
+      "name": "M2 fragment, abstract result, interaction completion and nine-parent terminal record enter final assembly together",
+      "passed": true
+    },
+    {
+      "name": "P4 terminal particle-ID, fixed-domain evolution and CT-volume mechanisms enter final assembly together",
+      "passed": true
+    },
+    {
+      "name": "K5 five-case, equal-count and near-matched-loading results enter the reviewer response and remain bound to the terminal summary",
+      "passed": true
+    },
+    {
+      "name": "K5 numerical analysis is separated from the R-only terminal figure",
+      "passed": true
+    }
+  ],
+  "terminal_handoff_chain": [
+    {
+      "stage": "EasyCloud P4 trajectory promotion",
+      "record": "analysis_results/P4_CLOUD_PROMOTION_COMPLETE.json",
+      "handoff": "corrective_full_rerun_20260730/paper1_clogging_df0p1_ug0p5_n30000"
+    },
+    {
+      "stage": "P4 five-case finalization",
+      "record": "analysis_results/geometric_clogging/geometric_clogging_postprocess_complete.json"
+    },
+    {
+      "stage": "K5 geometry-transport-resistance synthesis",
+      "record": "analysis_results/geometry_transport_interplay/geometry_transport_interplay_complete.json"
+    },
+    {
+      "stage": "remote evidence assembly",
+      "record": "analysis_results/ALL_REMOTE_EVIDENCE_COMPLETE.json"
+    }
+  ],
+  "claim_contracts": {
+    "P4": {
+      "role": "terminal high-loading numerical-CT response",
+      "resolution_um": [
+        25,
+        50,
+        100
+      ],
+      "grid_phase_count_at_50um": 9,
+      "interpretation_is_conditional_on_numerical_stability": true,
+      "required_outputs": [
+        "geometric_clogging_postprocess_complete.json",
+        "geometric_clogging_results.csv",
+        "ct_resolution_convergence.csv",
+        "terminal_p4_r_validation.json",
+        "high_loading_topology_complete.json",
+        "ct_topology_resolution.csv",
+        "ct_grid_phase_sensitivity.json",
+        "high_loading_topology_resolution_comparison.csv",
+        "high_loading_topology_interpretation.json",
+        "high_loading_topology_interpretation_complete.json",
+        "ct_resolution_convergence_binding.json",
+        "TERMINAL_HIGH_LOADING_TEMPORAL_COMPLETE.json",
+        "high_loading_ct_temporal_scan_current.csv",
+        "postfeed_particle_kinematics_summary.json",
+        "postfeed_rearrangement_summary.json",
+        "postfeed_rearrangement_metrics.csv",
+        "postfeed_rearrangement_intervals.csv",
+        "high_loading_postfeed_volume_balance_fragment.tex",
+        "high_loading_postfeed_mechanism_conclusion.tex",
+        "high_loading_postfeed_mechanism_abstract.tex",
+        "terminal_high_loading_ct_temporal_diagnostic.pdf"
+      ],
+      "manuscript_bindings": {
+        "results_tokens": [
+          "@@INSERT_ACHIEVED_LOADING_AND_INSERTION_SHORTFALL_AUDIT@@",
+          "@@INSERT_LOCAL_POROSITY_LOSS_AND_CONNECTED_VOID_LOSS@@",
+          "@@INSERT_CONNECTED_AREA_CONSTRICTION_COMPARISON@@",
+          "@@INSERT_HIGH_LOADING_TOPOLOGY_RESOLUTION_INTERPRETATION@@",
+          "@@INSERT_HIGH_LOADING_POSTFEED_VOLUME_BALANCE@@"
+        ],
+        "conclusion_tokens": [
+          "@@INSERT_HIGH_LOADING_TOPOLOGY_CONCLUSION@@",
+          "@@INSERT_HIGH_LOADING_POSTFEED_MECHANISM_CONCLUSION@@"
+        ],
+        "abstract_tokens": [
+          "@@INSERT_HIGH_LOADING_POSTFEED_MECHANISM_ABSTRACT@@"
+        ],
+        "main_figures": [
+          "paper1_rescue_fig7_clogging_ct.pdf",
+          "paper1_rescue_fig7c_ct_resolution.pdf"
+        ]
+      },
+      "preterminal_prefix_stability": {
+        "status": "complete_preterminal_prefix_stability",
+        "prefix_count": 4,
+        "manuscript_claims_allowed": false
+      }
+    },
+    "M2": {
+      "role": "three-state pairwise model-form decomposition",
+      "trajectory_count": 21,
+      "interaction_count": 9,
+      "common_horizon_s": 0.04,
+      "required_outputs": [
+        "PAIRWISE_MODEL_FORM_INTERACTIONS_COMPLETE.json",
+        "PAIRWISE_PARENT_TERMINAL_INTEGRITY.json",
+        "pairwise_model_form_metrics.csv",
+        "pairwise_model_form_interactions.csv",
+        "pairwise_model_form_condition_robustness.csv",
+        "pairwise_model_form_interactions_summary.json",
+        "pairwise_model_form_interactions_fragment.tex",
+        "sensitivity_runtime_audit.csv"
+      ],
+      "manuscript_bindings": {
+        "results_tokens": [
+          "@@INSERT_PAIRWISE_MODEL_FORM_INTERACTIONS@@"
+        ],
+        "abstract_tokens": [
+          "@@INSERT_PAIRWISE_MODEL_FORM_ABSTRACT_RESULT@@"
+        ],
+        "conclusion_macros": [
+          "\\RescuePairwiseInteractionCount{}",
+          "\\RescuePairwiseMaxInteractionParticles{}",
+          "\\RescuePairwiseInteractionsAboveOneParticle{}",
+          "\\RescuePairwiseResolvedRMSTDirections{}"
+        ],
+        "generated_fragment": "main_pairwise_model_form_interactions.tex"
+      }
+    },
+    "K5": {
+      "role": "five-case geometry-transport-structural synthesis",
+      "expected_size_count_pairs": [
+        {
+          "df_over_dp": 0.1,
+          "fine_particle_count": 3000
+        },
+        {
+          "df_over_dp": 0.1,
+          "fine_particle_count": 30000
+        },
+        {
+          "df_over_dp": 0.2,
+          "fine_particle_count": 3000
+        },
+        {
+          "df_over_dp": 0.2,
+          "fine_particle_count": 10000
+        },
+        {
+          "df_over_dp": 0.2,
+          "fine_particle_count": 30000
+        }
+      ],
+      "near_matched_relative_loading_difference": 0.22222222222222224,
+      "near_matched_maximum_relative_loading_difference": 0.25,
+      "near_match_requires_intended_and_achieved_loading": true,
+      "required_outputs": [
+        "geometry_transport_interplay.json",
+        "geometry_transport_interplay_all_cases.csv",
+        "geometry_transport_interplay.csv",
+        "geometry_transport_interplay.pdf",
+        "geometry_transport_interplay.eps",
+        "geometry_transport_interplay.tiff",
+        "geometry_transport_interplay.png",
+        "geometry_transport_interplay.svg",
+        "geometry_transport_interplay_figure_source_data.csv",
+        "geometry_transport_interplay_qa.txt",
+        "geometry_transport_interplay_r_validation.json",
+        "geometry_transport_interplay_complete.json"
+      ],
+      "manuscript_bindings": {
+        "results_tokens": [
+          "@@INSERT_SCREENING_CLOGGING_PATHWAY@@",
+          "@@INSERT_FIVE_CASE_LOADING_BRANCH_SYNTHESIS@@",
+          "@@INSERT_NEAR_MATCHED_SOLID_LOADING_SIZE_COMPARISON@@",
+          "@@INSERT_KOZENY_CARMAN_RESISTANCE_RATIO_AND_RELATION_TO_CONNECTIVITY_LOSS@@"
+        ],
+        "conclusion_tokens": [
+          "@@INSERT_FIVE_CASE_LOADING_BRANCH_CONCLUSION@@"
+        ],
+        "abstract_tokens": [
+          "@@INSERT_K5_EQUAL_COUNT_DIRECTION_ABSTRACT@@"
+        ],
+        "main_figures": [
+          "paper1_rescue_fig7b_screening_clogging_pathway.pdf",
+          "paper1_rescue_fig8_breakthrough_hydraulic.pdf"
+        ]
+      }
+    }
+  },
+  "scope": "This record fixes analysis definitions and interpretation boundaries. M2 is already complete and is retained here to keep its final manuscript bindings fixed. This record is not terminal scientific evidence for P4 or K5 and cannot complete either pending claim.",
+  "sources": [
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/configs/pairwise_model_form_interactions.json",
+      "sha256": "f328a3f8b20be91267f3bdccbb9bc09dde4bbdb5db988999e74b1e9d65b68b79"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/summarize_high_loading_ct_topology.py",
+      "sha256": "c0944f7958eb89a2c21a32b835a8863eaad0766111d7a28393875f362d46c57c"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/analyze_ct_grid_phase_sensitivity.py",
+      "sha256": "692c8d6d003dc08e4d87394dadc22d99f93d71cc79d47ee16facca0f59a69ff9"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/analyze_geometry_transport_interplay.py",
+      "sha256": "a711abca8d75d2232a5680fe1b17f02152656fc623f7ac83b89791bf9813994a"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_geometry_transport_interplay.R",
+      "sha256": "0210f30d1503f0f4857912cdd503c5c604c99aa3720416816dc82f2fc5239886"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/rebind_local_r_geometry_transport_interplay.py",
+      "sha256": "ae3d2d252a0c0f2eb9d08f35aa66e5348023d5fbbc32736fd7df3442ac166d10"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/analyze_pairwise_model_form_interactions.py",
+      "sha256": "9249d7290948528ce1f745c9e7abddf659af79bf216381a135bb4394a3c671da"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/populate_audited_manuscript_templates.py",
+      "sha256": "88d9e1d321afa26bbf9c0d0809c75bbfdecb6dd1e0bb62c2691e4f5b68e3f780"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/watch_remote_evidence_assembly.sh",
+      "sha256": "445234788298af8a8bce758de23ea0411d38d4996149ea8daab6be9908c65eb3"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/promote_p4_easycloud_result_to_workstation.sh",
+      "sha256": "03bd9aef1d368920efc6c5a41476235bab54e4d0b5e765db8df515ffb1b80d7a"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/download_p4_easycloud_formal_result.sh",
+      "sha256": "6c7f4772a46927798bfe7b53e5825fad287851a5d275747cbf3c9cc4110b1e03"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/generate_terminal_raw_inventory.py",
+      "sha256": "a335aff88b937c0df78836e628a0d5652cbee7e0c3cb6ee30a30a51c76e2a3fc"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/configs/terminal_raw_inventory_plan.json",
+      "sha256": "e23672ddcdb27ef06622e62e20a19d3884f2d79a65856c38ab423fe8a34fa89a"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/watch_corrective_high_loading_finalization.sh",
+      "sha256": "8f3f6f73faf08ed46a1a56daa86342ceeab95aadb29ecadf0f1d0de3b2cc466e"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/finalize_geometric_clogging_branch.sh",
+      "sha256": "dc9e5279ef5bc8a3b37f7a727102305f6d9603bac2b3d0b85ff0637f030ce64c"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/watch_geometry_transport_interplay.sh",
+      "sha256": "e337760655d2fd6b2249ea2d82455b10ce137339c4c5192cc7e639540f0fd6bf"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/watch_and_finalize_paper1.sh",
+      "sha256": "578baa0bd544d70b5416594a4fadf32c0460fbfa7b98ddcdbcea108b8f982b71"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/build_scientific_evidence_coverage.py",
+      "sha256": "de84d81b7d08d39aea04ced90eb050f919e06b8e42d070f67dc4a3e007ace186"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/stage_audited_manuscript_figures.py",
+      "sha256": "98df23ea9a0d8f9197488d6ab0d1fee81c7de6eac07d37d2661940dc49c92b6f"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/sync_remote_evidence_and_run_gate.sh",
+      "sha256": "0d5b12ef41526a461766a09693b8173b2b6da851bdea8f0743d27a535b05f99f"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/check_required_local_file_availability.py",
+      "sha256": "bef43a055f542b1a6cd09169f6289c5d976c6a5c281d8d8326f3b089aa9d8f0b"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/populate_concise_reviewer_response.py",
+      "sha256": "b34abf82bce88b86b5e69b9eb5a372d03a73b2f5a5e1fb4a9015806e6493fa79"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/release_final_submission_package.py",
+      "sha256": "b5881e4a8aaa455e36dd9491401454494cae215e608b828d01f4860ed1efa356"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/check_paper1_submission_gate.py",
+      "sha256": "ef66f36cda6cd7b47d3b4edadee616a5837152e6dbcb5e3b0cc99c2f0a8aa0b9"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results_discussion_compact_template.tex",
+      "sha256": "a9f361ce739c9f6f23f9f58e5683271eead98127cbaed2fb4749824fb4a9bd54"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/conclusions_rescue_template.tex",
+      "sha256": "42b72aa60fc19532425167007140be5dbb1d8cc1047b3667b5e4097f934f0d7a"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/abstract_rescue_template.tex",
+      "sha256": "cf1f759c214cbbf6779f7e859ef2a24d1118ed76f6480f1e4aa384e971600e04"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/configs/final_manuscript_structure.yaml",
+      "sha256": "ce090fad667b471507d87e3b5e133522b124145adec157c6bb8dbaa765dc9852"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/source/main_methods_compact.tex",
+      "sha256": "50efae84bd81bec238897c0d6ce9c9692fec3962a67d3f9024237a28ff63cdda"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/build_terminal_high_loading_postfeed_manifest.py",
+      "sha256": "131ae713be7c602a8d6507426b9057f90973d3244d7a3eb13c27b7a834a06b03"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/analyze_high_loading_postfeed_particle_kinematics.R",
+      "sha256": "03b9e82c105168ca61ef45724eddc294637ff63d9cf71694b212744be3a50d32"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/analyze_high_loading_postfeed_rearrangement.R",
+      "sha256": "d6843928e0fd7b9a3c41d4d132d40b1443868361b74316280148d4967cc59339"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/compose_terminal_high_loading_process_fragment.R",
+      "sha256": "d44544ed9c2f9a9ca9c711b3d92de984e53c9da35c42a475069945dbbf78b3b3"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/plot_complete_high_loading_ct_temporal_diagnostic.R",
+      "sha256": "5abf7852fbe9734f2ee6e1f9b7269a0c39a4d082d1e9f97da0025ec607c2d450"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/build_terminal_high_loading_temporal_completion.py",
+      "sha256": "60a63ff9b38e1f41b5cfe0b44f70c50ad0c48d30d14fa7bfdb8b937acb2f5086"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/finalize_terminal_high_loading_temporal.sh",
+      "sha256": "5873f0cbf174a6ed314292d6a29a24ea7057fe38f263355b363bbf8e6b225d51"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/analyze_high_loading_prefix_stability.R",
+      "sha256": "1eca9c144e883bf99580dcf322fc980f15556dd069490c3bf172e9fca12d7b33"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/p4_postfeed_prefix_stability_current/high_loading_postfeed_prefix_stability.json",
+      "sha256": "2a258471c801130e9095221563a2fde559f53c98c633a32bf9e74febd42aa2c7"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/p4_postfeed_prefix_stability_current/high_loading_postfeed_prefix_stability.csv",
+      "sha256": "f1bdd03727ce2aaf978fcd65b2072d77a1952eaea81bb41edcf3aad5161cf96e"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "particle_count": 10010,
+  "bed_particle_count": 10000,
+  "bed_max_abs_position_difference_m": 0.0,
+  "bed_max_abs_velocity_difference_m_s": 0.0,
+  "fine_particle_count": 10,
+  "fine_max_abs_position_difference_m": 0.0,
+  "fine_max_abs_velocity_difference_m_s": 0.0,
+  "timestep": 40000,
+  "control_wall_time_s": 270.58,
+  "excluded_wall_time_s": 37.91,
+  "speedup": 7.137430757056186,
+  "control_solver_error": false,
+  "excluded_solver_error": false,
+  "position_tolerance_m": 1e-12,
+  "velocity_tolerance_m_s": 1e-10,
+  "equivalent_within_tolerance": true
+}

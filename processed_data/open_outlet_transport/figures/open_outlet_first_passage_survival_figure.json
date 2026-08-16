@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:30:13.975826+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_mechanism_figures.R",
+    "bytes": 63555,
+    "sha256": "cc6f667df122b78988bec8ab966c676a2969ebcd8704515156dbb76f5801bf4e"
+  },
+  "panel_count": 4,
+  "selected_run_count": 4,
+  "distribution_effect_scope": "within-run Cliff's delta; no particle-level independence",
+  "coupling_scope": "within-run descriptive Spearman association at common observed age",
+  "scope": "Finite-window first-passage, common-age pathway separation, and serial depth selection; censored particles remain explicit and are not converted to crossing events.",
+  "input_sha256": {
+    "first_passage_summary": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/tables/open_outlet_first_passage_summary.csv",
+      "bytes": 94729,
+      "sha256": "71bfb3e6d930137dbc16eec260b7e342e8fe192a91ac32657ef04b97cd2e00f7"
+    },
+    "distribution_effect_sizes": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/tables/open_outlet_landmark_distribution_effect_sizes.csv",
+      "bytes": 6891,
+      "sha256": "a083ef417ab2f969c31cc966c779d4dc4f81ee8cc7f042ee0930b1b50b778070"
+    },
+    "geometry_coupling": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/tables/open_outlet_landmark_geometry_coupling.csv",
+      "bytes": 10557,
+      "sha256": "fcec5d73465434909d59f256b4ce29d45a63c36cb87616df871a3fe47a674a84"
+    },
+    "retained_side": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p025_ug1_b401_r401_t0p04/particle_first_passage.csv",
+      "bytes": 2505441,
+      "sha256": "9390350d3077b2f283aa5d3ee01fe25b1dcea26355b58902008423c1dc808d08"
+    },
+    "intermediate": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p0225_ug2_b401_r401_t0p12/particle_first_passage.csv",
+      "bytes": 2618486,
+      "sha256": "67528dd12cd35eb7ac08e4b1eec4a0b70911e891aefa5668d41983a49c2c03fe"
+    },
+    "mobile_side": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p02_ug3_b401_r401_t0p04/particle_first_passage.csv",
+      "bytes": 2464423,
+      "sha256": "9a41b7f085adea6ceace57024b0c11db8e577692cfe5c38be76ffa39f7415b72"
+    },
+    "depth_pair_high_fdw": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p0225_ug1p5_b401_r401_t0p04/particle_first_passage.csv",
+      "bytes": 2490525,
+      "sha256": "efe8cfa3825646d3cb8d24b3e228a899282f26ac46843c30d8030daea57e52f7"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_first_passage_survival.pdf",
+      "bytes": 31531,
+      "sha256": "db2fa65fffb003401513b30b4033417cccf6fa54a1a9af9c8d962707c9818a13"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_first_passage_survival.eps",
+      "bytes": 138325,
+      "sha256": "2943fe94ad1db92b38307d921824ba1ffd3451548ef8052a489850fc4491cd45"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_first_passage_survival.tiff",
+      "bytes": 432314,
+      "sha256": "8f2f89797aef89e2a4138810455720a4c1c6ffad71d8285ffef5d5b5d732f5a4"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_first_passage_survival.png",
+      "bytes": 201811,
+      "sha256": "182a7ec853258e37fa66e1d9b593347f28a3e85136cbd1c8193e3f103a722a5b"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_first_passage_survival.svg",
+      "bytes": 49441,
+      "sha256": "977311da610d6fbbb2508f9dbb34af717d7ef391c69afc5153360cc61a97753b"
+    }
+  }
+}

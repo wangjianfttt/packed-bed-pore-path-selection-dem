@@ -1,0 +1,3 @@
+stochastic_source,n,btc_mean,btc_sd,btc_min,btc_max,btc_range,btc_mean_absolute_deviation,interpretation_scope
+release_realization,5,0.00013333333333332,0.00029814239699994214,0.0,0.0006666666666666,0.0006666666666666,0.00021333333333331197,"small-sample descriptive spread at df/dp=0.0225, ug=2 m/s, 0.04 s; not a population variance decomposition"
+packing_realization,3,0.0,0.0,0.0,0.0,0.0,0.0,"small-sample descriptive spread at df/dp=0.0225, ug=2 m/s, 0.04 s; not a population variance decomposition"

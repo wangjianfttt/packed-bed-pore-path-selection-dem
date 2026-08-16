@@ -1,0 +1,38 @@
+{
+  "bed_seeds": [
+    401,
+    501,
+    601
+  ],
+  "larger_static_route_fraction_range": [
+    0.9013333333333332,
+    0.9253333333333332
+  ],
+  "larger_realized_entry_fraction_range": [
+    0.2853333333333333,
+    0.3653333333333333
+  ],
+  "held_out_auc_range": [
+    0.4570023713209653,
+    0.547905293504263
+  ],
+  "dynamic_metric_ranges": {
+    "delayed_despite_contact_free_arrival_fraction": [
+      0.453781512605042,
+      0.5265700483091788
+    ],
+    "returned_upstream_fraction_of_entered": [
+      0.3211678832116788,
+      0.4018691588785046
+    ],
+    "inbed_backtracking_fraction_median": [
+      0.0407503470750098,
+      0.0645760975389973
+    ],
+    "transverse_to_axial_path_ratio_median": [
+      1.4376015127364312,
+      1.7350160540862536
+    ]
+  },
+  "interpretive_scope": "The figure compares three completed independent beds. It demonstrates serial size selection and the insufficiency of static inlet geometry; it does not estimate population uncertainty or a universal threshold."
+}

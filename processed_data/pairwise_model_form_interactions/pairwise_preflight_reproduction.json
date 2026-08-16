@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "terminal_common_horizon_reproduces_preflight",
+  "analysis_horizon_s": 0.04,
+  "preflight_marker_sha256": "06bd1df3da7716364457944107fedad5424b6686397599e7da0086a00aa69a7b",
+  "compared_file_count": 2,
+  "all_compared_files_byte_identical": true,
+  "comparisons": {
+    "pairwise_model_form_interactions.csv": {
+      "preflight_sha256": "2158b27447c376a1a340ba6c5c9a3935979c0c641bd0c429703d16600a5749a6",
+      "terminal_sha256": "2158b27447c376a1a340ba6c5c9a3935979c0c641bd0c429703d16600a5749a6",
+      "byte_identical": true
+    },
+    "pairwise_model_form_condition_robustness.csv": {
+      "preflight_sha256": "4a04b51878362387d6216e1be61cb32ded813049858a91b9e4dd0f9822f80e84",
+      "terminal_sha256": "4a04b51878362387d6216e1be61cb32ded813049858a91b9e4dd0f9822f80e84",
+      "byte_identical": true
+    }
+  }
+}

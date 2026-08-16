@@ -1,0 +1,12 @@
+source_run_id: kikuchi2015_disp_b401_n3000_e0p5_cv1p0
+target_mass_rate_kg_s: 0.015
+fine_particle_density_kg_m3: 3950.0
+fine_particle_radius_m: 0.00025
+# At 0.9 times the nominal request, ideal completion requires about 5.74e6
+# steps. The 6.3e6 horizon retains a 10% margin without a post-feed tail.
+run_steps: 6300000
+request_rate_multipliers: [0.9, 1.0, 1.1]
+feed_region_heights_m: [0.01, 0.02]
+acceptance:
+  maximum_relative_realized_mass_rate_error: 0.10
+  maximum_relative_requested_rate_loss: 0.05

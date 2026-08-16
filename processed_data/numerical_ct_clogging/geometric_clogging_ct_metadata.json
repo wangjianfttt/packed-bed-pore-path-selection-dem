@@ -1,0 +1,30 @@
+{
+  "voxel_size_m": 5e-05,
+  "physical_domain_m": [
+    0.045,
+    0.015,
+    0.013072137558885437
+  ],
+  "accepted_bed_data_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+  "accepted_bed_data_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+  "shape_xyz": [
+    900,
+    300,
+    261
+  ],
+  "baseline_inlet_connected_fraction_of_void": 0.9990612268381126,
+  "baseline_inlet_connected_void_volume_fraction": 0.40510434227330777,
+  "baseline_reaches_outlet": true,
+  "connectivity_loss_definition": "Relative loss of inlet-connected void voxel volume, normalized by the clean-bed inlet-connected void voxel volume in the same fixed domain.",
+  "connectivity_loss_decomposition": "Connected-void loss equals direct void occupation plus the change in void that remains present but is disconnected from the inlet; all terms are normalized by clean-bed inlet-connected void volume.",
+  "disconnected_void_change_sign": "A positive value denotes newly isolated retained void; a negative value denotes preferential occupation of void that was already disconnected in the clean voxel mask.",
+  "void_connectivity_stencil": "6-neighbour face connectivity",
+  "axial_connected_area_definition": "Fraction of each yz plane occupied by void voxels connected to the inlet through 6-neighbour paths.",
+  "bottleneck_connected_area_loss_definition": "Relative change between the minimum loaded and minimum clean inlet-connected cross-sectional area fractions; the minimizing axial location may shift after loading.",
+  "maximum_connected_area_loss_definition": "Maximum plane-wise relative loss of inlet-connected cross-sectional area at the same axial location.",
+  "hydraulic_proxy": "Axially integrated Kozeny-Carman resistance estimate derived only from the resolved axial porosity profile; common dimensional factors cancel against the clean bed.",
+  "fine_solid_loading_coordinate": "Phi_f=(N_f/N_b)*(d_f/d_p)^3, supplied fine-solid volume divided by bed-particle solid volume.",
+  "interpretation_boundary": "Resolved geometric occupation and an axial-porosity-only resistance estimate; no solved pressure field, complete permeability prediction or two-way gas feedback.",
+  "include_incomplete_ct": false,
+  "incomplete_snapshot_boundary": "Rows labelled incomplete_latest_saved_frame are research-monitoring snapshots. They are excluded from final figures and manuscript conclusions."
+}

@@ -1,0 +1,131 @@
+schema_version: 1
+scope: >-
+  Primary-source evidence used to bound the exact novelty-gap sentence. These
+  four records do not cover the complete bibliography and do not establish that
+  no other study exists; they document what the directly compared updraft
+  experiment, DEM and CFD-DEM studies report and what the rescue manuscript may
+  state conservatively.
+records:
+  - key: Takahashi2011Permeation
+    doi: 10.2355/isijinternational.51.1608
+    title: Permeation and Blockage of Fine Particles Transported by Updraft through a Packed Bed
+    source_url: https://www.jstage.jst.go.jp/article/isijinternational/51/10/51_10_1608/_pdf/-char/en
+    pdf: results/literature_evidence/source/takahashi2011_isij_51_1608.pdf
+    sha256: 1b95209822d23828a5c29bdf6590faec43e3f5baf7f7942db5f6f1da89e9762f
+    evidence:
+      - pages: 1608-1609
+        supports: >-
+          The experiment defines blockage from pressure-drop behavior and a
+          mass recovery rate, and identifies the fine-to-bed-particle diameter
+          ratio as the principal blockage control under its conditions.
+      - pages: 1611-1612
+        supports: >-
+          Recovery can approach unity while pressure and retained mass still
+          evolve, whereas larger diameter ratios produce eventual blockage.
+      - pages: 1614-1615
+        supports: >-
+          Local blockage fraction is inferred from pressure-equivalent voidage
+          and static holdup. The study reports a critical fine-to-bed-particle
+          diameter ratio of 0.11--0.12 under its experimental conditions; this
+          transition ratio is apparatus-specific.
+    does_not_support: >-
+      A field-wide claim that outlet transport and clogging have never been
+      measured together, or validation of the present particle-resolved BTC.
+
+  - key: Satou2020Permeation
+    doi: 10.2355/isijinternational.ISIJINT-2020-108
+    title: Permeation and Blockage of Fine Particles Transported by Updraft through a Packed Bed (Numerical Approach)
+    source_url: https://www.jstage.jst.go.jp/article/isijinternational/60/7/60_ISIJINT-2020-108/_pdf/-char/en
+    pdf: results/literature_evidence/source/satou2020_isij_60_1551.pdf
+    sha256: 6e6f7cbb29e208765cf3e42562e3e0d61a14314e5124a78766983b30a03f02a9
+    evidence:
+      - pages: 1553-1555
+        supports: >-
+          The CFD-DEM model continuously injects fine particles and validates
+          sectional pressure drops against the earlier experiment.
+      - pages: 1555-1557
+        supports: >-
+          The study reports fine-particle holdup, vertical penetration,
+          pressure response, local void redistribution and gas-flow changes.
+      - pages: 1556-1558
+        supports: >-
+          Flow-out/recovery is discussed, but the principal outputs are holdup,
+          pressure and blockage over a 30 s calculation window.
+    does_not_support: >-
+      A matched low-loading analysis of cumulative particle-ID first-passage
+      BTC, voxel/topological degradation, observation-window sensitivity and
+      independent packing/release realizations.
+
+  - key: Cui2026MigrationClogging
+    doi: 10.1007/s41365-025-01842-w
+    title: Numerical study on pebble-bed powder migration and clogging mechanism with purge gas
+    source_url: https://link.springer.com/content/pdf/10.1007/s41365-025-01842-w.pdf
+    pdf: results/literature_evidence/source/cui2026_nst_37_21.pdf
+    sha256: 8f3c5185ea5515f3d54a384095c4a68e55e84885377ae0f3e470b4885ca24eb0
+    evidence:
+      - pages: 5-6
+        supports: >-
+          Nine coupled CFD-DEM cases vary purge velocity, friction coefficient,
+          particle-size grading and bed orientation. Before the powder-migration
+          results, the packed-bed CFD-DEM pressure drop is compared with the
+          Ergun equation.
+      - pages: 6-9
+        supports: >-
+          Sustained surface loading is analyzed through migration, depth-wise
+          retention and stabilized powder distributions, including superficial
+          and internal clogging behavior.
+      - pages: 11-12
+        supports: >-
+          Migration velocity is divided into rapid-decay, linear-decay and
+          stable stages, while clogging is classified as extensive superficial
+          or uniform internal deposition.
+    does_not_support: >-
+      A cumulative open-outlet particle-ID BTC paired on the same low-loading
+      specimen with numerical-CT connectivity and an axial-porosity-only resistance estimate,
+      including observation-window and packing/release-realization controls;
+      nor a direct mapping from the two reported clogging categories to a
+      transient pressure-response series.
+
+  - key: Kikuchi2015PowderMotion
+    doi: 10.2355/isijinternational.55.1313
+    title: Analysis of Powder Motion in a Packed Bed of Blast Furnace Using the Discrete Element Method
+    source_url: https://www.jstage.jst.go.jp/article/isijinternational/55/6/55_1313/_pdf/-char/en
+    pdf: results/published_benchmark/source/kikuchi2015_isij_55_1313.pdf
+    sha256: f50547be73b3dc87efa0c9c2bd762827e2ff8a306259dcc6a7db483cf55319d7
+    evidence:
+      - pages: 1315-1316
+        supports: >-
+          The gravity-fed experiment used a 100 mm-inner-diameter tube, an
+          approximately 100 mm-high bed of 10 mm particles, 0.5 mm fine
+          particles, a 30.0 g charge supplied at 15 g/s, and an area-normalized
+          radial collection profile below the bed.
+      - pages: 1315-1316
+        supports: >-
+          The source DEM table specifies 60,000 fine particles and reports the
+          material and contact parameters used for comparison with the radial
+          experimental profile. At the stated diameter and density, this
+          numerical population represents approximately 15.5 g rather than the
+          full 30.0 g experimental charge.
+      - pages: 1317-1320
+        supports: >-
+          Separate gas-driven calculations define a 2 s supply period and
+          analyze transient and static hold-up. That timing belongs to the
+          later gas-flow study and does not define the terminal collection time
+          of the gravity-fed radial-profile experiment in Section 3.
+    does_not_support: >-
+      A reported post-feed waiting time or terminal collection fraction for the
+      Section 3 radial experiment, validation of a uniform one-way gas field or
+      gas-swept BTC, or equivalence between the 60,000-particle DEM population
+      and the complete 30.0 g experimental charge.
+
+allowed_gap_statement: >-
+  Existing studies report recovery or flow-out, holdup, pressure rise, local
+  blockage, and permeability reduction. In the studies reviewed for this
+  manuscript, a particle-resolved cumulative BTC is not paired with matched
+  resolved structural-response or independently measured flow-capacity metrics in the same low-loading rigid
+  bed while observation-window and packing/release stochasticity are controlled.
+forbidden_gap_phrases:
+  - no previous study
+  - never studied
+  - first ever
+  - no studies have

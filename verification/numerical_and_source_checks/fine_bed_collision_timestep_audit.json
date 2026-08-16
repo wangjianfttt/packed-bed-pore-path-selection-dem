@@ -1,0 +1,13 @@
+{
+  "selected_dt_s": 5e-10,
+  "reference_dt_s": 2.5e-10,
+  "limit_force": true,
+  "input_restitution": 0.43624,
+  "selected_measured_restitution": 0.49998253894999994,
+  "reference_measured_restitution": 0.49990753849999997,
+  "selected_absolute_error_from_target_0p5": 1.7461050000056044e-05,
+  "selected_dt_over_minimum_rayleigh": 0.0647606619498776,
+  "restitution_relative_change_vs_reference": 0.00015002864374683453,
+  "gate_dt_over_rayleigh_lt_0p1": true,
+  "gate_restitution_change_lt_0p01": true
+}

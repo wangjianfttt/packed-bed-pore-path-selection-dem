@@ -1,0 +1,4050 @@
+{
+  "submission_gate_passed": true,
+  "checks_passed": 305,
+  "checks_total": 305,
+  "checks": [
+    {
+      "name": "open_runs_35_complete",
+      "passed": true,
+      "detail": "35/35"
+    },
+    {
+      "name": "open_exact_sensitivity_design_35",
+      "passed": true,
+      "detail": {
+        "release": {
+          "rows": 5,
+          "keys": [
+            [
+              401,
+              401
+            ],
+            [
+              401,
+              501
+            ],
+            [
+              401,
+              601
+            ],
+            [
+              401,
+              701
+            ],
+            [
+              401,
+              801
+            ]
+          ]
+        },
+        "packing": {
+          "rows": 9,
+          "keys": [
+            [
+              0.02,
+              401,
+              401
+            ],
+            [
+              0.02,
+              501,
+              401
+            ],
+            [
+              0.02,
+              601,
+              401
+            ],
+            [
+              0.0225,
+              401,
+              401
+            ],
+            [
+              0.0225,
+              501,
+              401
+            ],
+            [
+              0.0225,
+              601,
+              401
+            ],
+            [
+              0.025,
+              401,
+              401
+            ],
+            [
+              0.025,
+              501,
+              401
+            ],
+            [
+              0.025,
+              601,
+              401
+            ]
+          ]
+        },
+        "window": {
+          "rows": 3,
+          "keys": [
+            [
+              401,
+              401,
+              0.12
+            ],
+            [
+              401,
+              501,
+              0.12
+            ],
+            [
+              401,
+              601,
+              0.12
+            ]
+          ]
+        },
+        "criterion": {
+          "rows": 3,
+          "keys": [
+            [
+              401,
+              401
+            ],
+            [
+              401,
+              501
+            ],
+            [
+              401,
+              601
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "baseline_5x5_complete",
+      "passed": true,
+      "detail": "25/25"
+    },
+    {
+      "name": "five_release_realizations",
+      "passed": true,
+      "detail": 5
+    },
+    {
+      "name": "three_packings_three_regimes",
+      "passed": true,
+      "detail": {
+        "0.02": 3,
+        "0.0225": 3,
+        "0.025": 3
+      }
+    },
+    {
+      "name": "open_insertion_counts",
+      "passed": true,
+      "detail": {
+        "3000": 35
+      }
+    },
+    {
+      "name": "open_first_passage_has_no_unresolved_preobservation_crossings",
+      "passed": true,
+      "detail": "no particle is first observed only after it has already crossed the outlet"
+    },
+    {
+      "name": "open_thermo_atom_conservation_35_passed",
+      "passed": true,
+      "detail": "every complete case reconciles thermo atoms with saved in-domain particles"
+    },
+    {
+      "name": "open_outlet_particle_accounting_35_passed",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "open_dangerous_neighbor_builds_zero",
+      "passed": true,
+      "detail": "all 35 formal trajectories explicitly report zero dangerous neighbor builds"
+    },
+    {
+      "name": "open_top_wall_bypass_diagnostic_audited",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "clogging_runs_5_complete",
+      "passed": true,
+      "detail": "5/5"
+    },
+    {
+      "name": "clogging_ct_metrics_present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "clogging_insertion_fraction_audited",
+      "passed": true,
+      "detail": "achieved/intended insertion is finite, explicit and count-consistent"
+    },
+    {
+      "name": "clogging_insertion_fraction_minimum_0p95",
+      "passed": true,
+      "detail": "every loading case achieves at least 95% of intended fine-particle count"
+    },
+    {
+      "name": "clogging_final_inventory_partition_closed",
+      "passed": true,
+      "detail": [
+        {
+          "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+          "fine_particle_centres_upstream_final": 1064,
+          "fine_particle_centres_in_bed_final": 1936,
+          "fine_particle_centres_downstream_buffer_final": 0
+        },
+        {
+          "run_id": "paper1_clogging_df0p1_ug0p5_n30000",
+          "fine_particle_centres_upstream_final": 15384,
+          "fine_particle_centres_in_bed_final": 14616,
+          "fine_particle_centres_downstream_buffer_final": 0
+        },
+        {
+          "run_id": "paper1_clogging_df0p2_ug0p5_n3000",
+          "fine_particle_centres_upstream_final": 2659,
+          "fine_particle_centres_in_bed_final": 341,
+          "fine_particle_centres_downstream_buffer_final": 0
+        },
+        {
+          "run_id": "paper1_clogging_df0p2_ug0p5_n10000",
+          "fine_particle_centres_upstream_final": 9167,
+          "fine_particle_centres_in_bed_final": 833,
+          "fine_particle_centres_downstream_buffer_final": 0
+        },
+        {
+          "run_id": "paper1_clogging_df0p2_ug0p5_n30000",
+          "fine_particle_centres_upstream_final": 28138,
+          "fine_particle_centres_in_bed_final": 1862,
+          "fine_particle_centres_downstream_buffer_final": 0
+        }
+      ]
+    },
+    {
+      "name": "clogging_hydraulic_proxy_audited",
+      "passed": true,
+      "detail": "finite dirty/clean Kozeny-Carman resistance ratio >= 1 for every completed case"
+    },
+    {
+      "name": "clogging_ct_internal_consistency",
+      "passed": true,
+      "detail": {
+        "completed_cases": 5,
+        "maximum_connectivity_identity_error": 1.7694179454963432e-16,
+        "maximum_bottleneck_identity_error": 2.1163626406917047e-16,
+        "maximum_hydraulic_identity_error": 1.986258379993444e-16
+      }
+    },
+    {
+      "name": "clogging_dangerous_neighbor_builds_zero",
+      "passed": true,
+      "detail": "all five formal loading cases explicitly report zero dangerous neighbor builds"
+    },
+    {
+      "name": "clogging_ct_domain_matches_physical_lid",
+      "passed": true,
+      "detail": {
+        "metadata": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_ct_metadata.json",
+        "metadata_height_m": 0.013072137558885437,
+        "result_heights_m": [
+          0.0130721375588854,
+          0.0130721375588854,
+          0.0130721375588854,
+          0.0130721375588854,
+          0.0130721375588854
+        ]
+      }
+    },
+    {
+      "name": "clogging_ct_canonical_bed_provenance",
+      "passed": true,
+      "detail": {
+        "metadata_bed_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+        "metadata_bed_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+        "result_bed_sha256": [
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9"
+        ]
+      }
+    },
+    {
+      "name": "clogging_ct_face_connectivity_defined",
+      "passed": true,
+      "detail": "6-neighbour face connectivity"
+    },
+    {
+      "name": "ct_resolution_canonical_bed_provenance",
+      "passed": true,
+      "detail": {
+        "metadata_bed_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+        "metadata_bed_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+        "resolution_bed_paths": [
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data"
+        ],
+        "resolution_bed_sha256": [
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9"
+        ]
+      }
+    },
+    {
+      "name": "ct_resolution_100_50_25um_complete",
+      "passed": true,
+      "detail": {
+        "observed_sizes_m": [
+          2.5e-05,
+          5e-05,
+          0.0001
+        ],
+        "rows": 6,
+        "case_count": 2
+      }
+    },
+    {
+      "name": "ct_resolution_50um_converged",
+      "passed": true,
+      "detail": {
+        "absolute_errors": {
+          "absolute_error_vs_25um_baseline_porosity": [
+            0.0012075741789422,
+            0.0012075741789422
+          ],
+          "absolute_error_vs_25um_combined_porosity": [
+            0.0012099766698927,
+            0.0012260439737995
+          ],
+          "absolute_error_vs_25um_connectivity_loss": [
+            1.7202339149912597e-05,
+            0.0001033493108471
+          ],
+          "absolute_error_vs_25um_mean_local_porosity_loss": [
+            1.0345109821225391e-05,
+            4.873226546762131e-05
+          ],
+          "absolute_error_vs_25um_max_local_porosity_loss": [
+            0.0004391874568926,
+            0.000680662466726
+          ],
+          "absolute_error_vs_25um_max_axial_connected_area_loss": [
+            0.0004391874568926,
+            0.0029058336546924
+          ],
+          "absolute_error_vs_25um_bottleneck_connected_area_loss": [
+            0.0003966419817547,
+            0.0001883860268679
+          ],
+          "absolute_error_vs_25um_kozeny_carman_viscous_resistance_ratio": [
+            8.25662964947238e-05,
+            0.0002409898641828
+          ]
+        },
+        "predeclared_tolerances": {
+          "absolute_error_vs_25um_baseline_porosity": 0.01,
+          "absolute_error_vs_25um_combined_porosity": 0.01,
+          "absolute_error_vs_25um_connectivity_loss": 0.01,
+          "absolute_error_vs_25um_mean_local_porosity_loss": 0.01,
+          "absolute_error_vs_25um_max_local_porosity_loss": 0.05,
+          "absolute_error_vs_25um_max_axial_connected_area_loss": 0.05,
+          "absolute_error_vs_25um_bottleneck_connected_area_loss": 0.05,
+          "absolute_error_vs_25um_kozeny_carman_viscous_resistance_ratio": 0.05
+        }
+      }
+    },
+    {
+      "name": "ct_resolution_envelope_cases",
+      "passed": true,
+      "detail": {
+        "run_ids": [
+          "paper1_clogging_df0p1_ug0p5_n30000",
+          "paper1_clogging_df0p2_ug0p5_n30000"
+        ],
+        "selection_rules": [
+          "maximum intended fine-solid volume and smallest particle at maximum available loading"
+        ],
+        "selection_roles": [
+          "maximum_intended_fine_solid_volume",
+          "smallest_particle_at_maximum_available_loading"
+        ]
+      }
+    },
+    {
+      "name": "clogging_breakthrough_hydraulic_figure_exists",
+      "passed": true,
+      "detail": {
+        "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_vs_hydraulic_degradation.pdf",
+        "bytes": 22350
+      }
+    },
+    {
+      "name": "breakthrough_clogging_observable_separation_audited",
+      "passed": true,
+      "detail": {
+        "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_clogging_observable_separation.json",
+        "case_count": 5,
+        "run_ids": [
+          "paper1_clogging_df0p1_ug0p5_n3000",
+          "paper1_clogging_df0p1_ug0p5_n30000",
+          "paper1_clogging_df0p2_ug0p5_n10000",
+          "paper1_clogging_df0p2_ug0p5_n3000",
+          "paper1_clogging_df0p2_ug0p5_n30000"
+        ]
+      }
+    },
+    {
+      "name": "high_loading_topology_interpretation_present",
+      "passed": true,
+      "detail": {
+        "summary": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_interpretation/high_loading_topology_interpretation.json",
+        "comparison": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_interpretation/high_loading_topology_resolution_comparison.csv",
+        "completion": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_interpretation/high_loading_topology_interpretation_complete.json",
+        "decision": "omit_quantitative_topology_claim_resolution_sensitive",
+        "limits": {
+          "interface_relative_difference_50_vs_25_max": 0.15,
+          "euler_absolute_difference_50_vs_25_max_percentage_points": 0.5,
+          "euler_relative_difference_50_vs_25_max": 0.25,
+          "interface_fit_r2_minimum": 0.99
+        },
+        "scope": "Numerical-CT morphology over a finite box-counting range; not an intrinsic material fractal dimension, experimental CT validation, or proof of a clogging phase transition.",
+        "terminal_particle_inventory_closed": true,
+        "terminal_grid_phase_provenance_closed": true,
+        "resolution_and_grid_phase_logic_closed": true,
+        "completion_hashes_match": true
+      }
+    },
+    {
+      "name": "high_loading_topology_scope_bounded",
+      "passed": true,
+      "detail": {
+        "summary": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_interpretation/high_loading_topology_interpretation.json",
+        "comparison": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_interpretation/high_loading_topology_resolution_comparison.csv",
+        "completion": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_interpretation/high_loading_topology_interpretation_complete.json",
+        "decision": "omit_quantitative_topology_claim_resolution_sensitive",
+        "limits": {
+          "interface_relative_difference_50_vs_25_max": 0.15,
+          "euler_absolute_difference_50_vs_25_max_percentage_points": 0.5,
+          "euler_relative_difference_50_vs_25_max": 0.25,
+          "interface_fit_r2_minimum": 0.99
+        },
+        "scope": "Numerical-CT morphology over a finite box-counting range; not an intrinsic material fractal dimension, experimental CT validation, or proof of a clogging phase transition.",
+        "terminal_particle_inventory_closed": true,
+        "terminal_grid_phase_provenance_closed": true,
+        "resolution_and_grid_phase_logic_closed": true,
+        "completion_hashes_match": true
+      }
+    },
+    {
+      "name": "published_benchmark_columns_present",
+      "passed": true,
+      "detail": "corrected-route columns present"
+    },
+    {
+      "name": "corrected_kikuchi_artifacts_hash_verified",
+      "passed": true,
+      "detail": {
+        "completion": {
+          "status": "complete",
+          "route": "stop_parameter_matrix_and_report_bounded_disagreement",
+          "artifact_count": 29,
+          "artifacts_sha256": {
+            "benchmark_manifest.csv": "4908b47cc14cf39f33abe5b8e50878c43453e3dd8a940e77c5dc47ec7a75fea4",
+            "kikuchi2015_bed_b401.data": "5192c12d27484aeb6ec4a2f07d80d780cd73872c29e1401a4d6ee7d5acd06f2b",
+            "kikuchi_bed_integrity.json": "1b44bcb073cf9270747e488b94a7964576b9156fddcbbc7eb799358ac8d9a1a0",
+            "kikuchi_benchmark_materialized.json": "644f465231fbee7707a6cbcd1a4cdb287161470291e4770d92378419022d957f",
+            "kikuchi_corrected_route.json": "97de550c7143bf4393bac3943b4c6f6271eb3b62c82f051315bf19a099849dcf",
+            "kikuchi_profile_normalization_semantics.json": "4c36c4e0a8bc194a429051f5bd8fa382e5f288beb30865fad1de1d357c81810a",
+            "kikuchi_profile_stability.json": "f875f53b099b244adb8d71f0035d2236818be40f774cbe3c819840bb6df5ac01",
+            "kikuchi_rolling_law_resolution.json": "5b528dec4567bac7d9fd773a6ceb150457581dd7cf5112a96bb76b9c00a45ea3",
+            "kikuchi_stage1_input.json": "66503127e729f63c1ef72903489951ba4128d088f61cd46002b202a4d84206ef",
+            "preliminary_single_case_profile.eps": "b4177e108d43cd8fe3fc3bb4a568321b853e8655b75b45d20626c312ec2e48d8",
+            "preliminary_single_case_profile.pdf": "826b150ece5fa47fcaacc96098fff3d7b03add4461cbba3918549f0e7a410175",
+            "preliminary_single_case_profile.png": "278713d9bd3c6a2c8fc5db992bdb423437de787275e4f1236c4c9f40dd7ea19a",
+            "preliminary_single_case_profile.tiff": "e77d6620468b2a4ea6f2a05b0a87cd1bc6bd099cbe9ed2d2c252dcac66f00387",
+            "preliminary_single_case_radial_shape_bootstrap.json": "7d99e9c63ccfe54bcc26bb0ef5ffc308c81de700030b0abc124eca564ec4c044",
+            "preliminary_single_case_radial_shape_evolution.csv": "3647bd7a6327b38304bfc435d29ad5697bd6c295d85b584758e9b77fdaa99137",
+            "published_benchmark_parameter_fidelity.json": "e382ba8d1406c2692ac819031a753b99bb54108478a3dd7dc309203268225121",
+            "published_dispersion_first_passage_events.csv": "3842a8d51a5823e1307ed4f32dcabe4b8281fade6e47f1e5dc52b451b27ca2e4",
+            "published_dispersion_sample_size_convergence.csv": "8a57e96f99664178597d8fa228afca0cd90096b8b14988d2a8f8b93810fad570",
+            "published_dispersion_validation.eps": "aee646987bb8d1c8d34439477c71676058b9dc48f198c8ac760fde79a101d677",
+            "published_dispersion_validation.pdf": "202d264d25a9a02f625790f1b0547cb9f8460961b5991c3963381d313f32389f",
+            "published_dispersion_validation.png": "0ab473aba039b765b46d4b77225d9ffede5d31a2eafc55a7976e470fd113a4eb",
+            "published_dispersion_validation.tiff": "ced9874a4d27b5690ad08eec97c664b8f14f9270d2cd0a17540e7bd58f67e87e",
+            "published_dispersion_validation_figure.json": "27f7890c8b5278b2d06f2780da7394f81bf907dc53a14f583052c0162dadec50",
+            "published_dispersion_validation_metrics.csv": "84ed73d308856d66f3feeb4121369107a1a6b4ab93249191f4366cde9e147571",
+            "radial_collection_profiles.csv": "25a8a0a2fc2f41e6bbe084a5d89d96ede604d627820060ddab36c460b2799c39",
+            "selected_bed_in.generate_bed": "67467c5307eeab372534fa6c6e993b968d19418881c367b0d0a51d3de282bf49",
+            "selected_dynamic_in.dispersion": "92258bfdce7b3e482f579423a65159e329476fa218e3e9e67324d3a330b2b774",
+            "selected_dynamic_stage1.liggghts": "c622fd71152dc5164cb708a7dc6eac16492965060e84218d1c5997da2e052df2",
+            "terminal_collection_decision.json": "4a2be5098e08704fe54850d3d789da3d55621ecdb2281f1ecdac8a894447918e"
+          },
+          "selected_evidence_directory": "analysis_results_corrected_selected",
+          "selected_metrics": "published_dispersion_validation_metrics.csv",
+          "selected_route": "kikuchi_corrected_route.json"
+        },
+        "mismatched_artifacts": [
+          "published_dispersion_validation.eps",
+          "published_dispersion_validation.pdf",
+          "published_dispersion_validation.png",
+          "published_dispersion_validation.tiff",
+          "published_dispersion_validation_figure.json"
+        ],
+        "immutable_mismatches": [],
+        "figure_provenance": {
+          "metadata": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_validation_figure.json",
+          "metadata_scope_verified": true,
+          "inputs_verified": true,
+          "outputs_verified": true,
+          "inputs": {
+            "radial_profiles": {
+              "resolved": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/radial_collection_profiles.csv",
+              "matched": true,
+              "expected_sha256": "25a8a0a2fc2f41e6bbe084a5d89d96ede604d627820060ddab36c460b2799c39",
+              "actual_sha256": "25a8a0a2fc2f41e6bbe084a5d89d96ede604d627820060ddab36c460b2799c39"
+            },
+            "first_passage_events": {
+              "resolved": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_first_passage_events.csv",
+              "matched": true,
+              "expected_sha256": "3842a8d51a5823e1307ed4f32dcabe4b8281fade6e47f1e5dc52b451b27ca2e4",
+              "actual_sha256": "3842a8d51a5823e1307ed4f32dcabe4b8281fade6e47f1e5dc52b451b27ca2e4"
+            },
+            "validation_metrics": {
+              "resolved": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_validation_metrics.csv",
+              "matched": true,
+              "expected_sha256": "84ed73d308856d66f3feeb4121369107a1a6b4ab93249191f4366cde9e147571",
+              "actual_sha256": "84ed73d308856d66f3feeb4121369107a1a6b4ab93249191f4366cde9e147571"
+            },
+            "profile_stability": {
+              "resolved": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/kikuchi_profile_stability.json",
+              "matched": true,
+              "expected_sha256": "f875f53b099b244adb8d71f0035d2236818be40f774cbe3c819840bb6df5ac01",
+              "actual_sha256": "f875f53b099b244adb8d71f0035d2236818be40f774cbe3c819840bb6df5ac01"
+            },
+            "digitized_experiment": {
+              "resolved": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/kikuchi2015_digitized_profile.csv",
+              "matched": true,
+              "expected_sha256": "4dde00fb6d9acbec6573c38050b71b223181dac3e59069daa173fd2f87e60610",
+              "actual_sha256": "4dde00fb6d9acbec6573c38050b71b223181dac3e59069daa173fd2f87e60610"
+            },
+            "digitized_published_dem": {
+              "resolved": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/kikuchi2015_digitized_calculation_profile.csv",
+              "matched": true,
+              "expected_sha256": "5177919bf9afa36a4cf769a2f9b4510ca3bfc5405612f172d4f4876b3ddcfef6",
+              "actual_sha256": "5177919bf9afa36a4cf769a2f9b4510ca3bfc5405612f172d4f4876b3ddcfef6"
+            },
+            "benchmark_r_validation": {
+              "resolved": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/validation_summary/completed_benchmarks_r_validation.json",
+              "matched": true,
+              "expected_sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0",
+              "actual_sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+            }
+          },
+          "outputs": {
+            "eps": {
+              "matched": true,
+              "expected_sha256": "c4624d088be8af29832b329455fe79d58aa8f68d87aaf2f2722bc920499e4000",
+              "actual_sha256": "c4624d088be8af29832b329455fe79d58aa8f68d87aaf2f2722bc920499e4000"
+            },
+            "pdf": {
+              "matched": true,
+              "expected_sha256": "ba46ad50b53834bc51eb99c0c8649a853039be657a494b6e638a9e4a222b3faf",
+              "actual_sha256": "ba46ad50b53834bc51eb99c0c8649a853039be657a494b6e638a9e4a222b3faf"
+            },
+            "png": {
+              "matched": true,
+              "expected_sha256": "99258ce47d7e072cee87de4db913d0c5c0de6e19ed062435d26ee3f781497f9b",
+              "actual_sha256": "99258ce47d7e072cee87de4db913d0c5c0de6e19ed062435d26ee3f781497f9b"
+            },
+            "tiff": {
+              "matched": true,
+              "expected_sha256": "7af9591d599069895c443a876225c6437a6345ef23d5b19eedc9b1f2b70dc539",
+              "actual_sha256": "7af9591d599069895c443a876225c6437a6345ef23d5b19eedc9b1f2b70dc539"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "corrected_kikuchi_selected_run_complete",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_equation_form_rolling_law_verified",
+      "passed": true,
+      "detail": {
+        "status": "resolved",
+        "source_equation": "M_r = (3/8) alpha b F_n",
+        "contact_radius_definition": "b = sqrt(R_eff * overlap)",
+        "single_contact_torque_verification_passed": true,
+        "single_contact_relative_error": 1.2151660667546567e-14,
+        "single_contact_relative_tolerance": 1e-08,
+        "profile_based_parameter_tuning_used": false,
+        "source_terminal_collection_fraction_inferred": false,
+        "artifact_count": 11,
+        "artifacts_sha256_verified_at_creation": true,
+        "artifacts_sha256": {
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/single_contact_torque_verification.json": "ce911394de8e7d35f986926a5a4ecfc9bc46f5887a1b55d0a6293571d2c8c4ac",
+          "/data1/wangjian/fractional_dem_project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/kikuchi_profile_normalization_semantics.json": "4c36c4e0a8bc194a429051f5bd8fa382e5f288beb30865fad1de1d357c81810a",
+          "/data1/wangjian/fractional_dem_project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/kikuchi_rolling_law_translation.json": "44a29238ff1ca45bed845b5d2b3b36931a51c34e26a96d441bb0b68f7d0fd212",
+          "/data1/wangjian/fractional_dem_project/papers/paper1_dem_breakthrough/paper1_rescue_revision/liggghts_extensions/rolling_model_kikuchi.h": "ad516c9f5c39bc2023a92a36cb54aa06f318c2ede5f928ef0b6e67b711466d99",
+          "/data1/wangjian/fractional_dem_project/build/liggghts_kikuchi_20260720/src/lmp_mpi_ubuntu-22.04_kikuchi": "aae021e8d1aee713222a252181bd6a5ca26d0fad3c19e31c0709adb1aa86b916",
+          "/data1/wangjian/fractional_dem_project/build/liggghts_kikuchi_20260720/kikuchi_build_sha256.txt": "57d91301a5d183fe1f9e20a5c63412e83639befb35512abf0f584b77729de7ae",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/in.kikuchi_single_contact": "cead8ff31d22e181e1b4292c3ac351ab7dba2c617b85d8a612ea8b42b291d14a",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/config.yaml": "47ecfeb2d1a75e2717ff08629059170a4639988b2c9222773976d5b383f79b80",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/single_contact.dump": "d1f28b53d272dd4525f4beed4e917a9a94d4c5afef257163f4dd756cedc27f2a",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/solver.stdout": "f2a15882ab42c365cf50f193fb2f2d9aef705a5759e0ad64c4c38d8affb135e2",
+          "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/solver.stderr": "efc25ec29cc33a4aef089bf7d964cdee00735b93a46e2e8456b09110a4bdfe5d"
+        }
+      }
+    },
+    {
+      "name": "corrected_kikuchi_profile_stability_passed",
+      "passed": true,
+      "detail": {
+        "status": "complete",
+        "scope": "collection-conditional radial-shape convergence; not absolute recovery validation",
+        "run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "crossing_event_count": 2833,
+        "minimum_crossing_events": 600,
+        "enough_crossing_events": true,
+        "earlier_cumulative_fraction": 0.8,
+        "earlier_crossing_event_count": 2266,
+        "profile_drift": {
+          "total_variation_distance": 0.018795004905306865,
+          "wasserstein_distance_mm": 0.425041178719228,
+          "mean_radius_change_mm": 0.42504117871922276,
+          "outside_50mm_fraction_change": 0.0,
+          "earlier_mean_radius_mm": 16.716681376875552,
+          "final_mean_radius_mm": 17.141722555594775,
+          "earlier_outside_50mm_fraction": 0.0,
+          "final_outside_50mm_fraction": 0.0
+        },
+        "stability_bounds": {
+          "total_variation_distance": 0.03,
+          "wasserstein_distance_mm": 1.0,
+          "absolute_mean_radius_change_mm": 1.0,
+          "absolute_outside_50mm_fraction_change": 0.01
+        },
+        "profile_stability_passed": true,
+        "experiment_shape_nrmse": 0.2359219666494894,
+        "experiment_shape_correlation": 0.9556063912641354,
+        "experiment_shape_agreement_passed": false,
+        "recommended_next_action": "stop_parameter_matrix_and_report_bounded_disagreement",
+        "recommended_next_action_reason": "stable_profile_disagrees_with_experimental_shape",
+        "profile_based_parameter_tuning_allowed": false
+      }
+    },
+    {
+      "name": "corrected_kikuchi_radial_shape_outcome_recorded",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery",
+        "profile_stability_passed": true,
+        "predeclared_nrmse_limit": 0.2,
+        "predeclared_correlation_minimum": 0.8,
+        "observed_nrmse": 0.2359219666494894,
+        "observed_correlation": 0.9556063912641354,
+        "experiment_shape_agreement_passed": false,
+        "interpretation": "stable bounded disagreement; not external validation success"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_source_observable_bounded",
+      "passed": true,
+      "detail": {
+        "status": "source_normalization_semantics_bounded",
+        "doi": "10.2355/isijinternational.55.1313",
+        "equation": 5,
+        "reported_denominator_phrase": "Total amount of powder",
+        "experimental_profile_area_integral": 0.9941343963553533,
+        "experimental_profile_area_integral_digitization_range": [
+          0.9310364464692485,
+          1.0572323462414581
+        ],
+        "published_dem_profile_area_integral": 0.950113895216401,
+        "published_dem_profile_area_integral_digitization_range": [
+          0.8870159453302963,
+          1.0132118451025058
+        ],
+        "terminal_collection_fraction_reported": false,
+        "post_feed_observation_time_reported": false,
+        "terminal_collection_fraction_identifiable_from_source": false,
+        "mathematical_alternatives": {
+          "total_collected_denominator": "The area integral is unity by definition apart from digitization.",
+          "total_supplied_denominator": "The area integral equals the fraction recovered on the reported collection sites."
+        },
+        "required_interpretation": "Because the source does not identify the denominator as supplied mass and does not report terminal recovery or observation time, Eq. (5) cannot be used to infer a 95% breakthrough fraction. The published curve supports a comparison of radial dispersion conditional on collection. Present-run crossing and retained fractions must be reported separately and cannot be externally validated from this figure.",
+        "source_files": {
+          "pdf": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/source/kikuchi2015_isij_55_1313.pdf",
+          "pdf_sha256": "f50547be73b3dc87efa0c9c2bd762827e2ff8a306259dcc6a7db483cf55319d7",
+          "experiment_profile": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/kikuchi2015_digitized_profile.csv",
+          "experiment_profile_sha256": "4dde00fb6d9acbec6573c38050b71b223181dac3e59069daa173fd2f87e60610",
+          "published_dem_profile": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/kikuchi2015_digitized_calculation_profile.csv",
+          "published_dem_profile_sha256": "5177919bf9afa36a4cf769a2f9b4510ca3bfc5405612f172d4f4876b3ddcfef6"
+        }
+      }
+    },
+    {
+      "name": "corrected_kikuchi_no_profile_tuning",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_particle_accounting",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_feed_realization_matched",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_post_feed_window_complete",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_radial_mass_balance",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_source_normalization_consistent",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_reference_metric_semantics_audited",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_open_collector_audited",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_open_boundary_input_verified",
+      "passed": true,
+      "detail": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/selected_dynamic_in.dispersion"
+    },
+    {
+      "name": "corrected_kikuchi_bed_integrity_recorded",
+      "passed": true,
+      "detail": {
+        "status": "passed",
+        "passed": true,
+        "scope": "mechanical settling and geometric integrity of the corrected Kikuchi benchmark bed",
+        "criteria": {
+          "expected_particle_count": 813,
+          "minimum_late_snapshots": 5,
+          "wall_radius_m": 0.05,
+          "floor_z_m": 0.0,
+          "bed_particle_diameter_m": 0.01,
+          "gravity_m_s2": 9.81,
+          "minimum_packing_fraction": 0.45,
+          "maximum_packing_fraction": 0.68,
+          "maximum_rms_velocity_over_sqrt_gdp": 0.01,
+          "maximum_peak_velocity_over_sqrt_gdp": 0.05,
+          "maximum_relative_bed_height_span": 0.01,
+          "maximum_mean_displacement_over_dp": 0.01,
+          "boundary_tolerance_m": 1e-06,
+          "maximum_boundary_violation_fraction": 0.0
+        },
+        "checks": {
+          "particle_count_conserved": true,
+          "packing_fraction_plausible": true,
+          "rms_velocity_settled": true,
+          "peak_velocity_settled": true,
+          "bed_height_stable": true,
+          "late_displacement_small": true,
+          "particles_inside_container": true
+        },
+        "late_snapshot_count": 5,
+        "late_snapshots": [
+          {
+            "file": "kikuchi2015_bed_b401_bed_9600000.dump",
+            "timestep": 9600000,
+            "particle_count": 813,
+            "bed_height_m": 0.105543,
+            "packing_fraction": 0.5135347678197513,
+            "rms_velocity_m_s": 5.584473241035134e-06,
+            "peak_velocity_m_s": 0.0001592309503252835,
+            "boundary_violation_fraction": 0.0
+          },
+          {
+            "file": "kikuchi2015_bed_b401_bed_9700000.dump",
+            "timestep": 9700000,
+            "particle_count": 813,
+            "bed_height_m": 0.105543,
+            "packing_fraction": 0.5135347678197513,
+            "rms_velocity_m_s": 5.527402098296825e-06,
+            "peak_velocity_m_s": 0.0001576036719943292,
+            "boundary_violation_fraction": 0.0
+          },
+          {
+            "file": "kikuchi2015_bed_b401_bed_9800000.dump",
+            "timestep": 9800000,
+            "particle_count": 813,
+            "bed_height_m": 0.105543,
+            "packing_fraction": 0.5135347678197513,
+            "rms_velocity_m_s": 5.470330955554871e-06,
+            "peak_velocity_m_s": 0.00015597639366337493,
+            "boundary_violation_fraction": 0.0
+          },
+          {
+            "file": "kikuchi2015_bed_b401_bed_9900000.dump",
+            "timestep": 9900000,
+            "particle_count": 813,
+            "bed_height_m": 0.105543,
+            "packing_fraction": 0.5135347678197513,
+            "rms_velocity_m_s": 5.413259794260779e-06,
+            "peak_velocity_m_s": 0.0001543491148034235,
+            "boundary_violation_fraction": 0.0
+          },
+          {
+            "file": "kikuchi2015_bed_b401_bed_10000000.dump",
+            "timestep": 10000000,
+            "particle_count": 813,
+            "bed_height_m": 0.105543,
+            "packing_fraction": 0.5135347678197513,
+            "rms_velocity_m_s": 5.356188651518881e-06,
+            "peak_velocity_m_s": 0.00015272183647246912,
+            "boundary_violation_fraction": 0.0
+          }
+        ],
+        "final_particle_count": 813,
+        "final_bed_height_m": 0.105543,
+        "final_packing_fraction": 0.5135347678197513,
+        "final_rms_velocity_over_sqrt_gdp": 1.7100994263426726e-05,
+        "final_peak_velocity_over_sqrt_gdp": 0.00048760329766859087,
+        "late_relative_bed_height_span": 0.0,
+        "final_interval_mean_displacement_over_dp": 3.81811351302553e-07,
+        "interpretation": "Passing establishes a settled, conserved benchmark matrix; it does not validate the subsequent fine-particle transport model.",
+        "bed_data_file": "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_bed_b401/kikuchi2015_bed_b401.data"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_bed_treatment_sensitivity_reported",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_bounded_comparison_scope_supported",
+      "passed": true,
+      "detail": {
+        "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+        "scope": "collection-conditional radial shape; not terminal recovery",
+        "profile_stability_passed": true,
+        "predeclared_nrmse_limit": 0.2,
+        "predeclared_correlation_minimum": 0.8,
+        "observed_nrmse": 0.2359219666494894,
+        "observed_correlation": 0.9556063912641354,
+        "experiment_shape_agreement_passed": false,
+        "interpretation": "stable bounded disagreement; not external validation success"
+      }
+    },
+    {
+      "name": "corrected_kikuchi_exact_rerun_reproduced",
+      "passed": true,
+      "detail": {
+        "status": "duplicate_scientific_outputs_identical_metadata_extended",
+        "identical_file_count": 5,
+        "file_count": 6,
+        "record_hashes_match": true,
+        "manifest_hash_matches": true,
+        "runtime_passed": true,
+        "scope": "same-input deterministic repeatability; not an independent bed or experimental validation"
+      }
+    },
+    {
+      "name": "finite_re_three_predeclared_cases",
+      "passed": true,
+      "detail": "3/3"
+    },
+    {
+      "name": "finite_re_paired_samples_complete",
+      "passed": true,
+      "detail": {
+        "comparison_horizon_s": [
+          0.04
+        ],
+        "paired_populations": {
+          "particle_count_Stokes": {
+            "counts": [
+              3000
+            ],
+            "event_range": [
+              0,
+              24
+            ]
+          },
+          "particle_count_Schiller-Naumann": {
+            "counts": [
+              3000
+            ],
+            "event_range": [
+              0,
+              25
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "finite_re_particle_id_sets_identical",
+      "passed": true,
+      "detail": {
+        "case_count": 3,
+        "all_flags_true": true,
+        "all_hashes_valid": true,
+        "reference_candidate_hashes_equal": true
+      }
+    },
+    {
+      "name": "finite_re_paired_metrics_finite",
+      "passed": true,
+      "detail": "matched 0.04 s BTC and RMST differences"
+    },
+    {
+      "name": "finite_re_rmst_interval_bounds_valid",
+      "passed": true,
+      "detail": "lower <= upper RMST and stored worst-case relative change closes"
+    },
+    {
+      "name": "finite_re_stokes_bias_bounded",
+      "passed": true,
+      "detail": {
+        "predeclared": {
+          "max_abs_delta_btc": 0.05,
+          "max_abs_relative_rmst_change": 0.15
+        },
+        "observed_max_abs_delta_btc": 0.0003333333333333,
+        "observed_max_abs_relative_rmst_change": 2.4655559237650973e-05
+      }
+    },
+    {
+      "name": "finite_re_runtime_audit_passed",
+      "passed": true,
+      "detail": {
+        "rows": 3,
+        "missing_columns": [],
+        "frozen_bed_required": true
+      }
+    },
+    {
+      "name": "vector_stokes_three_predeclared_cases",
+      "passed": true,
+      "detail": "3/3"
+    },
+    {
+      "name": "vector_stokes_particle_id_sets_identical",
+      "passed": true,
+      "detail": {
+        "case_count": 3,
+        "all_flags_true": true,
+        "all_hashes_valid": true,
+        "reference_candidate_hashes_equal": true
+      }
+    },
+    {
+      "name": "vector_stokes_paired_metrics_finite",
+      "passed": true,
+      "detail": "matched 0.04 s BTC and RMST differences"
+    },
+    {
+      "name": "vector_stokes_paired_samples_complete",
+      "passed": true,
+      "detail": {
+        "comparison_horizon_s": [
+          0.04
+        ],
+        "paired_populations": {
+          "particle_count_Axial component": {
+            "counts": [
+              3000
+            ],
+            "event_range": [
+              0,
+              24
+            ]
+          },
+          "particle_count_Full vector": {
+            "counts": [
+              3000
+            ],
+            "event_range": [
+              0,
+              64
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "vector_stokes_rmst_interval_bounds_valid",
+      "passed": true,
+      "detail": "lower <= upper RMST and stored worst-case relative change closes"
+    },
+    {
+      "name": "vector_stokes_axial_component_bias_bounded",
+      "passed": true,
+      "detail": {
+        "predeclared": {
+          "max_abs_delta_btc": 0.05,
+          "max_abs_relative_rmst_change": 0.15
+        },
+        "observed_max_abs_delta_btc": 0.0133333333333333,
+        "observed_max_abs_relative_rmst_change": 0.0046266995732671
+      }
+    },
+    {
+      "name": "vector_stokes_runtime_audit_passed",
+      "passed": true,
+      "detail": {
+        "rows": 3,
+        "missing_columns": [],
+        "frozen_bed_required": true
+      }
+    },
+    {
+      "name": "dynamic_bed_three_predeclared_cases",
+      "passed": true,
+      "detail": "3/3"
+    },
+    {
+      "name": "dynamic_bed_particle_id_sets_identical",
+      "passed": true,
+      "detail": {
+        "case_count": 3,
+        "all_flags_true": true,
+        "all_hashes_valid": true,
+        "reference_candidate_hashes_equal": true
+      }
+    },
+    {
+      "name": "dynamic_bed_paired_metrics_finite",
+      "passed": true,
+      "detail": "matched 0.04 s BTC and RMST differences"
+    },
+    {
+      "name": "dynamic_bed_paired_samples_complete",
+      "passed": true,
+      "detail": {
+        "comparison_horizon_s": [
+          0.04
+        ],
+        "paired_populations": {
+          "particle_count_frozen": {
+            "counts": [
+              3000
+            ],
+            "event_range": [
+              0,
+              24
+            ]
+          },
+          "particle_count_dynamic": {
+            "counts": [
+              3000
+            ],
+            "event_range": [
+              0,
+              30
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "dynamic_bed_rmst_interval_bounds_valid",
+      "passed": true,
+      "detail": "lower <= upper RMST and stored worst-case relative change closes"
+    },
+    {
+      "name": "dynamic_bed_motion_audited",
+      "passed": true,
+      "detail": {
+        "cases": 3,
+        "maximum_q95_displacement_over_dp": 0.0164417154382143,
+        "maximum_displacement_over_dp": 0.1464662676535652
+      }
+    },
+    {
+      "name": "dynamic_bed_frozen_bias_bounded",
+      "passed": true,
+      "detail": {
+        "predeclared": {
+          "max_abs_delta_btc": 0.05,
+          "max_abs_relative_rmst_change": 0.15
+        },
+        "observed_max_abs_delta_btc": 0.002,
+        "observed_max_abs_relative_rmst_change": 0.0004950441988731
+      }
+    },
+    {
+      "name": "dynamic_bed_runtime_audit_passed",
+      "passed": true,
+      "detail": {
+        "rows": 3,
+        "missing_columns": [],
+        "frozen_bed_required": false
+      }
+    },
+    {
+      "name": "model_form_route_selected",
+      "passed": true,
+      "detail": {
+        "route": "retain_axial_stokes_frozen_baseline",
+        "expected_route": "retain_axial_stokes_frozen_baseline",
+        "required_replacements": [],
+        "expected_replacements": []
+      }
+    },
+    {
+      "name": "model_form_route_source_hashes_match",
+      "passed": true,
+      "detail": {
+        "finite_re": {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/finite_re/finite_re_matrix_decision.json",
+          "recorded_sha256": "2617b2d71b95552ea0000290b3dd3fcf284dcbc83c163a684db4ff33e4461298",
+          "observed_sha256": "2617b2d71b95552ea0000290b3dd3fcf284dcbc83c163a684db4ff33e4461298",
+          "matched": true
+        },
+        "full_vector": {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/vector_stokes/full_vector_matrix_decision.json",
+          "recorded_sha256": "4c42c42670836069204763a630dba8d0df877b7bc2f0d4f4d42f50401ac6f0af",
+          "observed_sha256": "4c42c42670836069204763a630dba8d0df877b7bc2f0d4f4d42f50401ac6f0af",
+          "matched": true
+        },
+        "dynamic_bed": {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/dynamic_bed/dynamic_bed_matrix_decision.json",
+          "recorded_sha256": "bef1a0e7d3041e1a7d64bee20592386bd801e72df1d2252bd60f292bf7b16618",
+          "observed_sha256": "bef1a0e7d3041e1a7d64bee20592386bd801e72df1d2252bd60f292bf7b16618",
+          "matched": true
+        }
+      }
+    },
+    {
+      "name": "model_form_required_matrix_complete",
+      "passed": true,
+      "detail": "all three paired bounds passed; no replacement matrix required"
+    },
+    {
+      "name": "pairwise_model_form_analysis_predeclared",
+      "passed": true,
+      "detail": {
+        "status": "outcome_blind_analysis_locked",
+        "conditions": 3,
+        "models": 7,
+        "contrasts": 3,
+        "lock_state": {
+          "maximum_new_case_step_observed": 10000,
+          "first_scheduled_transport_dump_step": 1620000,
+          "outlet_or_terminal_result_seen": false
+        }
+      }
+    },
+    {
+      "name": "pairwise_model_form_methods_defined",
+      "passed": true,
+      "detail": {
+        "methods": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/source/main_methods_compact.tex",
+        "required_marker_count": 14,
+        "final_source_inlined": true
+      }
+    },
+    {
+      "name": "pairwise_model_form_interactions_complete",
+      "passed": true,
+      "detail": {
+        "metrics_rows": 21,
+        "interaction_rows": 9,
+        "condition_robustness_rows": 3,
+        "terminal_parent_rows": 9,
+        "terminal_parent_integrity_passed": true,
+        "terminal_parent_hash_record_passed": true,
+        "terminal_parent_hash_record": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/pairwise_model_form_interactions/PAIRWISE_PARENT_TERMINAL_INTEGRITY.json",
+        "terminal_runtime_audits": {
+          "finite_re_full_vector": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/pairwise_model_form_interactions/analysis/combined_finite_re_full_vector/sensitivity_runtime_audit.csv",
+          "finite_re_dynamic_bed": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/pairwise_model_form_interactions/analysis/combined_finite_re_dynamic_bed/sensitivity_runtime_audit.csv",
+          "full_vector_dynamic_bed": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/pairwise_model_form_interactions/analysis/combined_full_vector_dynamic_bed/sensitivity_runtime_audit.csv"
+        },
+        "completion": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/pairwise_model_form_interactions/PAIRWISE_MODEL_FORM_INTERACTIONS_COMPLETE.json"
+      }
+    },
+    {
+      "name": "pairwise_model_form_exact_particle_accounting",
+      "passed": true,
+      "detail": "nine exact event-count contrasts at 3,000 particles and 0.04 s"
+    },
+    {
+      "name": "pairwise_model_form_particle_ids_hash_bound",
+      "passed": true,
+      "detail": "seven identical 3,000-particle ID hashes per condition"
+    },
+    {
+      "name": "pairwise_model_form_scope_bounded",
+      "passed": true,
+      "detail": {
+        "scope": "exact matched-trajectory decomposition; not a population-level statistical interaction test",
+        "three_factor_scope": "not estimated because the three-factor combined trajectories are outside the launched nine-case set"
+      }
+    },
+    {
+      "name": "manuscript_uses_pairwise_model_form_interactions",
+      "passed": true,
+      "detail": {
+        "production_fragment": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/pairwise_model_form_interactions/pairwise_model_form_interactions_fragment.tex",
+        "manuscript_fragment": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/source/main_pairwise_model_form_interactions.tex"
+      }
+    },
+    {
+      "name": "independent_beds_three",
+      "passed": true,
+      "detail": 3
+    },
+    {
+      "name": "independent_bed_hashes_unique",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "independent_bed_macro_comparable",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "independent_bed_pore_comparable",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "independent_bed_rdf_characterized",
+      "passed": true,
+      "detail": 0.9875000000000002
+    },
+    {
+      "name": "independent_bed_fabric_characterized",
+      "passed": true,
+      "detail": 0.012321610729086078
+    },
+    {
+      "name": "equal_volume_independent_ct_three_beds_complete",
+      "passed": true,
+      "detail": {
+        "bed_count": 3,
+        "bed_seeds": [
+          401,
+          501,
+          601
+        ],
+        "same_direction": true,
+        "ratio_keys": [
+          "small_to_large_connectivity_loss_ratio",
+          "small_to_large_in_bed_supplied_volume_fraction_ratio",
+          "small_to_large_kozeny_carman_resistance_increase_ratio",
+          "small_to_large_porosity_loss_x90_m_ratio"
+        ]
+      }
+    },
+    {
+      "name": "equal_volume_independent_ct_response_ratios_valid",
+      "passed": true,
+      "detail": {
+        "bed_count": 3,
+        "bed_seeds": [
+          401,
+          501,
+          601
+        ],
+        "same_direction": true,
+        "ratio_keys": [
+          "small_to_large_connectivity_loss_ratio",
+          "small_to_large_in_bed_supplied_volume_fraction_ratio",
+          "small_to_large_kozeny_carman_resistance_increase_ratio",
+          "small_to_large_porosity_loss_x90_m_ratio"
+        ]
+      }
+    },
+    {
+      "name": "equal_volume_independent_ct_provenance_hashes_match",
+      "passed": true,
+      "detail": {
+        "source_files": 6,
+        "raw_input_files": 13,
+        "mismatches": [
+          "source:b401_small:missing",
+          "source:b401_large:missing",
+          "source:b501_small:missing",
+          "source:b501_large:missing",
+          "source:b601_small:missing",
+          "source:b601_large:missing"
+        ],
+        "raw_mismatches": [],
+        "source_declarations_valid": true
+      }
+    },
+    {
+      "name": "equal_volume_independent_ct_publication_exports_complete",
+      "passed": true,
+      "detail": {
+        "invalid": []
+      }
+    },
+    {
+      "name": "manuscript_uses_equal_volume_independent_ct",
+      "passed": true,
+      "detail": "three-bed ratios, figure and interpretation boundary"
+    },
+    {
+      "name": "bed_reequilibration_all_three_passed",
+      "passed": true,
+      "detail": {
+        "case_count": 3,
+        "passed_count": 3
+      }
+    },
+    {
+      "name": "bed_preparation_provenance_passed",
+      "passed": true,
+      "detail": {
+        "case_count": 3,
+        "valid_cases": 3
+      }
+    },
+    {
+      "name": "delaunay_resolution_convergence_passed",
+      "passed": true,
+      "detail": {
+        "face_resolution": 15,
+        "widest_path_diameter_ratio": 0.25822383485445477,
+        "relative_widest_path_error_vs_30": 0.0067072209236199104,
+        "max_abs_passable_fraction_error_vs_30": 0.00028040108571303346,
+        "max_abs_accessible_volume_error_vs_30": 0.0,
+        "all_formal_sizes_outlet_connected": true
+      }
+    },
+    {
+      "name": "analytic_voxel_geometry_validation_passed",
+      "passed": true,
+      "detail": {
+        "artifact_hashes_match": true,
+        "script_hash_matches": true,
+        "maximum_absolute_relative_error_at_50um": 0.008405719430249139,
+        "maximum_absolute_relative_error_at_25um": 0.0012437469911138238
+      }
+    },
+    {
+      "name": "buffered_bed_particle_states_identical",
+      "passed": true,
+      "detail": {
+        "beds": [
+          401,
+          501,
+          601
+        ],
+        "rows": 3
+      }
+    },
+    {
+      "name": "frozen_bed_exclusion_state_equivalent",
+      "passed": true,
+      "detail": {
+        "bed_dx_max_m": 0.0,
+        "fine_dx_max_m": 0.0
+      }
+    },
+    {
+      "name": "frozen_bed_exclusion_speedup_measured",
+      "passed": true,
+      "detail": 7.137430757056186
+    },
+    {
+      "name": "frozen_bed_exact_immutability",
+      "passed": true,
+      "detail": {
+        "case_count": 35,
+        "passed_case_count": 35,
+        "maximum_bed_displacement_m": 0.0,
+        "maximum_bed_speed_m_s": 0.0,
+        "all_cases_exactly_immutable": true
+      }
+    },
+    {
+      "name": "all_35_formal_case_gates_passed",
+      "passed": true,
+      "detail": {
+        "case_count": 35,
+        "passed_case_count": 35,
+        "all_35_formal_case_gates_passed": true,
+        "maximum_rayleigh_fraction": 0.064760662,
+        "maximum_rayleigh_fraction_run_id": "paper1_rescue_open_df0p0175_ug1_b401_r401_t0p04",
+        "maximum_hertz_fraction": 0.011661425,
+        "maximum_hertz_fraction_run_id": "paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04",
+        "runtime_timestep_safety_limit": 0.1,
+        "dangerous_neighbor_builds_all_35_audited_zero": true,
+        "all_35_log_sequences_monotonic": true,
+        "all_35_duplicate_executors_absent": true
+      }
+    },
+    {
+      "name": "transport_log_sequence_monotonic_35_passed",
+      "passed": true,
+      "detail": "all 35 formal solver logs have nondecreasing thermo steps and cumulative insertion histories"
+    },
+    {
+      "name": "transport_duplicate_executors_absent_35_passed",
+      "passed": true,
+      "detail": "all 35 formal case monitors report no concurrent mpirun executor in the same working directory"
+    },
+    {
+      "name": "three_regime_packing_repeats_terminal_integrity",
+      "passed": true,
+      "detail": {
+        "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/three_regime_packing_repeats/three_regime_packing_repeat_terminal_audit.json",
+        "case_count": 9,
+        "observed_size_bed_pairs": [
+          [
+            0.02,
+            401
+          ],
+          [
+            0.02,
+            501
+          ],
+          [
+            0.02,
+            601
+          ],
+          [
+            0.0225,
+            401
+          ],
+          [
+            0.0225,
+            501
+          ],
+          [
+            0.0225,
+            601
+          ],
+          [
+            0.025,
+            401
+          ],
+          [
+            0.025,
+            501
+          ],
+          [
+            0.025,
+            601
+          ]
+        ],
+        "source_hashes_bound": true,
+        "scope": "The three-regime independent-packing design and its nine terminal case-integrity checks are complete. Aggregate response values remain reserved for the complete 35-case synthesis."
+      }
+    },
+    {
+      "name": "numerical_integrity_correction_gates",
+      "passed": true,
+      "detail": {
+        "observed_gates": {
+          "former_freeze_defect_reproduced": true,
+          "corrected_bed_exactly_immutable": true,
+          "calibrated_effective_restitution_0p5": true,
+          "packed_bed_timestep_converged": true,
+          "all_35_inputs_audited": true,
+          "all_35_neighbor_lists_audited_zero": true
+        },
+        "missing_gates": [],
+        "unexpected_gates": [],
+        "source_count": 6,
+        "required_source_count": 6
+      }
+    },
+    {
+      "name": "single_particle_stokes_verification_passed",
+      "passed": true,
+      "detail": {
+        "sample_count": 151,
+        "normalized_rmse": 1.3985787499503281e-06,
+        "maximum_normalized_rmse": 0.0001
+      }
+    },
+    {
+      "name": "hertz_collision_verification_passed",
+      "passed": true,
+      "detail": {
+        "target_restitution": 0.5,
+        "measured_restitution": 0.49998253894999994,
+        "relative_error": 3.492210000011209e-05,
+        "limit_force": true,
+        "input_restitution": 0.43624,
+        "maximum_relative_error": 0.01
+      }
+    },
+    {
+      "name": "minimum_particle_timestep_verification_passed",
+      "passed": true,
+      "detail": {
+        "selected_dt_s": 5e-10,
+        "reference_dt_s": 2.5e-10,
+        "limit_force": true,
+        "input_restitution": 0.43624,
+        "selected_measured_restitution": 0.49998253894999994,
+        "reference_measured_restitution": 0.49990753849999997,
+        "selected_absolute_error_from_target_0p5": 1.7461050000056044e-05,
+        "selected_dt_over_minimum_rayleigh": 0.0647606619498776,
+        "restitution_relative_change_vs_reference": 0.00015002864374683453,
+        "gate_dt_over_rayleigh_lt_0p1": true,
+        "gate_restitution_change_lt_0p01": true
+      }
+    },
+    {
+      "name": "single_orifice_validation_complete",
+      "passed": true,
+      "detail": {
+        "status": "complete",
+        "case_count": 36,
+        "complete_parameter_groups": 6
+      }
+    },
+    {
+      "name": "single_orifice_source_identity_matches",
+      "passed": true,
+      "detail": {
+        "source_doi": "10.2355/isijinternational.ISIJINT-2020-066"
+      }
+    },
+    {
+      "name": "single_orifice_restitution_matches",
+      "passed": true,
+      "detail": {
+        "status": "complete",
+        "target": 0.92,
+        "measured": 0.9218299999999999,
+        "relative_error_percent": 0.19891304347824862
+      }
+    },
+    {
+      "name": "single_orifice_transit_metrics_present",
+      "passed": true,
+      "detail": {
+        "density_kg_per_m3": 2500.0,
+        "kt_over_kn": 0.2857142857142857,
+        "metrics": {
+          "mae_s": 0.04702733849670124,
+          "rmse_s": 0.05336566924089542,
+          "bias_s": -0.03602401254670839,
+          "pearson_r": 0.39420350511094226,
+          "predicted_mean_s": 0.36230932078662487,
+          "observed_mean_s": 0.3983333333333334,
+          "mean_relative_error_percent": -9.043685158169499
+        },
+        "maximum_rmse_s": 0.07
+      }
+    },
+    {
+      "name": "single_orifice_scope_bounded",
+      "passed": true,
+      "detail": {
+        "validation_scope": "Gravity- and contact-controlled passage through a single three-sphere pore throat; this is not a validation of gas-swept breakthrough curves."
+      }
+    },
+    {
+      "name": "single_particle_orthogonal_force_verification_passed",
+      "passed": true,
+      "detail": {
+        "schema_version": 1,
+        "particle_relaxation_time_s": 0.002709750566893425,
+        "stokes_drag_to_weight_ratio": 75.23703504663926,
+        "force_ratio_identity_u_over_g_tau": 75.23703504663926,
+        "vx_normalized_rmse": 1.3985787499503281e-06,
+        "vz_normalized_rmse": 6.599957902381715e-17,
+        "x_normalized_rmse": 9.736060374562474e-07,
+        "z_normalized_rmse": 2.6707478858788936e-05,
+        "sample_count": 151,
+        "passed": true,
+        "interpretation": "Implementation and scale-identity check only; not packed-bed or gas-phase validation."
+      }
+    },
+    {
+      "name": "gas_swept_open_outlet_boundary_smoke_passed",
+      "passed": true,
+      "detail": {
+        "schema_version": 1,
+        "status": "passed",
+        "passed": true,
+        "crossing_count": 1,
+        "interpolated_crossing_step": 1458.5308056872027,
+        "final_timestep": 10000,
+        "particle_absent_at_final": true,
+        "post_crossing_saved_state_count": 48,
+        "backward_velocity_after_crossing": false,
+        "solver_fatal_signature": false,
+        "interpretation": "Solver-level axial boundary verification only; it does not validate packed-bed breakthrough magnitude."
+      }
+    },
+    {
+      "name": "type_selective_outlet_support_smoke_passed",
+      "passed": true,
+      "detail": {
+        "schema_version": 1,
+        "status": "passed",
+        "passed": true,
+        "final_timestep": 1000000,
+        "bed_particle_retained": true,
+        "bed_maximum_x_m": 0.0035,
+        "bed_initial_axial_velocity_m_s": 0.2,
+        "fine_initial_axial_velocity_m_s": 2.0,
+        "bed_maximum_wall_overlap_m": 0.0,
+        "bed_maximum_wall_overlap_basis": "maximum over saved trajectory frames; continuous contact severity is bounded independently by fix check/timestep/gran",
+        "maximum_allowed_bed_overlap_m": 1e-06,
+        "production_scale_overlap_passed": true,
+        "bed_final_axial_velocity_m_s": -0.110055,
+        "fine_particle_crossed_support_plane": true,
+        "fine_particle_backward_after_crossing": false,
+        "fine_particle_absent_at_final": true,
+        "dangerous_neighbor_builds_total": 0,
+        "maximum_rayleigh_fraction": 0.0056665579,
+        "maximum_hertz_fraction": 0.00094101381,
+        "timestep_safety_limit": 0.1,
+        "runtime_timestep_safety": true,
+        "solver_fatal_signature": false,
+        "interpretation": "Solver-level group-selectivity and boundary-direction test only; it does not validate packed-bed breakthrough magnitude."
+      }
+    },
+    {
+      "name": "gas_swept_open_outlet_packed_bed_preflight_passed",
+      "passed": true,
+      "detail": {
+        "gate": {
+          "target_step": 200000,
+          "latest_step": 200000,
+          "expected_fine": 10,
+          "insertion_complete_step": 1,
+          "expected_total_atoms": 10010,
+          "particle_accounting_mode": "open_outlet_saved_domain_reconciliation",
+          "thermo_steps_unmatched_to_saved_frame": [],
+          "post_insertion_samples": 10,
+          "post_insertion_atom_conservation": true,
+          "all_sampled_atom_conservation": true,
+          "thermo_conservation_samples": [
+            {
+              "step": 0,
+              "observed_atoms": 10000,
+              "expected_atoms": 10000,
+              "passed": true
+            },
+            {
+              "step": 20000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            },
+            {
+              "step": 40000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            },
+            {
+              "step": 60000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            },
+            {
+              "step": 80000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            },
+            {
+              "step": 100000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            },
+            {
+              "step": 120000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            },
+            {
+              "step": 140000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            },
+            {
+              "step": 160000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            },
+            {
+              "step": 180000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            },
+            {
+              "step": 200000,
+              "observed_atoms": 10010,
+              "expected_atoms": 10010,
+              "passed": true
+            }
+          ],
+          "timestep_safety_limit": 0.1,
+          "runtime_timestep_safety": true,
+          "timestep_safety_samples": [
+            {
+              "step": 0,
+              "rayleigh_fraction": 0.0,
+              "hertz_fraction": 0.0,
+              "passed": true
+            },
+            {
+              "step": 20000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0034625165,
+              "passed": true
+            },
+            {
+              "step": 40000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0035770914,
+              "passed": true
+            },
+            {
+              "step": 60000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0036783518,
+              "passed": true
+            },
+            {
+              "step": 80000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0037693016,
+              "passed": true
+            },
+            {
+              "step": 100000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0038520065,
+              "passed": true
+            },
+            {
+              "step": 120000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0039279515,
+              "passed": true
+            },
+            {
+              "step": 140000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0039982429,
+              "passed": true
+            },
+            {
+              "step": 160000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0040637282,
+              "passed": true
+            },
+            {
+              "step": 180000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0041250724,
+              "passed": true
+            },
+            {
+              "step": 200000,
+              "rayleigh_fraction": 0.050369404,
+              "hertz_fraction": 0.0041828071,
+              "passed": true
+            }
+          ],
+          "fatal_signature": false,
+          "thermo_step_regression_count": 0,
+          "insertion_step_regression_count": 0,
+          "insertion_count_regression_count": 0,
+          "log_sequence_monotonic": true,
+          "dangerous_neighbor_builds_audited": true,
+          "dangerous_neighbor_builds_counts": [
+            0
+          ],
+          "dangerous_neighbor_builds_total": 0,
+          "dangerous_neighbor_builds_passed": true,
+          "passed": true,
+          "representative_pid": 1646991,
+          "representative_process_alive": false,
+          "active_executor_count": 0,
+          "duplicate_executor": false,
+          "frozen_bed_frames": 11,
+          "frozen_bed_latest_dump": "packed_bed_open_outlet_preflight_all_200000.dump",
+          "frozen_bed_particle_count": 10000,
+          "frozen_bed_immutable": true,
+          "frozen_bed_mismatched_frames": [],
+          "verdict": "passed_audit_only",
+          "observed_at_utc": "2026-07-13T13:31:16.632332+00:00"
+        },
+        "audit": {
+          "run_id": "packed_bed_open_outlet_preflight",
+          "status": "complete",
+          "df_over_dp": 0.0225,
+          "gas_velocity_m_s": 1.5,
+          "bed_seed": 401,
+          "release_seed": 401,
+          "observation_time_s": 0.0001,
+          "groups": "packed_bed_open_outlet_preflight",
+          "covered_manifest_cases": "preflight",
+          "case_dir": "cases/clogging_scan/paper1_rescue_revision/gas_swept_open_outlet_packed_bed_preflight",
+          "bed_data_path": null,
+          "bed_data_sha256": null,
+          "issues": null,
+          "n_frames": 11,
+          "last_timestep": 200000,
+          "time_origin_step": 0,
+          "last_raw_time_s": 0.0001,
+          "last_time_s": 0.0001,
+          "expected_steps": 200000,
+          "expected_duration_steps": 200000,
+          "expected_time_s": 0.0001,
+          "dump_lag_tolerance_steps": 20000,
+          "final_dump_lag_steps": 0,
+          "time_coverage_ratio": 1.0,
+          "inserted_count_final": 10,
+          "in_domain_fine_count_final": 10,
+          "removed_count_final": 0,
+          "removed_count_nonnegative": true,
+          "removed_count_monotone": true,
+          "removed_id_set_matches_count": true,
+          "inferred_crossing_from_removal_count": 0,
+          "reappeared_after_removal_count": 0,
+          "never_observed_inserted_count": 0,
+          "open_collector_particle_accounting_passed": true,
+          "unique_xhigh_removal_verified": true,
+          "removal_crossing_inference_scope": "disappearing IDs are interval-censored x-high passages only after the formal input audit proves fixed x-low/y/z confinement and no x-high contact wall",
+          "outlet_count_final": 0,
+          "first_observed_beyond_outlet_count": 0,
+          "btc_final": 0.0,
+          "retention_final": 1.0,
+          "first_btc_0p005_s": null,
+          "first_btc_0p01_s": null,
+          "first_btc_0p02_s": null,
+          "max_pore_loading_ratio_proxy": 3.740347540354577e-07,
+          "minimum_sampled_top_wall_clearance_m": 0.0017440875588999,
+          "top_wall_proximity_unique_count": 0,
+          "maximum_sampled_speed_m_s": 0.0625390945172378,
+          "bed_proximity_diagnostic_audited": true,
+          "bed_proximity_sampling_scope": "nearest static-bed surface clearance at saved frames before first crossing; overlap and one-fine-radius proximity fractions are lower-bound diagnostics",
+          "top_wall_proximity_fraction_of_observed": 0.0,
+          "outlet_crossings_with_top_wall_proximity": 0,
+          "outlet_crossing_top_wall_proximity_fraction": null,
+          "profile_domain_y_m": 0.015,
+          "profile_domain_z_m": 0.0130721375589,
+          "profile_cross_section_area_m2": 0.0001960820633834,
+          "profile_clean_domain_porosity": 0.4065990460413059,
+          "profile_clean_domain_porosity_basis": "boundary-clipped type-1 sphere volume in the physical outlet-by-width-by-lid domain",
+          "outlet_definition": "cumulative unique type-2 IDs observed at x >= 0.045 m or bracketed between the last upstream frame and open-boundary removal",
+          "blockage_caveat": "Pore-loading ratio is a coarse volume proxy, not a voxel-connectivity clogging metric.",
+          "thermo_atom_conservation_audited": true,
+          "thermo_atom_conservation_passed": true,
+          "thermo_atom_conservation_samples": 11,
+          "thermo_atom_conservation_failures": 0,
+          "thermo_atom_count_min_delta": 0,
+          "thermo_atom_count_max_delta": 0,
+          "thermo_samples_unmatched_to_saved_frame": 0,
+          "dangerous_neighbor_builds_audited": true,
+          "dangerous_neighbor_builds_total": 0,
+          "dangerous_neighbor_builds_passed": true,
+          "dangerous_neighbor_builds_log_sources": "run_stdout.log;packed_bed_open_outlet_preflight.log",
+          "profile_clean_domain_type1_particle_count": 10000,
+          "profile_clean_domain_maximum_boundary_penetration_m": 1.0233159561043316e-08,
+          "profile_clean_domain_boundary_penetration_tolerance_m": 1e-07,
+          "profile_clean_domain_boundary_cap_volume_removed_m3": 1.4879304726207e-17,
+          "profile_clean_domain_accepted_bed_data_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+          "profile_clean_domain_accepted_bed_data_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "nominal_axial_slip_reynolds": 0.1411989795918367,
+          "maximum_dump_sampled_axial_slip_m_s": 1.4756909,
+          "maximum_dump_sampled_axial_slip_reynolds": 0.1389106995153061,
+          "sampled_slip_reynolds_scope": "maximum over saved pre-first-passage axial velocity extrema; not a collision-scale continuous-time maximum"
+        }
+      }
+    },
+    {
+      "name": "transport_inputs_35_audited",
+      "passed": true,
+      "detail": "35/35 materialized inputs"
+    },
+    {
+      "name": "transport_campaign_design_predeclared_passed",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "checks": {
+          "rows_35": true,
+          "unique_run_ids_35": true,
+          "unique_case_dirs_35": true,
+          "unique_physical_combinations_35": true,
+          "baseline_cartesian_25": true,
+          "release_realizations_5": true,
+          "observation_window_trajectories_3": true,
+          "packing_realizations_3x3": true
+        }
+      }
+    },
+    {
+      "name": "transport_input_mapping_all_passed",
+      "passed": true,
+      "detail": "35/35 passed"
+    },
+    {
+      "name": "transport_neighbor_rebuild_check_35_passed",
+      "passed": true,
+      "detail": "35/35 use delay 0 every 1 check yes"
+    },
+    {
+      "name": "transport_final_dump_steps_match_run_35_passed",
+      "passed": true,
+      "detail": "35/35 final all/type2 dump labels equal the unique run step"
+    },
+    {
+      "name": "transport_unique_removal_direction_35_passed",
+      "passed": true,
+      "detail": "35/35 inputs confine x-low/y/z and leave only x-high open"
+    },
+    {
+      "name": "transport_accepted_bed_provenance_35_passed",
+      "passed": true,
+      "detail": "35/35 digest-matched accepted beds"
+    },
+    {
+      "name": "transport_inputs_confined_bed_top_35_passed",
+      "passed": true,
+      "detail": "35/35 use a packing-specific physical lid within the audited clearance bound"
+    },
+    {
+      "name": "transport_injection_region_35_passed",
+      "passed": true,
+      "detail": {
+        "passed": "35/35",
+        "minimum_wall_clearance_m": 0.000485
+      }
+    },
+    {
+      "name": "transport_injection_controls_35_passed",
+      "passed": true,
+      "detail": {
+        "controls_passed": "35/35",
+        "target_particle_counts": [
+          3000
+        ],
+        "injection_rates_s_1": [
+          500000.0
+        ]
+      }
+    },
+    {
+      "name": "open_sensitivity_inputs_14_passed",
+      "passed": true,
+      "detail": {
+        "schema_version": 1,
+        "branches": [
+          "finite_re_drag_sensitivity",
+          "vector_stokes_drag_sensitivity",
+          "geometric_clogging_branch",
+          "dynamic_bed_sensitivity"
+        ],
+        "case_count": 14,
+        "passed_count": 14,
+        "all_selected_inputs_passed": true,
+        "cases": [
+          {
+            "branch": "finite_re_drag_sensitivity",
+            "run_id": "paper1_drag_sn_df0p0175_ug3_b401_r401_t0p04",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 81000000,
+            "final_dump_steps": "81000000;81000000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "finite_re_drag_sensitivity",
+            "run_id": "paper1_drag_sn_df0p0225_ug2_b401_r401_t0p04",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 81000000,
+            "final_dump_steps": "81000000;81000000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "finite_re_drag_sensitivity",
+            "run_id": "paper1_drag_sn_df0p025_ug1_b401_r401_t0p04",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 81000000,
+            "final_dump_steps": "81000000;81000000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "vector_stokes_drag_sensitivity",
+            "run_id": "paper1_drag_vector_df0p0175_ug3_b401_r401_t0p04",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 81000000,
+            "final_dump_steps": "81000000;81000000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "vector_stokes_drag_sensitivity",
+            "run_id": "paper1_drag_vector_df0p0225_ug2_b401_r401_t0p04",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 81000000,
+            "final_dump_steps": "81000000;81000000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "vector_stokes_drag_sensitivity",
+            "run_id": "paper1_drag_vector_df0p025_ug1_b401_r401_t0p04",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 81000000,
+            "final_dump_steps": "81000000;81000000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "geometric_clogging_branch",
+            "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 30250000,
+            "final_dump_steps": "30250000;30250000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "geometric_clogging_branch",
+            "run_id": "paper1_clogging_df0p1_ug0p5_n30000",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 50250000,
+            "final_dump_steps": "50250000;50250000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "geometric_clogging_branch",
+            "run_id": "paper1_clogging_df0p2_ug0p5_n10000",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 40250000,
+            "final_dump_steps": "40250000;40250000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "geometric_clogging_branch",
+            "run_id": "paper1_clogging_df0p2_ug0p5_n3000",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 30250000,
+            "final_dump_steps": "30250000;30250000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "geometric_clogging_branch",
+            "run_id": "paper1_clogging_df0p2_ug0p5_n30000",
+            "bed_mode": "frozen",
+            "outlet_wall_groups": "",
+            "limited_wall_count_observed": 5,
+            "run_steps": 50250000,
+            "final_dump_steps": "50250000;50250000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "dynamic_bed_sensitivity",
+            "run_id": "paper1_dynamic_bed_df0p0175_ug3_b401_r401_t0p04",
+            "bed_mode": "dynamic",
+            "outlet_wall_groups": "bed",
+            "limited_wall_count_observed": 6,
+            "run_steps": 81000000,
+            "final_dump_steps": "81000000;81000000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "dynamic_bed_sensitivity",
+            "run_id": "paper1_dynamic_bed_df0p0225_ug2_b401_r401_t0p04",
+            "bed_mode": "dynamic",
+            "outlet_wall_groups": "bed",
+            "limited_wall_count_observed": 6,
+            "run_steps": 81000000,
+            "final_dump_steps": "81000000;81000000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          },
+          {
+            "branch": "dynamic_bed_sensitivity",
+            "run_id": "paper1_dynamic_bed_df0p025_ug1_b401_r401_t0p04",
+            "bed_mode": "dynamic",
+            "outlet_wall_groups": "bed",
+            "limited_wall_count_observed": 6,
+            "run_steps": 81000000,
+            "final_dump_steps": "81000000;81000000",
+            "one_open_loss_policy": true,
+            "no_closed_loss_policy": true,
+            "fine_particle_open_outlet": true,
+            "limited_wall_count": true,
+            "exact_final_all_and_type2": true,
+            "one_run_command": true,
+            "final_dump_steps_match_run": true,
+            "bed_control_matches_mode": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "drag_sensitivity_exact_transform_6_passed",
+      "passed": true,
+      "detail": {
+        "rows": 6,
+        "expected_rows": 6,
+        "missing_columns": [],
+        "branch_composition_valid": true
+      }
+    },
+    {
+      "name": "dynamic_bed_exact_transform_3_passed",
+      "passed": true,
+      "detail": {
+        "rows": 3,
+        "expected_rows": 3,
+        "missing_columns": [],
+        "branch_composition_valid": true
+      }
+    },
+    {
+      "name": "packed_bed_lid_geometry_3_passed",
+      "passed": true,
+      "detail": {
+        "beds": 3,
+        "clearance_range_m": [
+          9.999999500930057e-07,
+          1.0000000141303228e-06
+        ],
+        "clearance_ratio_range": [
+          0.0571428542910289,
+          0.0571428579503041
+        ],
+        "top5um_particles": [
+          339,
+          361,
+          343
+        ]
+      }
+    },
+    {
+      "name": "reference_audit_provenance_current",
+      "passed": true,
+      "detail": {
+        "expected_manuscript_sha256": "fc669adffd861ba19d373ba462ee7039befd6225938742b87292d6b989102816",
+        "audited_manuscript_sha256": "fc669adffd861ba19d373ba462ee7039befd6225938742b87292d6b989102816",
+        "expected_expanded_manuscript_sha256": "a1a42602fe6a07e4ab3e774f0da1188aa18164b1efd8e3b221155e8ff4befecc",
+        "audited_expanded_manuscript_sha256": "a1a42602fe6a07e4ab3e774f0da1188aa18164b1efd8e3b221155e8ff4befecc",
+        "expected_bibliography_sha256": "01d5f04c53dbfc489e705f8b25a418fdac2220c713b11c2c3de30e0506838dd2",
+        "audited_bibliography_sha256": "01d5f04c53dbfc489e705f8b25a418fdac2220c713b11c2c3de30e0506838dd2"
+      }
+    },
+    {
+      "name": "reference_citation_keys_resolved",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "reference_dois_all_match",
+      "passed": true,
+      "detail": {
+        "matches": "38/38",
+        "metadata_mismatches": [],
+        "lookup_errors": []
+      }
+    },
+    {
+      "name": "literature_primary_source_audit_passed",
+      "passed": true,
+      "detail": {
+        "source_count": 4,
+        "keys": [
+          "Takahashi2011Permeation",
+          "Satou2020Permeation",
+          "Cui2026MigrationClogging",
+          "Kikuchi2015PowderMotion"
+        ]
+      }
+    },
+    {
+      "name": "manuscript_absent_internal_gate",
+      "passed": true,
+      "detail": "INTERNAL EVIDENCE GATE"
+    },
+    {
+      "name": "manuscript_absent_unfilled_token",
+      "passed": true,
+      "detail": "@@"
+    },
+    {
+      "name": "manuscript_absent_legacy_size_figure",
+      "passed": true,
+      "detail": "paper1_fig2_size_controlled_breakthrough"
+    },
+    {
+      "name": "manuscript_absent_legacy_velocity_figure",
+      "passed": true,
+      "detail": "paper1_fig4_velocity_size_mechanism"
+    },
+    {
+      "name": "manuscript_absent_legacy_loading_figure",
+      "passed": true,
+      "detail": "paper1_fig5_loading_clogging_boundary"
+    },
+    {
+      "name": "manuscript_absent_unclear_weak_condition",
+      "passed": true,
+      "detail": "finite-window weak-breakthrough condition"
+    },
+    {
+      "name": "manuscript_absent_unclear_same_seed",
+      "passed": true,
+      "detail": "completed same-seed frozen matrix"
+    },
+    {
+      "name": "manuscript_absent_unclear_formal_statement",
+      "passed": true,
+      "detail": "current formal statement"
+    },
+    {
+      "name": "manuscript_absent_overclaim_universal",
+      "passed": true,
+      "detail": "new universal criterion"
+    },
+    {
+      "name": "manuscript_absent_legacy_btc_triplet_ug2",
+      "passed": true,
+      "detail": "0.02733, 0.01833 and 0.00633"
+    },
+    {
+      "name": "manuscript_absent_legacy_btc_triplet_ug3",
+      "passed": true,
+      "detail": "0.08200, 0.06233 and 0.04200"
+    },
+    {
+      "name": "manuscript_absent_legacy_fdw_correlation",
+      "passed": true,
+      "detail": "Pearson correlation approximately 0.964"
+    },
+    {
+      "name": "manuscript_absent_legacy_standard_window",
+      "passed": true,
+      "detail": "0.03969"
+    },
+    {
+      "name": "manuscript_absent_legacy_3x3_matrix",
+      "passed": true,
+      "detail": "3 \\times 3"
+    },
+    {
+      "name": "manuscript_absent_legacy_standard_window_phrase",
+      "passed": true,
+      "detail": "standard observation window"
+    },
+    {
+      "name": "manuscript_absent_unverified_fdw_reliable_index",
+      "passed": true,
+      "detail": "reliable dimensionless evaluation index"
+    },
+    {
+      "name": "manuscript_absent_overclaim_distinct_physical_processes",
+      "passed": true,
+      "detail": "distinct physical processes"
+    },
+    {
+      "name": "manuscript_absent_overclaim_independent_physical_processes",
+      "passed": true,
+      "detail": "independent physical processes"
+    },
+    {
+      "name": "manuscript_absent_axial_only_terminal_velocity_identity",
+      "passed": true,
+      "detail": "u_g/v_s"
+    },
+    {
+      "name": "manuscript_reporting_figure_references_complete",
+      "passed": true,
+      "detail": {
+        "figure_count": 17,
+        "missing_references": []
+      }
+    },
+    {
+      "name": "manuscript_reporting_table_references_complete",
+      "passed": true,
+      "detail": {
+        "table_count": 8,
+        "missing_references": []
+      }
+    },
+    {
+      "name": "manuscript_absent_absolute_transport_threshold_phrases",
+      "passed": true,
+      "detail": [
+        "any-particle penetration threshold",
+        "1\\% \\btc threshold",
+        "near-threshold penetration",
+        "low-load threshold scan",
+        "critical size range"
+      ]
+    },
+    {
+      "name": "manuscript_uses_audited_macro_baseline_case_count",
+      "passed": true,
+      "detail": "\\RescueBaselineCases"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_snapshot_time_bracket",
+      "passed": true,
+      "detail": "\\RescueMaxSnapshotBracket"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_snapshot_btc_bracket",
+      "passed": true,
+      "detail": "\\RescueMaxSnapshotBTCInterval"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_delaunay_external_scale",
+      "passed": true,
+      "detail": "\\RescueDelaunayPOneThroatDiameter"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_descriptor_model",
+      "passed": true,
+      "detail": "\\RescueBestDescriptorModel"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_descriptor_size_level_transfer",
+      "passed": true,
+      "detail": "\\RescueBestDescriptorHeldOutSizeRMSE"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_descriptor_velocity_level_transfer",
+      "passed": true,
+      "detail": "\\RescueBestDescriptorHeldOutVelocityRMSE"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_best_size_transfer_model",
+      "passed": true,
+      "detail": "\\RescueBestSizeTransferModel"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_best_velocity_transfer_model",
+      "passed": true,
+      "detail": "\\RescueBestVelocityTransferModel"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_fdw_robustness_verdict",
+      "passed": true,
+      "detail": "\\RescueFdWRobustnessVerdict"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_runtime_rayleigh_fraction",
+      "passed": true,
+      "detail": "\\RescueMaxRuntimeRayleighFraction"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_runtime_hertz_fraction",
+      "passed": true,
+      "detail": "\\RescueMaxRuntimeHertzFraction"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_maximum_sampled_speed",
+      "passed": true,
+      "detail": "\\RescueMaxSampledSpeed"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_maximum_speed_to_carrier_ratio",
+      "passed": true,
+      "detail": "\\RescueMaxSpeedToCarrierRatio"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_cases_speed_above_carrier",
+      "passed": true,
+      "detail": "\\RescueCasesSpeedAboveCarrier"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_maximum_speed_run_id",
+      "passed": true,
+      "detail": "\\RescueMaxSpeedRunID"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_sampled_slip_reynolds",
+      "passed": true,
+      "detail": "\\RescueMaxSampledSlipRe"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_hydraulic_response",
+      "passed": true,
+      "detail": "\\RescueMaxKCResistanceIncrease"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_ct_global_porosity_convergence",
+      "passed": true,
+      "detail": "\\RescueCTMaxGlobalPorosityError"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_ct_connectivity_convergence",
+      "passed": true,
+      "detail": "\\RescueCTMaxConnectivityLossError"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_ct_mean_local_convergence",
+      "passed": true,
+      "detail": "\\RescueCTMaxMeanLocalPorosityLossError"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_ct_max_local_convergence",
+      "passed": true,
+      "detail": "\\RescueCTMaxLocalPorosityLossError"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_ct_hydraulic_proxy_convergence",
+      "passed": true,
+      "detail": "\\RescueCTMaxKCResistanceRatioError"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_btc_connectivity_discordant_pairs",
+      "passed": true,
+      "detail": "\\RescueBTCConnectivityDiscordantPairs"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_btc_connectivity_comparable_pairs",
+      "passed": true,
+      "detail": "\\RescueBTCConnectivityComparablePairs"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_btc_local_porosity_discordant_pairs",
+      "passed": true,
+      "detail": "\\RescueBTCLocalPorosityDiscordantPairs"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_btc_local_porosity_comparable_pairs",
+      "passed": true,
+      "detail": "\\RescueBTCLocalPorosityComparablePairs"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_btc_hydraulic_discordant_pairs",
+      "passed": true,
+      "detail": "\\RescueBTCHydraulicDiscordantPairs"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_btc_hydraulic_comparable_pairs",
+      "passed": true,
+      "detail": "\\RescueBTCHydraulicComparablePairs"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_published_benchmark",
+      "passed": true,
+      "detail": "\\RescueBenchmarkNRMSE"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_finite_re_sensitivity",
+      "passed": true,
+      "detail": "\\RescueFiniteReMaxDeltaBTC"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_vector_sensitivity",
+      "passed": true,
+      "detail": "\\RescueVectorMaxDeltaBTC"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_dynamic_bed_rms_displacement",
+      "passed": true,
+      "detail": "\\RescueDynamicBedMaxRMSDisplacement"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_dynamic_bed_component_rms_displacement",
+      "passed": true,
+      "detail": "\\RescueDynamicBedMaxComponentRMSDisplacement"
+    },
+    {
+      "name": "manuscript_uses_audited_macro_dynamic_bed_center_of_mass_shift",
+      "passed": true,
+      "detail": "\\RescueDynamicBedMaxCOMShift"
+    },
+    {
+      "name": "original_title_unchanged",
+      "passed": true,
+      "detail": "\\title{\\texorpdfstring{Pore access, breakthrough and bed response in a gas-swept packed bed: particle-resolved DEM of fine-particle transport}{Pore access, breakthrough and bed response in a gas-swept packed bed: particle-resolved DEM of fine-particle transport}}"
+    },
+    {
+      "name": "abstract_word_count_at_most_250",
+      "passed": true,
+      "detail": {
+        "word_count": 242,
+        "maximum": 250
+      }
+    },
+    {
+      "name": "abstract_reports_bounded_external_comparisons",
+      "passed": true,
+      "detail": [
+        "six-position throat test",
+        "gravity-fed packed-bed profile",
+        "$r=\\rescuebenchmarkcorrelation{}$",
+        "range-normalized root-mean-square error \\rescuebenchmarknrmse{}",
+        "exceeded the \\rescuebenchmarknrmselimit{} limit"
+      ]
+    },
+    {
+      "name": "reynolds_symbols_defined_at_first_appearance",
+      "passed": true,
+      "detail": "Re_f and Re_p, when present, require their scale-specific full names before or at first use"
+    },
+    {
+      "name": "author_approved_keywords_unchanged",
+      "passed": true,
+      "detail": {
+        "observed": "packed bed; discrete element method; fine-particle transport; breakthrough curve; pore accessibility; pore-network connectivity",
+        "expected": "packed bed; discrete element method; fine-particle transport; breakthrough curve; pore accessibility; pore-network connectivity"
+      }
+    },
+    {
+      "name": "credit_authors_match_frontmatter",
+      "passed": true,
+      "detail": {
+        "frontmatter": [
+          "Jian Wang",
+          "Mingzhun Lei",
+          "Qigang Wu",
+          "Haishun Deng",
+          "Wei Wen",
+          "Gang Shen"
+        ],
+        "credit": [
+          "Jian Wang",
+          "Mingzhun Lei",
+          "Qigang Wu",
+          "Haishun Deng",
+          "Wei Wen",
+          "Gang Shen"
+        ],
+        "missing": [],
+        "extras": []
+      }
+    },
+    {
+      "name": "credit_roles_use_standard_taxonomy",
+      "passed": true,
+      "detail": {
+        "invalid": [],
+        "allowed": [
+          "Conceptualization",
+          "Data curation",
+          "Formal analysis",
+          "Funding acquisition",
+          "Investigation",
+          "Methodology",
+          "Project administration",
+          "Resources",
+          "Software",
+          "Supervision",
+          "Validation",
+          "Visualization",
+          "Writing -- original draft",
+          "Writing -- review and editing"
+        ]
+      }
+    },
+    {
+      "name": "physical_outlet_defined",
+      "passed": true,
+      "detail": "physical outlet, downstream observation buffer, and nonreflecting x-high removal"
+    },
+    {
+      "name": "unique_removal_inference_scope_present",
+      "passed": true,
+      "detail": "disappearing IDs require manuscript-visible proof that x-high is the sole removal direction"
+    },
+    {
+      "name": "fdw_velocity_scale_identity_present",
+      "passed": true,
+      "detail": "Fd/W = ug/(g tau_p); g tau_p is a gravity-over-relaxation scale and is terminal only under full-vector Stokes damping"
+    },
+    {
+      "name": "literature_gap_narrowly_positioned",
+      "passed": true,
+      "detail": "Introduction must concede established size/forcing/clogging results and state the narrower co-measured-observable gap"
+    },
+    {
+      "name": "literature_positioning_table_present",
+      "passed": true,
+      "detail": "representative prior outputs and the matched present observables must be compared without an absolute priority claim"
+    },
+    {
+      "name": "numerical_design_table_present",
+      "passed": true,
+      "detail": "Methods separates the 35-trajectory factorial/realization design from model-form and numerical-CT branches and states the independent unit"
+    },
+    {
+      "name": "validation_evidence_hierarchy_present",
+      "passed": true,
+      "detail": "Results distinguishes implementation, component, external and model-form evidence without claiming absolute BTC validation"
+    },
+    {
+      "name": "confined_bed_cross_section_defined",
+      "passed": true,
+      "detail": "physical top wall closes the occupied bed; data box is only a buffer"
+    },
+    {
+      "name": "top_wall_boundary_diagnostic_defined",
+      "passed": true,
+      "detail": "particle-level top-wall proximity is defined and bounded"
+    },
+    {
+      "name": "first_passage_common_rmst_horizon_defined",
+      "passed": true,
+      "detail": "interval-endpoint RMST estimates must share one observation horizon"
+    },
+    {
+      "name": "common_age_landmark_predeclared_physical_scale",
+      "passed": true,
+      "detail": "the 5 ms early-path landmark is fixed relative to the fastest carrier traverse scale"
+    },
+    {
+      "name": "voxel_grid_respects_physical_top_wall",
+      "passed": true,
+      "detail": "voxel shape cannot create a ceiling-rounded void layer above the lid"
+    },
+    {
+      "name": "bed_proximity_diagnostic_defined",
+      "passed": true,
+      "detail": "saved-frame steric exposure is defined without claiming continuous contact history"
+    },
+    {
+      "name": "time_step_evidence_present",
+      "passed": true,
+      "detail": "formal dt and minimum-particle Rayleigh audit"
+    },
+    {
+      "name": "specific_research_question_present",
+      "passed": true,
+      "detail": "explicit question separating first outlet signal from structural failure"
+    },
+    {
+      "name": "ct_resolution_envelope_method_defined",
+      "passed": true,
+      "detail": "CT convergence covers both obstruction magnitude and least-resolved particle size"
+    },
+    {
+      "name": "ct_snapshot_occupancy_scope_present",
+      "passed": true,
+      "detail": "terminal voxel occupancy is not mislabeled as permanent deposition or bridging"
+    },
+    {
+      "name": "ct_euler_definition_and_scope_present",
+      "passed": true,
+      "detail": "the 3D pore Euler characteristic is physically defined and cannot be used without the declared resolution comparison"
+    },
+    {
+      "name": "li4sio4_case_study_scope_present",
+      "passed": true,
+      "detail": "Li4SiO4 is a reproducible ceramic case; transfer requires matched geometry and dimensionless transport/contact regimes"
+    },
+    {
+      "name": "operational_btc_criterion_scope_present",
+      "passed": true,
+      "detail": "0.5%, 1%, and 2% BTC reporting levels have particle-count, observation-time, non-critical-size and non-change-point scope"
+    },
+    {
+      "name": "manuscript_reporting_sensitivity_figure_present",
+      "passed": true,
+      "detail": "the main manuscript directly plots observation-window and count-level sensitivity with right censoring"
+    },
+    {
+      "name": "finite_observation_window_scope_present",
+      "passed": true,
+      "detail": "finite-window outcomes are not permanent retention or asymptotic flux"
+    },
+    {
+      "name": "fractional_tail_identifiability_scope_present",
+      "passed": true,
+      "detail": "finite first-passage windows are not used to identify a fractional order or asymptotic residence-time law"
+    },
+    {
+      "name": "mechanism_evidence_chain_table_present",
+      "passed": true,
+      "detail": "Results map H1--H3 to discriminating comparisons, quantitative observations and bounded mechanism interpretations"
+    },
+    {
+      "name": "serial_dynamic_selection_engineering_implication_present",
+      "passed": true,
+      "detail": "the manuscript distinguishes serial size selection from the interpretation of a bed-scale structural response and states its design consequence"
+    },
+    {
+      "name": "engineering_four_state_framework_present",
+      "passed": true,
+      "detail": "a formal conditional release/degradation decision table maps four states to paired monitoring actions without invented limits"
+    },
+    {
+      "name": "particle_level_pseudoreplication_disclaimer_present",
+      "passed": true,
+      "detail": "particle counts are not treated as independent replicates; generalization uses case, grouped-level, and independent-bed tests"
+    },
+    {
+      "name": "component_validation_coverage_table_present",
+      "passed": true,
+      "detail": "component evidence and unresolved gas-phase boundary are tabulated"
+    },
+    {
+      "name": "controlled_model_scope_table_present",
+      "passed": true,
+      "detail": "each controlled simplification is paired with excluded claims and required extension evidence"
+    },
+    {
+      "name": "paired_model_sensitivity_table_present",
+      "passed": true,
+      "detail": "the final main text reports all three paired model replacements, their predeclared BTC/RMST comparison, and dynamic-bed motion"
+    },
+    {
+      "name": "model_form_common_age_mechanism_figure_present",
+      "passed": true,
+      "detail": "Figure 10 reports the three paired common-age trajectory mechanisms and distinguishes within-case particle intervals from bed uncertainty"
+    },
+    {
+      "name": "stagewise_size_discrimination_defined",
+      "passed": true,
+      "detail": "serial size selection has an explicit cumulative, incremental and additive definition with a zero-count boundary"
+    },
+    {
+      "name": "pore_structure_dem_section_present",
+      "passed": true,
+      "detail": "Figure 1 must show accepted-coordinate bed geometry as well as Delaunay statistics"
+    },
+    {
+      "name": "delaunay_external_scale_comparison_bounded",
+      "passed": true,
+      "detail": "experimental diameter-ratio agreement is limited to a structural scale check and is not presented as BTC validation"
+    },
+    {
+      "name": "published_benchmark_scope_present",
+      "passed": true,
+      "detail": "independent gravity-driven dispersion benchmark and its non-coupling boundary"
+    },
+    {
+      "name": "finite_re_sensitivity_scope_present",
+      "passed": true,
+      "detail": "finite-Re drag-law sensitivity and common-window comparison"
+    },
+    {
+      "name": "carrier_velocity_scope_present",
+      "passed": true,
+      "detail": "prescribed carrier velocity is separated from superficial and local pore velocity and is not calibrated by an Ergun estimate"
+    },
+    {
+      "name": "vector_stokes_sensitivity_scope_present",
+      "passed": true,
+      "detail": "axial-component approximation has a predeclared full-vector falsification test"
+    },
+    {
+      "name": "dynamic_bed_sensitivity_scope_present",
+      "passed": true,
+      "detail": "frozen-bed approximation has a predeclared gas-swept dynamic-bed falsification test"
+    },
+    {
+      "name": "early_seed_mechanism_provenance_complete",
+      "passed": true,
+      "detail": {
+        "status": "complete_bounded_prebreakthrough_mechanism",
+        "input_names": [
+          "endpoint_cases",
+          "evolution_cases",
+          "evolution_metrics",
+          "geometry_cases",
+          "geometry_summary",
+          "membership",
+          "persistence",
+          "summary"
+        ],
+        "fragment_sha256": "4e9b7b51ef17081ee4c7eee671669a23e7bf580d38402adc5ec7713d5f68d1a1",
+        "output_hash_matches": true
+      }
+    },
+    {
+      "name": "early_seed_mechanism_input_hashes_match",
+      "passed": true,
+      "detail": [
+        {
+          "name": "endpoint_cases",
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_seed_variability.csv",
+          "expected_sha256": "7e0b010aa61e69460c158a19e45c42997890397d62c3fef8c02acdab7898d560",
+          "observed_sha256": "7e0b010aa61e69460c158a19e45c42997890397d62c3fef8c02acdab7898d560",
+          "passed": true
+        },
+        {
+          "name": "evolution_cases",
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_seed_evolution_cases.csv",
+          "expected_sha256": "4360848e968437ae4e91e6a537e58f91251ce6f7ae365691bd13f47cd5cd4aaf",
+          "observed_sha256": "4360848e968437ae4e91e6a537e58f91251ce6f7ae365691bd13f47cd5cd4aaf",
+          "passed": true
+        },
+        {
+          "name": "evolution_metrics",
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_seed_evolution_metrics.csv",
+          "expected_sha256": "abc06c3b061dd54fa0cacbeb0321097884e4137590399e9bd01136c9e476b429",
+          "observed_sha256": "abc06c3b061dd54fa0cacbeb0321097884e4137590399e9bd01136c9e476b429",
+          "passed": true
+        },
+        {
+          "name": "geometry_cases",
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_inlet_geometry/early_cohort_inlet_geometry_cases.csv",
+          "expected_sha256": "82d950166ff2760d408d2e8cd3755b0fbc15eb86135411fdbf6a0067aef4755b",
+          "observed_sha256": "82d950166ff2760d408d2e8cd3755b0fbc15eb86135411fdbf6a0067aef4755b",
+          "passed": true
+        },
+        {
+          "name": "geometry_summary",
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_inlet_geometry/early_cohort_inlet_geometry_summary.json",
+          "expected_sha256": "80c9f67cd9cf31196ddcf3f4715d7123e520c21e73e403ef701ba0e02a7476bd",
+          "observed_sha256": "80c9f67cd9cf31196ddcf3f4715d7123e520c21e73e403ef701ba0e02a7476bd",
+          "passed": true
+        },
+        {
+          "name": "membership",
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_leading_cohort_membership.csv",
+          "expected_sha256": "bd3c372f757727da461a973e2c6464c55002c7f1a3225ec19767db43f1e20824",
+          "observed_sha256": "bd3c372f757727da461a973e2c6464c55002c7f1a3225ec19767db43f1e20824",
+          "passed": true
+        },
+        {
+          "name": "persistence",
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_leading_cohort_persistence.csv",
+          "expected_sha256": "d324e8abdab2da5aac3115d2c62b39c8948253e1a468dbdb8cd780313727b598",
+          "observed_sha256": "d324e8abdab2da5aac3115d2c62b39c8948253e1a468dbdb8cd780313727b598",
+          "passed": true
+        },
+        {
+          "name": "summary",
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_seed_variability_summary.json",
+          "expected_sha256": "e37494b7ef344aa92d1470c05d1d910ebee16040a3406adfb3e628030d815f4c",
+          "observed_sha256": "e37494b7ef344aa92d1470c05d1d910ebee16040a3406adfb3e628030d815f4c",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "early_cohort_geometry_case_design_audited",
+      "passed": true,
+      "detail": {
+        "common_frame_count": 25,
+        "release_seed_cases": 5,
+        "packing_seed_cases": 3
+      }
+    },
+    {
+      "name": "early_cohort_static_alignment_nonpredictive_audited",
+      "passed": true,
+      "detail": {
+        "release_seed": {
+          "case_count": 5,
+          "median_alignment_auc": 0.4196520763187429,
+          "minimum_alignment_auc": 0.2581930415263748,
+          "maximum_alignment_auc": 0.4887654320987654,
+          "median_route_capacity_auc": 0.4702805836139169,
+          "minimum_route_capacity_auc": 0.4423456790123456,
+          "maximum_route_capacity_auc": 0.5516835016835017,
+          "median_route_capacity_difference": 0.0
+        },
+        "packing_seed": {
+          "case_count": 3,
+          "median_alignment_auc": 0.4142536475869809,
+          "minimum_alignment_auc": 0.3960493827160494,
+          "maximum_alignment_auc": 0.4887654320987654,
+          "median_route_capacity_auc": 0.5069079685746353,
+          "minimum_route_capacity_auc": 0.4627721661054994,
+          "maximum_route_capacity_auc": 0.5449719416386083,
+          "median_route_capacity_difference": 0.0
+        },
+        "zero_best_alignment_overlap_cases": 5,
+        "one_best_alignment_overlap_cases": 2,
+        "random_expected_overlap": 0.3
+      }
+    },
+    {
+      "name": "early_seed_mechanism_scope_bounded",
+      "passed": true,
+      "detail": "Pre-breakthrough case-level mechanism comparison only; not terminal BTC uncertainty and not an independent-particle confidence interval."
+    },
+    {
+      "name": "early_seed_mechanism_main_text_present",
+      "passed": true,
+      "detail": "method definition, quantitative result, limitation and colour figure are in the expanded main manuscript"
+    },
+    {
+      "name": "terminal_zero_pair_provenance_complete",
+      "passed": true,
+      "detail": {
+        "status": "complete_terminal_pair",
+        "input_count": 6,
+        "output_count": 7,
+        "stage_rows": 10,
+        "pathway_rows": 8
+      }
+    },
+    {
+      "name": "terminal_zero_pair_input_hashes_match",
+      "passed": true,
+      "detail": [
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p0225_ug1p5_b401_r401_t0p04_20260723/audit.json",
+          "expected_sha256": "a0ee687ee0a7faec9c6848a64a642ec08ce890987c0a582ced3a24544ccca47b",
+          "observed_sha256": "a0ee687ee0a7faec9c6848a64a642ec08ce890987c0a582ced3a24544ccca47b",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p0225_ug1p5_b401_r401_t0p04_20260723/breakthrough_timeseries.csv",
+          "expected_sha256": "5ccbd50af7c5478f029be6a1f7689d6f18f34e65ccb9665c9875f2b2b92a8748",
+          "observed_sha256": "5ccbd50af7c5478f029be6a1f7689d6f18f34e65ccb9665c9875f2b2b92a8748",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p0225_ug1p5_b401_r401_t0p04_20260723/particle_first_passage.csv",
+          "expected_sha256": "358c650cf4f247c3084a5f1c9c099e47d507d390f71196bba94da0187655af31",
+          "observed_sha256": "358c650cf4f247c3084a5f1c9c099e47d507d390f71196bba94da0187655af31",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p025_ug1_b401_r401_t0p04_20260723/audit.json",
+          "expected_sha256": "1492998d6bff23b992eb2c1f7e5d2c78133fbfcc1823c9aa51fd292f10dcc109",
+          "observed_sha256": "1492998d6bff23b992eb2c1f7e5d2c78133fbfcc1823c9aa51fd292f10dcc109",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p025_ug1_b401_r401_t0p04_20260723/breakthrough_timeseries.csv",
+          "expected_sha256": "599ddea0c9a87e8256f3973b91a9e28293eccaba45ee59a45fd1b169d28844ad",
+          "observed_sha256": "599ddea0c9a87e8256f3973b91a9e28293eccaba45ee59a45fd1b169d28844ad",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p025_ug1_b401_r401_t0p04_20260723/particle_first_passage.csv",
+          "expected_sha256": "394041bcbbb55a73fb177231a83c681e4ec1c99f0af6fa5a552ad84701d8e72a",
+          "observed_sha256": "394041bcbbb55a73fb177231a83c681e4ec1c99f0af6fa5a552ad84701d8e72a",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "terminal_zero_pair_output_hashes_match",
+      "passed": true,
+      "detail": [
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair_stage_survival.csv",
+          "expected_sha256": "1798407733022e98c51ea95d65c0b9a9ad49e1847a40082485c20541f115aa7f",
+          "observed_sha256": "1798407733022e98c51ea95d65c0b9a9ad49e1847a40082485c20541f115aa7f",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair_release_cohorts.csv",
+          "expected_sha256": "7149552e03b87bb373bdd731b6061dbbd162ea52645d2b340db29aa970ecbfb3",
+          "observed_sha256": "7149552e03b87bb373bdd731b6061dbbd162ea52645d2b340db29aa970ecbfb3",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair_pathway_metrics.csv",
+          "expected_sha256": "496055b84c5d2bfbfecd7d712b946725ab55e421cbb6ad7611fcb422fd5841fc",
+          "observed_sha256": "496055b84c5d2bfbfecd7d712b946725ab55e421cbb6ad7611fcb422fd5841fc",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.pdf",
+          "expected_sha256": "4414d578cf5051999ae01424ea101479e75a2f6b2ad78f93823f2b1f500f8c46",
+          "observed_sha256": "4414d578cf5051999ae01424ea101479e75a2f6b2ad78f93823f2b1f500f8c46",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.eps",
+          "expected_sha256": "6993f0ed1377cf1b832618144ad3f783e22b37e219d67951fa697ba80ba1d8a1",
+          "observed_sha256": "6993f0ed1377cf1b832618144ad3f783e22b37e219d67951fa697ba80ba1d8a1",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.tiff",
+          "expected_sha256": "25f77ecf1d48e6692759dd8062c2c348588621a1e724b88423cc9b728df302eb",
+          "observed_sha256": "25f77ecf1d48e6692759dd8062c2c348588621a1e724b88423cc9b728df302eb",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.png",
+          "expected_sha256": "9caaa3bfdf36d620a8886a662c2ef8a87ffb65ff3400b73b9c877a38d7745e6b",
+          "observed_sha256": "9caaa3bfdf36d620a8886a662c2ef8a87ffb65ff3400b73b9c877a38d7745e6b",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "terminal_zero_pair_comparability_audited",
+      "passed": true,
+      "detail": {
+        "same_bed_sha256": true,
+        "same_particle_ids": true,
+        "same_saved_timesteps": true,
+        "same_particle_count": true,
+        "same_terminal_step": true,
+        "bed_data_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+        "particle_count": 3000,
+        "frame_count": 51,
+        "terminal_step": 81000000,
+        "particle_id_sha256": "aea31f052be356a640b3979342a0b50f640118a5726837c41a72fee2cbd1a872",
+        "scope": "Same bed, release seed and saved times; particle-level initial coordinates differ after changing fine-particle diameter, so comparisons are distributional rather than paired-ID inference."
+      }
+    },
+    {
+      "name": "terminal_zero_pair_serial_selection_audited",
+      "passed": true,
+      "detail": {
+        "ten_mm": [
+          {
+            "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+            "threshold_m": 0.01,
+            "threshold_mm": 10.0,
+            "particle_count_at_or_beyond": 2108,
+            "cumulative_fraction": 0.7026666666666667,
+            "conditional_fraction_from_previous_stage": 0.758273381294964
+          },
+          {
+            "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+            "threshold_m": 0.01,
+            "threshold_mm": 10.0,
+            "particle_count_at_or_beyond": 479,
+            "cumulative_fraction": 0.15966666666666668,
+            "conditional_fraction_from_previous_stage": 0.17577981651376148
+          }
+        ],
+        "fifteen_mm": [
+          {
+            "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+            "threshold_m": 0.015,
+            "threshold_mm": 15.0,
+            "particle_count_at_or_beyond": 242,
+            "cumulative_fraction": 0.08066666666666666,
+            "conditional_fraction_from_previous_stage": 0.11480075901328272
+          },
+          {
+            "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+            "threshold_m": 0.015,
+            "threshold_mm": 15.0,
+            "particle_count_at_or_beyond": 55,
+            "cumulative_fraction": 0.018333333333333333,
+            "conditional_fraction_from_previous_stage": 0.11482254697286012
+          }
+        ]
+      }
+    },
+    {
+      "name": "terminal_zero_pair_pathway_selection_audited",
+      "passed": true,
+      "detail": [
+        {
+          "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+          "metric": "sampled_tortuosity",
+          "metric_label": "Tortuosity",
+          "deep_threshold_m": 0.015,
+          "deep_particle_count": 242,
+          "shallow_particle_count": 2758,
+          "deep_median": 1.1540534785907823,
+          "shallow_median": 1.2958446748743233,
+          "deep_to_shallow_median_ratio": 0.8905800988090702
+        },
+        {
+          "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+          "metric": "sampled_backtracking_fraction",
+          "metric_label": "Backtracking",
+          "deep_threshold_m": 0.015,
+          "deep_particle_count": 242,
+          "shallow_particle_count": 2758,
+          "deep_median": 0.0010575831108783,
+          "shallow_median": 0.00743015751531545,
+          "deep_to_shallow_median_ratio": 0.1423365667145483
+        },
+        {
+          "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+          "metric": "sampled_transverse_to_axial_path",
+          "metric_label": "Transverse/axial path",
+          "deep_threshold_m": 0.015,
+          "deep_particle_count": 242,
+          "shallow_particle_count": 2758,
+          "deep_median": 0.43378382118671754,
+          "shallow_median": 0.6606869906611381,
+          "deep_to_shallow_median_ratio": 0.6565647989415344
+        },
+        {
+          "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+          "metric": "sampled_bed_proximity_fraction",
+          "metric_label": "Bed proximity",
+          "deep_threshold_m": 0.015,
+          "deep_particle_count": 242,
+          "shallow_particle_count": 2758,
+          "deep_median": 0.14,
+          "shallow_median": 0.2765957446808511,
+          "deep_to_shallow_median_ratio": 0.5061538461538462
+        },
+        {
+          "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+          "metric": "sampled_tortuosity",
+          "metric_label": "Tortuosity",
+          "deep_threshold_m": 0.015,
+          "deep_particle_count": 55,
+          "shallow_particle_count": 2945,
+          "deep_median": 1.113367624535834,
+          "shallow_median": 1.3116885672764795,
+          "deep_to_shallow_median_ratio": 0.84880485529242
+        },
+        {
+          "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+          "metric": "sampled_backtracking_fraction",
+          "metric_label": "Backtracking",
+          "deep_threshold_m": 0.015,
+          "deep_particle_count": 55,
+          "shallow_particle_count": 2945,
+          "deep_median": 0.0006635158171962,
+          "shallow_median": 0.0102730948266596,
+          "deep_to_shallow_median_ratio": 0.06458772438022445
+        },
+        {
+          "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+          "metric": "sampled_transverse_to_axial_path",
+          "metric_label": "Transverse/axial path",
+          "deep_threshold_m": 0.015,
+          "deep_particle_count": 55,
+          "shallow_particle_count": 2945,
+          "deep_median": 0.3459954175625379,
+          "shallow_median": 0.664373664731729,
+          "deep_to_shallow_median_ratio": 0.5207843656810949
+        },
+        {
+          "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+          "metric": "sampled_bed_proximity_fraction",
+          "metric_label": "Bed proximity",
+          "deep_threshold_m": 0.015,
+          "deep_particle_count": 55,
+          "shallow_particle_count": 2945,
+          "deep_median": 0.1136363636363636,
+          "shallow_median": 0.2857142857142857,
+          "deep_to_shallow_median_ratio": 0.39772727272727265
+        }
+      ]
+    },
+    {
+      "name": "terminal_zero_pair_scope_bounded",
+      "passed": true,
+      "detail": "two completed conditions from one bed and one release realization. values describe terminal in-bed migration and serial depth selection; they do not establish the complete size-velocity response or between-realization uncertainty. same bed, release seed and saved times; particle-level initial coordinates differ after changing fine-particle diameter, so comparisons are distributional rather than paired-id inference."
+    },
+    {
+      "name": "terminal_zero_pair_main_text_present",
+      "passed": true,
+      "detail": "quantitative serial-depth result, pathway interpretation, scope and figure are present"
+    },
+    {
+      "name": "terminal_zero_pair_figure_exports_present",
+      "passed": true,
+      "detail": [
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.pdf",
+          "size": 50705,
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.eps",
+          "size": 145384,
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.tiff",
+          "size": 37272546,
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.png",
+          "size": 508863,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "terminal_deep_geometry_provenance_complete",
+      "passed": true,
+      "detail": {
+        "bed_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+        "input_count": 4,
+        "output_count": 6,
+        "metric_rows": 6
+      }
+    },
+    {
+      "name": "terminal_deep_geometry_input_hashes_match",
+      "passed": true,
+      "detail": [
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/raw_inputs/beds/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+          "expected_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "observed_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/inlet_geometric_selection_equal_count/inlet_pore_route_map.csv",
+          "expected_sha256": "3cede97229a35a1432c3655831d81ee2ff4ad95b873e71e511ff8e066fc8789e",
+          "observed_sha256": "3cede97229a35a1432c3655831d81ee2ff4ad95b873e71e511ff8e066fc8789e",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p0225_ug1p5_b401_r401_t0p04_20260723/particle_first_passage.csv",
+          "expected_sha256": "358c650cf4f247c3084a5f1c9c099e47d507d390f71196bba94da0187655af31",
+          "observed_sha256": "358c650cf4f247c3084a5f1c9c099e47d507d390f71196bba94da0187655af31",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p025_ug1_b401_r401_t0p04_20260723/particle_first_passage.csv",
+          "expected_sha256": "394041bcbbb55a73fb177231a83c681e4ec1c99f0af6fa5a552ad84701d8e72a",
+          "observed_sha256": "394041bcbbb55a73fb177231a83c681e4ec1c99f0af6fa5a552ad84701d8e72a",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "terminal_deep_geometry_output_hashes_match",
+      "passed": true,
+      "detail": [
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry_particles.csv",
+          "expected_sha256": "74741e3661e9be7cdf9343735bc738236bb9a2d77a433ce3f69b6a347cfc4146",
+          "observed_sha256": "74741e3661e9be7cdf9343735bc738236bb9a2d77a433ce3f69b6a347cfc4146",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry_metrics.csv",
+          "expected_sha256": "94ee080c774bfc63ba2c929ddca032508a80e8014e867ba3e7ab191658f2d6a2",
+          "observed_sha256": "94ee080c774bfc63ba2c929ddca032508a80e8014e867ba3e7ab191658f2d6a2",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry.pdf",
+          "expected_sha256": "de2e45079f34969e24c2e826fd44a4741ad74f327b910390fcc28181f33b2a24",
+          "observed_sha256": "de2e45079f34969e24c2e826fd44a4741ad74f327b910390fcc28181f33b2a24",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry.eps",
+          "expected_sha256": "76aefe78a5cd32e5ef64abb2b2e7a42f214ee9187f554e9f2e590b5c5c56c605",
+          "observed_sha256": "76aefe78a5cd32e5ef64abb2b2e7a42f214ee9187f554e9f2e590b5c5c56c605",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry.png",
+          "expected_sha256": "069effd4c7e7772662e4b72da022a3db2d14c0551489b6bcd3b1f390b5ec7be4",
+          "observed_sha256": "069effd4c7e7772662e4b72da022a3db2d14c0551489b6bcd3b1f390b5ec7be4",
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry.tiff",
+          "expected_sha256": "7e49530b48ff842ff5b2d41fa24192fb8355748ca59557d0b76a528d43980132",
+          "observed_sha256": "7e49530b48ff842ff5b2d41fa24192fb8355748ca59557d0b76a528d43980132",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "terminal_deep_geometry_same_bed_verified",
+      "passed": true,
+      "detail": {
+        "analysis_bed_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+        "terminal_case_bed_sha256": [
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+          "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9"
+        ],
+        "route_map_regeneration": {
+          "passed": true,
+          "bed_particle_count": 10000,
+          "face_resolution": 15,
+          "bed_length_m": 0.045,
+          "route_row_count": 1370,
+          "pore_node_identity": true,
+          "numeric_identity_atol": 5e-15,
+          "maximum_absolute_numeric_difference": 9.985502008591496e-17,
+          "recorded_route_map_sha256": "3cede97229a35a1432c3655831d81ee2ff4ad95b873e71e511ff8e066fc8789e",
+          "regenerated_route_map_sha256": "3cede97229a35a1432c3655831d81ee2ff4ad95b873e71e511ff8e066fc8789e",
+          "byte_serialization_identity": true
+        }
+      }
+    },
+    {
+      "name": "terminal_deep_geometry_metrics_audited",
+      "passed": true,
+      "detail": {
+        "('df0p0225_ug1p5', 'reach_front')": [
+          0.4755081006798785,
+          0.5117744913675003
+        ],
+        "('df0p0225_ug1p5', 'reach_deep')": [
+          0.34428919027442334,
+          0.4280335492841261
+        ],
+        "('df0p0225_ug1p5', 'front_to_deep')": [
+          0.34588282710176893,
+          0.4215330002745963
+        ],
+        "('df0p025_ug1p0', 'reach_front')": [
+          0.4569134924256289,
+          0.48197645001196626
+        ],
+        "('df0p025_ug1p0', 'reach_deep')": [
+          0.21260070998610897,
+          0.36968668004321653
+        ],
+        "('df0p025_ug1p0', 'front_to_deep')": [
+          0.2285591766723842,
+          0.37412092624356774
+        ]
+      }
+    },
+    {
+      "name": "terminal_deep_geometry_scope_bounded",
+      "passed": true,
+      "detail": "descriptive analysis of two completed cases sharing one accepted b401 bed and one release realization; no particle-level inferential claims. the proxy does not reconstruct the actual entry pore, transient contacts, between-frame motion, or the sequence of pore-throat choices."
+    },
+    {
+      "name": "terminal_deep_geometry_main_text_present",
+      "passed": true,
+      "detail": "AUC values, negative result and nearest-cell limitation are in the main text"
+    },
+    {
+      "name": "terminal_deep_geometry_figure_exports_present",
+      "passed": true,
+      "detail": [
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry.pdf",
+          "size": 31988,
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry.eps",
+          "size": 67618,
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry.tiff",
+          "size": 38087302,
+          "passed": true
+        },
+        {
+          "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_deep_geometry/terminal_deep_geometry.png",
+          "size": 439452,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "loading_branch_geometry_interplay_complete",
+      "passed": true,
+      "detail": {
+        "case_count": 5,
+        "observed_size_count_pairs": [
+          [
+            0.1,
+            3000
+          ],
+          [
+            0.1,
+            30000
+          ],
+          [
+            0.2,
+            3000
+          ],
+          [
+            0.2,
+            10000
+          ],
+          [
+            0.2,
+            30000
+          ]
+        ],
+        "source_hashes_passed": true,
+        "upstream_source_hashes_passed": true,
+        "upstream_sources": [
+          {
+            "source": "static_accessibility",
+            "recorded_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/delaunay_stage2/delaunay_size_accessibility.csv",
+            "resolved_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/delaunay_stage2/delaunay_size_accessibility.csv",
+            "expected_sha256": "fdd4ab9b3af1f449b54e499b5a58afcfbe1f7ec6090b815fcf4d1ef4f99cd3e8",
+            "observed_sha256": "fdd4ab9b3af1f449b54e499b5a58afcfbe1f7ec6090b815fcf4d1ef4f99cd3e8",
+            "expected_rows": 10,
+            "observed_rows": 10,
+            "passed": true
+          },
+          {
+            "source": "terminal_ct_results",
+            "recorded_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/geometric_clogging_results.csv",
+            "resolved_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_results.csv",
+            "expected_sha256": "544f9939d994f0bd278c9fd54abcecac720f67b89ddfd292ccefc3aff777a668",
+            "observed_sha256": "544f9939d994f0bd278c9fd54abcecac720f67b89ddfd292ccefc3aff777a668",
+            "expected_rows": 5,
+            "observed_rows": 5,
+            "passed": true
+          }
+        ],
+        "r_only_terminal_figure_passed": true,
+        "r_loading_shape_validation_passed": true,
+        "summary_status": "complete_loading_branch_geometry_transport_interplay",
+        "loading_shape_values_recomputed": true,
+        "manuscript_five_case_synthesis_present": true
+      }
+    },
+    {
+      "name": "manuscript_language_audit_passed",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "long_sentence_count": 0,
+        "reviewer_phrase_hits": {
+          "finite-window weak-breakthrough condition": 0,
+          "current formal statement": 0,
+          "finite-window breakthrough states": 0,
+          "drive collapse": 0,
+          "pre-clogging transport states": 0,
+          "completed same-seed frozen matrix": 0,
+          "formal support for fixed-bed matrix claims": 0,
+          "fine debris": 0,
+          "breeder pebble": 0,
+          "debris-to-pebble": 0,
+          "model-form branch": 0,
+          "numerical-ct branch": 0,
+          "size--loading branch": 0
+        }
+      }
+    },
+    {
+      "name": "manuscript_language_audit_hash_matches",
+      "passed": true,
+      "detail": {
+        "recorded": "a1a42602fe6a07e4ab3e774f0da1188aa18164b1efd8e3b221155e8ff4befecc",
+        "observed": "a1a42602fe6a07e4ab3e774f0da1188aa18164b1efd8e3b221155e8ff4befecc"
+      }
+    },
+    {
+      "name": "terminal_raw_data_inventory_complete",
+      "passed": true,
+      "detail": {
+        "case_count": 59,
+        "standard_case_count": 58,
+        "external_benchmark_case_count": 1,
+        "file_count": 7742,
+        "group_counts": {
+          "principal_open_outlet_transport": 35,
+          "five_case_loading_ct": 5,
+          "single_factor_finite_re": 3,
+          "single_factor_full_vector": 3,
+          "single_factor_dynamic_bed": 3,
+          "pairwise_finite_re_dynamic_bed": 3,
+          "pairwise_finite_re_full_vector": 3,
+          "pairwise_full_vector_dynamic_bed": 3,
+          "corrected_kikuchi_bounded_profile": 1
+        }
+      }
+    },
+    {
+      "name": "scientific_evidence_coverage_14_complete",
+      "passed": true,
+      "detail": {
+        "complete_item_count": 14,
+        "item_count": 14,
+        "pending_claim_ids": [],
+        "source_count": 139,
+        "status": "paper1_scientific_evidence_coverage_complete"
+      }
+    },
+    {
+      "name": "open_outlet_synthesis_sources_complete",
+      "passed": true,
+      "detail": {
+        "case_count": 35,
+        "expected_case_count": 35,
+        "all_case_sources_hashed_and_count_closed": true
+      }
+    },
+    {
+      "name": "evidence_open_outlet_baseline_matrix.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_baseline_matrix.csv",
+        "rows": 25
+      }
+    },
+    {
+      "name": "evidence_open_outlet_release_seed_uncertainty.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_release_seed_uncertainty.csv",
+        "rows": 1
+      }
+    },
+    {
+      "name": "evidence_open_outlet_packing_uncertainty.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_packing_uncertainty.csv",
+        "rows": 3
+      }
+    },
+    {
+      "name": "evidence_open_outlet_stochastic_source_comparison.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_stochastic_source_comparison.csv",
+        "rows": 2
+      }
+    },
+    {
+      "name": "evidence_open_outlet_controlled_effect_scale.json",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_controlled_effect_scale.json",
+        "velocity_spans": 5,
+        "size_spans": 5
+      }
+    },
+    {
+      "name": "evidence_open_outlet_observation_window_sensitivity.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_observation_window_sensitivity.csv",
+        "rows": 3
+      }
+    },
+    {
+      "name": "evidence_open_outlet_observation_window_realizations.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_observation_window_realizations.csv",
+        "rows": 9
+      }
+    },
+    {
+      "name": "evidence_open_outlet_criterion_sensitivity.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_criterion_sensitivity.csv",
+        "rows": 3
+      }
+    },
+    {
+      "name": "evidence_open_outlet_operational_reporting_levels.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_operational_reporting_levels.csv",
+        "rows": 3
+      }
+    },
+    {
+      "name": "open_reporting_sensitivity_figure_provenance",
+      "passed": true,
+      "detail": {
+        "metadata": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_reporting_sensitivity_figure.json",
+        "input_hashes_match": true,
+        "output_hashes_match": true
+      }
+    },
+    {
+      "name": "evidence_open_outlet_first_passage_summary.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_first_passage_summary.csv",
+        "rows": 35
+      }
+    },
+    {
+      "name": "evidence_open_outlet_trajectory_mechanisms.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_trajectory_mechanisms.csv",
+        "rows": 46
+      }
+    },
+    {
+      "name": "evidence_open_outlet_crossed_censored_contrasts.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_crossed_censored_contrasts.csv",
+        "rows": 11
+      }
+    },
+    {
+      "name": "evidence_open_outlet_landmark_mechanisms.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_landmark_mechanisms.csv",
+        "rows": 46
+      }
+    },
+    {
+      "name": "evidence_open_outlet_landmark_outcome_contrasts.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_landmark_outcome_contrasts.csv",
+        "rows": 11
+      }
+    },
+    {
+      "name": "evidence_open_outlet_landmark_distribution_effect_sizes.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_landmark_distribution_effect_sizes.csv",
+        "rows": 11
+      }
+    },
+    {
+      "name": "evidence_open_outlet_landmark_geometry_coupling.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_landmark_geometry_coupling.csv",
+        "rows": 35
+      }
+    },
+    {
+      "name": "evidence_open_outlet_leading_tail_separation.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_leading_tail_separation.csv",
+        "rows": 25
+      }
+    },
+    {
+      "name": "evidence_open_outlet_near_equal_fdw_pairs.csv",
+      "passed": true,
+      "detail": {
+        "path": "tables/open_outlet_near_equal_fdw_pairs.csv",
+        "rows": 8
+      }
+    },
+    {
+      "name": "evidence_open_outlet_audited_claims.json",
+      "passed": true,
+      "detail": {
+        "baseline_cases": 25,
+        "ranked_models": 7,
+        "sampled_speed_diagnostic_passed": true,
+        "sensitivity_claims_passed": true,
+        "controlled_effect_scale_claims_passed": true,
+        "independent_packing_transfer_models": 7,
+        "common_age_landmark_mechanisms_passed": true,
+        "common_age_landmark_effect_sizes_passed": true,
+        "common_age_geometry_transport_coupling_passed": true,
+        "observation_window_sampling_audit_passed": true,
+        "fdw_descriptor_robustness_passed": true,
+        "fdw_descriptor_robustness_verdict": "not_supported_as_robust_index",
+        "near_equal_fdw_pair_comparison_passed": true
+      }
+    },
+    {
+      "name": "open_near_equal_fdw_comparison_audited",
+      "passed": true,
+      "detail": {
+        "baseline_cases": 25,
+        "ranked_models": 7,
+        "sampled_speed_diagnostic_passed": true,
+        "sensitivity_claims_passed": true,
+        "controlled_effect_scale_claims_passed": true,
+        "independent_packing_transfer_models": 7,
+        "common_age_landmark_mechanisms_passed": true,
+        "common_age_landmark_effect_sizes_passed": true,
+        "common_age_geometry_transport_coupling_passed": true,
+        "observation_window_sampling_audit_passed": true,
+        "fdw_descriptor_robustness_passed": true,
+        "fdw_descriptor_robustness_verdict": "not_supported_as_robust_index",
+        "near_equal_fdw_pair_comparison_passed": true
+      }
+    },
+    {
+      "name": "open_controlled_effect_scale_audited",
+      "passed": true,
+      "detail": {
+        "standalone_effect_scale": {
+          "path": "tables/open_outlet_controlled_effect_scale.json",
+          "velocity_spans": 5,
+          "size_spans": 5
+        },
+        "claims": {
+          "baseline_cases": 25,
+          "ranked_models": 7,
+          "sampled_speed_diagnostic_passed": true,
+          "sensitivity_claims_passed": true,
+          "controlled_effect_scale_claims_passed": true,
+          "independent_packing_transfer_models": 7,
+          "common_age_landmark_mechanisms_passed": true,
+          "common_age_landmark_effect_sizes_passed": true,
+          "common_age_geometry_transport_coupling_passed": true,
+          "observation_window_sampling_audit_passed": true,
+          "fdw_descriptor_robustness_passed": true,
+          "fdw_descriptor_robustness_verdict": "not_supported_as_robust_index",
+          "near_equal_fdw_pair_comparison_passed": true
+        }
+      }
+    },
+    {
+      "name": "open_bed_proximity_mechanism_audited",
+      "passed": true,
+      "detail": "saved-frame nearest-bed clearance and proximity fractions"
+    },
+    {
+      "name": "open_independent_packing_descriptor_transfer_audited",
+      "passed": true,
+      "detail": {
+        "baseline_cases": 25,
+        "ranked_models": 7,
+        "sampled_speed_diagnostic_passed": true,
+        "sensitivity_claims_passed": true,
+        "controlled_effect_scale_claims_passed": true,
+        "independent_packing_transfer_models": 7,
+        "common_age_landmark_mechanisms_passed": true,
+        "common_age_landmark_effect_sizes_passed": true,
+        "common_age_geometry_transport_coupling_passed": true,
+        "observation_window_sampling_audit_passed": true,
+        "fdw_descriptor_robustness_passed": true,
+        "fdw_descriptor_robustness_verdict": "not_supported_as_robust_index",
+        "near_equal_fdw_pair_comparison_passed": true
+      }
+    },
+    {
+      "name": "open_common_age_landmark_mechanisms_audited",
+      "passed": true,
+      "detail": {
+        "baseline_cases": 25,
+        "ranked_models": 7,
+        "sampled_speed_diagnostic_passed": true,
+        "sensitivity_claims_passed": true,
+        "controlled_effect_scale_claims_passed": true,
+        "independent_packing_transfer_models": 7,
+        "common_age_landmark_mechanisms_passed": true,
+        "common_age_landmark_effect_sizes_passed": true,
+        "common_age_geometry_transport_coupling_passed": true,
+        "observation_window_sampling_audit_passed": true,
+        "fdw_descriptor_robustness_passed": true,
+        "fdw_descriptor_robustness_verdict": "not_supported_as_robust_index",
+        "near_equal_fdw_pair_comparison_passed": true
+      }
+    },
+    {
+      "name": "open_observation_horizon_sampling_bracket_audited",
+      "passed": true,
+      "detail": {
+        "baseline_cases": 25,
+        "ranked_models": 7,
+        "sampled_speed_diagnostic_passed": true,
+        "sensitivity_claims_passed": true,
+        "controlled_effect_scale_claims_passed": true,
+        "independent_packing_transfer_models": 7,
+        "common_age_landmark_mechanisms_passed": true,
+        "common_age_landmark_effect_sizes_passed": true,
+        "common_age_geometry_transport_coupling_passed": true,
+        "observation_window_sampling_audit_passed": true,
+        "fdw_descriptor_robustness_passed": true,
+        "fdw_descriptor_robustness_verdict": "not_supported_as_robust_index",
+        "near_equal_fdw_pair_comparison_passed": true
+      }
+    },
+    {
+      "name": "open_audited_sensitivity_claims_complete",
+      "passed": true,
+      "detail": {
+        "baseline_cases": 25,
+        "ranked_models": 7,
+        "sampled_speed_diagnostic_passed": true,
+        "sensitivity_claims_passed": true,
+        "controlled_effect_scale_claims_passed": true,
+        "independent_packing_transfer_models": 7,
+        "common_age_landmark_mechanisms_passed": true,
+        "common_age_landmark_effect_sizes_passed": true,
+        "common_age_geometry_transport_coupling_passed": true,
+        "observation_window_sampling_audit_passed": true,
+        "fdw_descriptor_robustness_passed": true,
+        "fdw_descriptor_robustness_verdict": "not_supported_as_robust_index",
+        "near_equal_fdw_pair_comparison_passed": true
+      }
+    },
+    {
+      "name": "open_sampled_speed_diagnostic_audited",
+      "passed": true,
+      "detail": {
+        "baseline_cases": 25,
+        "ranked_models": 7,
+        "sampled_speed_diagnostic_passed": true,
+        "sensitivity_claims_passed": true,
+        "controlled_effect_scale_claims_passed": true,
+        "independent_packing_transfer_models": 7,
+        "common_age_landmark_mechanisms_passed": true,
+        "common_age_landmark_effect_sizes_passed": true,
+        "common_age_geometry_transport_coupling_passed": true,
+        "observation_window_sampling_audit_passed": true,
+        "fdw_descriptor_robustness_passed": true,
+        "fdw_descriptor_robustness_verdict": "not_supported_as_robust_index",
+        "near_equal_fdw_pair_comparison_passed": true
+      }
+    },
+    {
+      "name": "evidence_mechanistic_model_comparison.json",
+      "passed": true,
+      "detail": {
+        "models": [
+          "force_plus_geometry",
+          "force_ratio_only",
+          "intercept_only",
+          "pore_transit_stokes_only",
+          "size_only",
+          "size_velocity_interaction",
+          "velocity_only"
+        ]
+      }
+    },
+    {
+      "name": "evidence_open_outlet_evidence_report.md",
+      "passed": true,
+      "detail": {
+        "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/reports/open_outlet_evidence_report.md",
+        "characters": 1368
+      }
+    },
+    {
+      "name": "evidence_open_outlet_first_passage_survival.pdf",
+      "passed": true,
+      "detail": {
+        "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_first_passage_survival.pdf",
+        "bytes": 31531
+      }
+    },
+    {
+      "name": "publication_figure_eps_tiff_exports_complete",
+      "passed": true,
+      "detail": {
+        "required_files": 18,
+        "invalid_files": []
+      }
+    },
+    {
+      "name": "audited_manuscript_macros_complete",
+      "passed": true,
+      "detail": {
+        "missing": []
+      }
+    },
+    {
+      "name": "audited_manuscript_provenance_gate_passed",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "audited_manuscript_macro_hash_matches_provenance",
+      "passed": true,
+      "detail": {
+        "recorded": "6913bb596fa4137a13d51fe46c7b3e5234f2884688953bbf9231d8228cd2744e",
+        "observed": "6913bb596fa4137a13d51fe46c7b3e5234f2884688953bbf9231d8228cd2744e"
+      }
+    },
+    {
+      "name": "audited_manuscript_input_hashes_match",
+      "passed": true,
+      "detail": {
+        "inputs": 44,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "latex_compile",
+      "passed": true,
+      "detail": {
+        "latexmk_tail": "sfonts/cm/cmti10.pfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/ams\nfonts/cm/cmti12.pfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/amsf\nonts/cm/cmti8.pfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-sup\ner/sfbx1200.pfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-super\n/sfrm0800.pfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-super/s\nfrm1000.pfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-super/sfr\nm1200.pfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-super/sfrm1\n728.pfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-super/sfti070\n0.pfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-super/sfti1000.\npfb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-super/sfti1200.pf\nb></usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb>\n</usr/local/texlive/2021/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb>\nOutput written on main_audited_final.pdf (66 pages, 1287060 bytes).\nTranscript written on main_audited_final.log.\nLatexmk: Found input bbl file 'main_audited_final.bbl'\nLatexmk: Log file says output to 'main_audited_final.pdf'\nLatexmk: Examining 'main_audited_final.log'\n=== TeX engine is 'pdfTeX'\nLatexmk: Found bibliography file(s) [paper1_references.bib]\nLatexmk: All targets (main_audited_final.pdf) are up-to-date",
+        "unresolved_reference_or_citation_warnings": [],
+        "oversized_float_warnings": []
+      }
+    }
+  ]
+}

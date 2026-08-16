@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "status": "complete_endpoint_conditioned_wall_convergence_control",
+  "bed_diameter_m": 0.001,
+  "event_count": 42,
+  "condition_count": 7,
+  "overall": {
+    "event_count": 42,
+    "events_moved_closer_to_endpoint_wall": 40,
+    "moved_closer_fraction": 0.9523809523809523,
+    "first_saved_clearance_median_over_dp": 1.138,
+    "endpoint_clearance_median_over_dp": 0.12326255890000062,
+    "clearance_contraction_median_over_dp": 0.9521999999999995,
+    "clearance_contraction_q25_over_dp": 0.551100000000001,
+    "clearance_contraction_q75_over_dp": 1.667897125
+  },
+  "top_lid": {
+    "event_count": 30,
+    "events_moved_closer_to_endpoint_wall": 28,
+    "moved_closer_fraction": 0.9333333333333333,
+    "first_saved_clearance_median_over_dp": 0.7800125589,
+    "endpoint_clearance_median_over_dp": 0.14696255890000037,
+    "clearance_contraction_median_over_dp": 0.6337499999999998,
+    "clearance_contraction_q25_over_dp": 0.46255000000000035,
+    "clearance_contraction_q75_over_dp": 1.0867499999999994
+  },
+  "other_walls": {
+    "event_count": 12,
+    "events_moved_closer_to_endpoint_wall": 12,
+    "moved_closer_fraction": 1.0,
+    "first_saved_clearance_median_over_dp": 1.666775,
+    "endpoint_clearance_median_over_dp": 0.032548049999999766,
+    "clearance_contraction_median_over_dp": 1.62593605,
+    "clearance_contraction_q25_over_dp": 1.3170652749999998,
+    "clearance_contraction_q75_over_dp": 2.3648424749999997
+  },
+  "top_minus_other_contraction_median_over_dp": -0.9921860500000002,
+  "endpoint_selection_result": "Movement toward the eventual nearest outlet wall is present for 40/42 events. The other-wall subset has 12/12 such events and a larger median contraction than the top-lid subset.",
+  "interpretation_boundary": "The paired top-lid clearance decrease is not a lid-specific mechanism test because the event class is defined by the nearest wall at the outlet. It is retained as a descriptive endpoint-conditioned convergence measure. Directional top-lid evidence instead comes from the 30/42 event predominance, upper first-state enrichment, wall-identity memory and multi-frame pre-passage near-lid persistence. This comparison does not reconstruct force histories, local gas flux or a population-level probability law.",
+  "inputs": {
+    "event_table": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_release_position_memory_events.csv",
+      "rows": 42,
+      "sha256": "8eedaf9eec45efcb8250d44b7afc24e54a29765b65d329546018d835ef8b37e1"
+    },
+    "wall_reference": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_release_position_memory_wall_reference.csv",
+      "rows": 28,
+      "sha256": "41d22096fefdbbd205f944af65afdd3e1a7f6f2ebb6342c82499681bc8dbb282"
+    }
+  },
+  "outputs": {
+    "events": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_endpoint_wall_convergence_events.csv",
+      "rows": 42,
+      "sha256": "03fc8355ac440845ade3d1056fc46aa400e07a53a45f54e05d359f4a539d681e"
+    },
+    "classes": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_endpoint_wall_convergence_classes.csv",
+      "rows": 2,
+      "sha256": "7a840362581f721b7f3af3357fc53d6b45fbe92b4716ba367429d82b5ca4c33a"
+    },
+    "walls": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_endpoint_wall_convergence_walls.csv",
+      "rows": 4,
+      "sha256": "0575decdce4a570bfbf74ce349c09100f3e2c2227c494c193a829c188e71e1c8"
+    },
+    "conditions": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_endpoint_wall_convergence_conditions.csv",
+      "rows": 11,
+      "sha256": "93cfb99def93811dea60658aa24f6c7cbba718e60f7c421dff048e9df6c814dd"
+    }
+  }
+}

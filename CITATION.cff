@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript."
+title: "Serial pore-path selection separates fine-particle breakthrough from packed-bed structural response"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Jian
+  - family-names: Lei
+    given-names: Mingzhun
+  - family-names: Wu
+    given-names: Qigang
+  - family-names: Deng
+    given-names: Haishun
+  - family-names: Wen
+    given-names: Wei
+  - family-names: Shen
+    given-names: Gang
+repository-code: "https://github.com/wangjianfttt/packed-bed-pore-path-selection-dem"
+version: 1.0.0
+date-released: 2026-08-16
+keywords:
+  - discrete element method
+  - packed bed
+  - fine-particle transport
+  - breakthrough curve
+  - pore accessibility
+  - numerical computed tomography
+

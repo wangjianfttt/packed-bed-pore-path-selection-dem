@@ -1,0 +1,75 @@
+{
+  "schema_version": 3,
+  "status": "complete",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:30:13.975826+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_mechanism_figures.R",
+    "bytes": 63555,
+    "sha256": "cc6f667df122b78988bec8ab966c676a2969ebcd8704515156dbb76f5801bf4e"
+  },
+  "panel_count": 2,
+  "release_realization_count": 3,
+  "release_seeds": [
+    401,
+    501,
+    601
+  ],
+  "observation_windows_s": [
+    0.04,
+    0.08,
+    0.12
+  ],
+  "count_based_btc_reporting_levels": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "criterion_observation_window_s": 0.12,
+  "supplied_particles_per_realization": 3000,
+  "all_insertions_complete": true,
+  "final_btc_unique_count_closure": true,
+  "saved_frame_interval_censoring_complete": true,
+  "first_attainment_intervals_explicit": true,
+  "right_censoring_explicit": true,
+  "scope": "Finite-window count-based reporting sensitivity. The plotted levels are not physical critical thresholds; unreached levels are right-censored at the run endpoint.",
+  "input_sha256": {
+    "observation_window_realizations": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/tables/open_outlet_observation_window_realizations.csv",
+      "bytes": 31904,
+      "sha256": "713215a94772b80a6a3d1fecb301caf75e107f6adf1af52a7b47151a39ebe483"
+    },
+    "criterion_sensitivity": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/tables/open_outlet_criterion_sensitivity.csv",
+      "bytes": 1015,
+      "sha256": "64936b9f0f13ce8004cff5bb0ca341da9e9f59c90f8192c7444b3545f8e95a19"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_reporting_sensitivity.pdf",
+      "bytes": 21185,
+      "sha256": "bcd2117c6ac27e223edd0072e7eab180f6c87e1c3b4b07a840bd36e819dbbbaa"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_reporting_sensitivity.eps",
+      "bytes": 57060,
+      "sha256": "c7bb9467ce2c5e9606eb1bdf5922a58c28e9bfac391b59c728039f990d1ecf62"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_reporting_sensitivity.tiff",
+      "bytes": 274124,
+      "sha256": "2678360ca80a24d3a0e503e2ddc97084cd7c0d40b2afcf96f413db9580b93310"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_reporting_sensitivity.png",
+      "bytes": 107513,
+      "sha256": "66420c5643389d334a9641f0246e9442169e03bc4753e33f16ce1fbc8ed6fdb8"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/open_outlet_reporting_sensitivity.svg",
+      "bytes": 19187,
+      "sha256": "b930dd19f0f752eae53b750d7cc51ef0465b53168ce95ea7754dd8fc2512cce2"
+    }
+  }
+}

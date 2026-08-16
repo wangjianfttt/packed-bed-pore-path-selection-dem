@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "status": "complete_terminal_p4_k5_r_figure_binding",
+  "backend": "R_only",
+  "scope": "R-only render plus independent numerical checks of the completed P4 table, inventory partition, CT resolution and topology triplets",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_terminal_p4_k5_figures.R",
+    "sha256": "374dc991032fbdca0146c9838612f010bc2036d274ba5ce2dcab8da30843e13a"
+  },
+  "inputs": {
+    "geometric_results": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_results.csv",
+      "sha256": "544f9939d994f0bd278c9fd54abcecac720f67b89ddfd292ccefc3aff777a668"
+    },
+    "geometric_profiles": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_axial_profiles.csv",
+      "sha256": "77945a49affd11d624d72f43eb71ae52b23729cf302259f0b7624f4406517a56"
+    },
+    "screening_pathway": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/screening_clogging_pathway/screening_clogging_pathway.csv",
+      "sha256": "193d4eefdf268e74eb90890c6d501dabc667b6ddfee358e174e5e7e9685c17c9"
+    },
+    "ct_resolution": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/ct_resolution_convergence.csv",
+      "sha256": "732b2b126b02fd31c71f0025cad8ac488ec3923255ecf62a51926fc6e1192166"
+    },
+    "topology_df0p1": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_resolution/df0p1_n30000/ct_topology_resolution.csv",
+      "sha256": "594ab3b10af95eb759414204a37ac88cf6270383e453e6ad0f920afdae826667"
+    },
+    "topology_df0p2": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_resolution/df0p2_n30000/ct_topology_resolution.csv",
+      "sha256": "10afd924e909dd5fdb45728258e56d702f8cd23c270c1af2e57b279dcdcc85d0"
+    }
+  },
+  "outputs": {
+    "geometric_clogging/geometric_clogging_ct_summary.pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_ct_summary.pdf",
+      "sha256": "4f0f1d240c6bad721d35c62308a55732f53a1cacab2b472dddb0563e91a1ec80"
+    },
+    "geometric_clogging/geometric_clogging_ct_summary.eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_ct_summary.eps",
+      "sha256": "c4ecf1d2ec9c36d8f0beb41b17c6e0aa7f1a2424686f78738153f63fe1438cc9"
+    },
+    "geometric_clogging/geometric_clogging_ct_summary.tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_ct_summary.tiff",
+      "sha256": "b56e83cb02b77e5b553243490b2b6073cbce36ab0fcaa8f750918e86fde49466"
+    },
+    "geometric_clogging/geometric_clogging_ct_summary.png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_ct_summary.png",
+      "sha256": "740381e8622e4ef479a0056be1975d530b0e7fab12b98f978e6385621d98d838"
+    },
+    "geometric_clogging/geometric_clogging_ct_summary.svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_ct_summary.svg",
+      "sha256": "f0c4ac6cb3e02638e10f64947c5268ea2127bbcf95bf7e73878a46d51ce3f072"
+    },
+    "geometric_clogging/breakthrough_vs_hydraulic_degradation.pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_vs_hydraulic_degradation.pdf",
+      "sha256": "ab019df2e47b42dbfaea0200efdec5497add0e2293a73c6668eed2795cb6b0e7"
+    },
+    "geometric_clogging/breakthrough_vs_hydraulic_degradation.eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_vs_hydraulic_degradation.eps",
+      "sha256": "ecaa4643a6588f63edb7853e45a324b85e96f8af34cc3c1485794c3bad5fa100"
+    },
+    "geometric_clogging/breakthrough_vs_hydraulic_degradation.tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_vs_hydraulic_degradation.tiff",
+      "sha256": "213d4a5f95021cfac0aa4d04d1646b5305260eaf511f6c44b74811ef20c562cd"
+    },
+    "geometric_clogging/breakthrough_vs_hydraulic_degradation.png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_vs_hydraulic_degradation.png",
+      "sha256": "2663bff0ae0efec78b60e2f62487a95a143c19464209166192c62f24e599b0d7"
+    },
+    "geometric_clogging/breakthrough_vs_hydraulic_degradation.svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/breakthrough_vs_hydraulic_degradation.svg",
+      "sha256": "2e1208f7987a8fc661c76c3dd2320d4c3a5d5ee8b469d3880169608f82b551c6"
+    },
+    "geometric_clogging/ct_resolution_convergence.pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/ct_resolution_convergence.pdf",
+      "sha256": "255e6805e5243ffada281af69197af3d5e49c355903c8003af69c06155aeb4f2"
+    },
+    "geometric_clogging/ct_resolution_convergence.eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/ct_resolution_convergence.eps",
+      "sha256": "b9af7de91985ecc82789adb4ba248d13a397f5c8e4c1d09588ff803d69600c29"
+    },
+    "geometric_clogging/ct_resolution_convergence.tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/ct_resolution_convergence.tiff",
+      "sha256": "b616bc774435913b6d701427f1edf931303fdd95945674887abb08ba7e2d1375"
+    },
+    "geometric_clogging/ct_resolution_convergence.png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/ct_resolution_convergence.png",
+      "sha256": "48934a7e209d06cde2472fdf85533df4b136403e3e8bf6245e853d5171a7f9d7"
+    },
+    "geometric_clogging/ct_resolution_convergence.svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/ct_resolution_convergence.svg",
+      "sha256": "afca31c37ee56b651b4b6ce741e896e359cbcf6da53eff5ae9e3d0f99a33cfec"
+    },
+    "screening_clogging_pathway/screening_clogging_pathway.pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/screening_clogging_pathway/screening_clogging_pathway.pdf",
+      "sha256": "095cd56a7d4d3154d87df94654fd8c4da50d692b62558568411509530b594fa2"
+    },
+    "screening_clogging_pathway/screening_clogging_pathway.eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/screening_clogging_pathway/screening_clogging_pathway.eps",
+      "sha256": "d3108fa6a8e5f754414d93bf0d97c0929287ad84fffe7d9e46bc2859934deef8"
+    },
+    "screening_clogging_pathway/screening_clogging_pathway.tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/screening_clogging_pathway/screening_clogging_pathway.tiff",
+      "sha256": "96ebe1e5c765089fe600710019ba66e9a63fe997c03ac858c75d3f8ca4afa5e9"
+    },
+    "screening_clogging_pathway/screening_clogging_pathway.png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/screening_clogging_pathway/screening_clogging_pathway.png",
+      "sha256": "8f4834436113248a849103f84e5d07bba707ef8f8b1f3b95db5c10bb8eb81f19"
+    },
+    "screening_clogging_pathway/screening_clogging_pathway.svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/screening_clogging_pathway/screening_clogging_pathway.svg",
+      "sha256": "0f5116f4ca8aa606d18c3058964517d699dcb1dc7b91077aec23eb5d3ba6e8bb"
+    },
+    "geometric_clogging/terminal_p4_k5_r_figure_qa.txt": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/terminal_p4_k5_r_figure_qa.txt",
+      "sha256": "3b70be82193c31fab938ebeed1511d7ee4c23e6f05b5b82c89d6f4ee0fd70197"
+    },
+    "geometric_clogging/terminal_p4_r_validation.json": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/terminal_p4_r_validation.json",
+      "sha256": "6a6c5b4b31185770adcb61420fa87d1d66c413a45a90dfddb4ba3ab2a6c4e558"
+    }
+  },
+  "p4_r_validation": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/terminal_p4_r_validation.json",
+    "sha256": "6a6c5b4b31185770adcb61420fa87d1d66c413a45a90dfddb4ba3ab2a6c4e558",
+    "status": "complete_terminal_p4_r_validation",
+    "check_count": 11,
+    "all_checks_passed": true
+  },
+  "geometric_completion": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/geometric_clogging_postprocess_complete.json",
+    "sha256": "5e0f0666dc477fdc6fc4b1236b3c27ae75ec9d54f2b34780226c7082c3a30ac4",
+    "r_figure_hashes_rebound": true
+  }
+}

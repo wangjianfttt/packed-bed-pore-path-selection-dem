@@ -1,0 +1,6 @@
+run_id,top_lid_event_count,last_pre_frame_within_1dp_count,at_least_4_consecutive_recent_pre_frames_within_1dp_count,at_least_4_consecutive_recent_pre_frames_within_1dp_fraction,median_consecutive_recent_pre_frames_within_1dp,median_consecutive_recent_pre_span_within_1dp_s
+paper1_rescue_open_df0p0175_ug2p5_b401_r401_t0p04,2,2,2,1.0,41.5,0.032805
+paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04,20,18,18,0.9,35.5,0.027945000000000005
+paper1_rescue_open_df0p0225_ug3_b401_r401_t0p04,2,2,2,1.0,37.0,0.029160000000000002
+paper1_rescue_open_df0p025_ug3_b401_r401_t0p04,1,1,1,1.0,40.0,0.03159
+paper1_rescue_open_df0p02_ug3_b401_r401_t0p04,5,5,5,1.0,42.0,0.033209999999999996

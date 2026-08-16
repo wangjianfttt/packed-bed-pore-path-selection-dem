@@ -1,0 +1,84 @@
+{
+  "paper1_equal_volume_df0p1_b501_r501": {
+    "df_over_dp": 0.1,
+    "particles": 3000,
+    "entered_particles": 2736,
+    "entry_fraction": 0.912,
+    "nominally_passable_nearest_route_fraction": 0.9986666666666667,
+    "static_route_utilization_fraction": 0.9132176234979973,
+    "entry_minus_passable_fraction": -0.08666666666666667,
+    "entered_median_alignment_distance_over_dp": 0.142231994337418,
+    "not_entered_median_alignment_distance_over_dp": 0.14809051056160263,
+    "alignment_median_difference_entered_minus_not_entered_over_dp": -0.005858516224184623,
+    "entered_median_route_capacity_over_fine_diameter": 2.519839571854651,
+    "not_entered_median_route_capacity_over_fine_diameter": 2.519839571854651,
+    "entry_fraction_by_alignment_quartile": [
+      {
+        "alignment_quartile": 0,
+        "particle_count": 750,
+        "entry_fraction": 0.916,
+        "median_distance_over_dp": 0.06854135747131301
+      },
+      {
+        "alignment_quartile": 1,
+        "particle_count": 750,
+        "entry_fraction": 0.9213333333333333,
+        "median_distance_over_dp": 0.11972722166491717
+      },
+      {
+        "alignment_quartile": 2,
+        "particle_count": 750,
+        "entry_fraction": 0.9186666666666666,
+        "median_distance_over_dp": 0.16631649726817976
+      },
+      {
+        "alignment_quartile": 3,
+        "particle_count": 750,
+        "entry_fraction": 0.892,
+        "median_distance_over_dp": 0.2270091257045142
+      }
+    ],
+    "interpretation_boundary": "Nearest-inlet-cell Delaunay proxy based on first saved transverse position; it does not reconstruct the actual entry path or between-frame contacts."
+  },
+  "paper1_equal_volume_df0p2_b501_r501": {
+    "df_over_dp": 0.2,
+    "particles": 375,
+    "entered_particles": 107,
+    "entry_fraction": 0.2853333333333333,
+    "nominally_passable_nearest_route_fraction": 0.9253333333333333,
+    "static_route_utilization_fraction": 0.30835734870317,
+    "entry_minus_passable_fraction": -0.64,
+    "entered_median_alignment_distance_over_dp": 0.1317829800812743,
+    "not_entered_median_alignment_distance_over_dp": 0.1439468134629345,
+    "alignment_median_difference_entered_minus_not_entered_over_dp": -0.012163833381660216,
+    "entered_median_route_capacity_over_fine_diameter": 1.2599197859273255,
+    "not_entered_median_route_capacity_over_fine_diameter": 1.2599197859273255,
+    "entry_fraction_by_alignment_quartile": [
+      {
+        "alignment_quartile": 0,
+        "particle_count": 94,
+        "entry_fraction": 0.3617021276595745,
+        "median_distance_over_dp": 0.058910878273472356
+      },
+      {
+        "alignment_quartile": 1,
+        "particle_count": 94,
+        "entry_fraction": 0.2553191489361702,
+        "median_distance_over_dp": 0.11096960267661767
+      },
+      {
+        "alignment_quartile": 2,
+        "particle_count": 93,
+        "entry_fraction": 0.2903225806451613,
+        "median_distance_over_dp": 0.16857330667213102
+      },
+      {
+        "alignment_quartile": 3,
+        "particle_count": 94,
+        "entry_fraction": 0.23404255319148937,
+        "median_distance_over_dp": 0.2323566515453629
+      }
+    ],
+    "interpretation_boundary": "Nearest-inlet-cell Delaunay proxy based on first saved transverse position; it does not reconstruct the actual entry path or between-frame contacts."
+  }
+}

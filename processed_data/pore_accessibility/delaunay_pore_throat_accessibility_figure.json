@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:29:59.507236+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_validation_figures.R",
+    "bytes": 33068,
+    "sha256": "061d48c432f2a721d00675a7d10dcf76df12b11be3f25fe51d7c53175208f9f5"
+  },
+  "panel_count": 3,
+  "figure_size_mm": [
+    179,
+    116
+  ],
+  "bed_particles": 10000,
+  "method_boundary": "Delaunay-face geometric accessibility proxy; no flow, drag, contact residence time, or wall channels.",
+  "scope": "Delaunay-face geometric accessibility proxy; not a flow, drag, contact-residence-time, or wall-channel calculation.",
+  "input_sha256": {
+    "accepted_bed": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/inlet_ct_resolution_inputs/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+      "bytes": 2735954,
+      "sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9"
+    },
+    "throat_distribution": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/delaunay_stage2/delaunay_bulk_throat_distribution.csv",
+      "bytes": 5499918,
+      "sha256": "940379fdaa2be5d37392f52de109d0a7d45db05004d2f228a99438ffd8d45562"
+    },
+    "size_accessibility": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/delaunay_stage2/delaunay_size_accessibility.csv",
+      "bytes": 696,
+      "sha256": "fdd4ab9b3af1f449b54e499b5a58afcfbe1f7ec6090b815fcf4d1ef4f99cd3e8"
+    },
+    "pore_throat_metrics": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/delaunay_stage2/delaunay_pore_throat_metrics.json",
+      "bytes": 589,
+      "sha256": "cd76b24273110404dfed8b6fa21fca5e5d97ece87cfcc688eec5caa65a35cb18"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/delaunay_stage2/delaunay_pore_throat_accessibility.pdf",
+      "bytes": 312839,
+      "sha256": "a475075669f58885a904f41e1257b9695a954cefb7b614fb7ee44ce679c2d148"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/delaunay_stage2/delaunay_pore_throat_accessibility.eps",
+      "bytes": 1812818,
+      "sha256": "1b45d0cbbc1ad3289bc416b824177135b85d3e4ceec44eb481fcd9e77bdc48bb"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/delaunay_stage2/delaunay_pore_throat_accessibility.tiff",
+      "bytes": 935584,
+      "sha256": "6c5f2c3aff693b3519f5402590b4ddd10117dc793a86feae2a05cd262394c457"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/delaunay_stage2/delaunay_pore_throat_accessibility.png",
+      "bytes": 578807,
+      "sha256": "6ae0878327de131139b1de4fc1a1d252fb7c26fe6f124a8909840b27f1a0b862"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/delaunay_stage2/delaunay_pore_throat_accessibility.svg",
+      "bytes": 1668717,
+      "sha256": "6291cbc26bef7e4a6e5225040dedef3caa20d83feb6af2adc0d6c5285e43dc53"
+    }
+  }
+}

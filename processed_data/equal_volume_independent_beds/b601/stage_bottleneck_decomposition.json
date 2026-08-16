@@ -1,0 +1,155 @@
+{
+  "comparison_basis": "equal_supplied_fine_solid_volume",
+  "smaller_run_id": "paper1_equal_volume_df0p1_b601_r601",
+  "larger_run_id": "paper1_equal_volume_df0p2_b601_r601",
+  "metric_definition": "ln(p_small/p_large) for each conditional transition",
+  "stages": [
+    {
+      "stage": "passable static route -> entry",
+      "small_probability": 0.9196666666666666,
+      "large_probability": 0.36470588235294116,
+      "small_wilson_lower": 0.9093950271741332,
+      "small_wilson_upper": 0.9288649257957432,
+      "large_wilson_lower": 0.3153172291874372,
+      "large_wilson_upper": 0.4171175961080895,
+      "small_loss_fraction": 0.08033333333333337,
+      "large_loss_fraction": 0.6352941176470588,
+      "large_to_small_probability_ratio": 0.3965631196298744,
+      "log_size_discrimination_increment": 0.9249200585722095,
+      "zero_survival_observed": false
+    },
+    {
+      "stage": "entry -> 0.25 dp",
+      "small_probability": 0.6705328017397608,
+      "large_probability": 0.39416058394160586,
+      "small_wilson_lower": 0.6527679513616769,
+      "small_wilson_upper": 0.6878234340020211,
+      "large_wilson_lower": 0.31629116502617627,
+      "large_wilson_upper": 0.4778035550738191,
+      "small_loss_fraction": 0.3294671982602392,
+      "large_loss_fraction": 0.6058394160583942,
+      "large_to_small_probability_ratio": 0.5878319195107516,
+      "log_size_discrimination_increment": 0.531314223118935,
+      "zero_survival_observed": false
+    },
+    {
+      "stage": "0.25 dp -> 0.5 dp",
+      "small_probability": 0.7205405405405405,
+      "large_probability": 0.3888888888888889,
+      "small_wilson_lower": 0.699651629918977,
+      "small_wilson_upper": 0.7405154599459198,
+      "large_wilson_lower": 0.270419338291165,
+      "large_wilson_upper": 0.5221170146179233,
+      "small_loss_fraction": 0.2794594594594595,
+      "large_loss_fraction": 0.6111111111111112,
+      "large_to_small_probability_ratio": 0.5397182628990581,
+      "log_size_discrimination_increment": 0.6167080109471895,
+      "zero_survival_observed": false
+    },
+    {
+      "stage": "0.5 dp -> 1 dp",
+      "small_probability": 0.6504126031507877,
+      "large_probability": 0.23809523809523808,
+      "small_wilson_lower": 0.6244155772660583,
+      "small_wilson_upper": 0.6755451977040309,
+      "large_wilson_lower": 0.10628013022636468,
+      "large_wilson_upper": 0.4509117368295075,
+      "small_loss_fraction": 0.34958739684921225,
+      "large_loss_fraction": 0.7619047619047619,
+      "large_to_small_probability_ratio": 0.36606799582578126,
+      "log_size_discrimination_increment": 1.004936181891156,
+      "zero_survival_observed": false
+    },
+    {
+      "stage": "1 dp -> 2 dp",
+      "small_probability": 0.20184544405997693,
+      "large_probability": 0.0,
+      "small_wilson_lower": 0.17646999743288683,
+      "small_wilson_upper": 0.22985133148026715,
+      "large_wilson_lower": 0.0,
+      "large_wilson_upper": 0.43448246478317476,
+      "small_loss_fraction": 0.798154555940023,
+      "large_loss_fraction": 1.0,
+      "large_to_small_probability_ratio": 0.0,
+      "log_size_discrimination_increment": null,
+      "zero_survival_observed": true
+    }
+  ],
+  "finite_stage_ranking": [
+    {
+      "rank": 1,
+      "stage": "0.5 dp -> 1 dp",
+      "log_size_discrimination_increment": 1.004936181891156
+    },
+    {
+      "rank": 2,
+      "stage": "passable static route -> entry",
+      "log_size_discrimination_increment": 0.9249200585722095
+    },
+    {
+      "rank": 3,
+      "stage": "0.25 dp -> 0.5 dp",
+      "log_size_discrimination_increment": 0.6167080109471895
+    },
+    {
+      "rank": 4,
+      "stage": "entry -> 0.25 dp",
+      "log_size_discrimination_increment": 0.531314223118935
+    }
+  ],
+  "exact_cumulative_decomposition_to_one_dp": {
+    "definition": "Successive increments in ln(S_small/S_large), where S is the fraction of all supplied particles surviving each cumulative stage.",
+    "stages": [
+      {
+        "stage": "static route nominally passable",
+        "small_fraction_of_supplied": 1.0,
+        "large_fraction_of_supplied": 0.9066666666666666,
+        "cumulative_log_size_discrimination": 0.09798040836020382,
+        "incremental_log_size_discrimination": 0.09798040836020382,
+        "fraction_of_total_log_discrimination_to_one_dp": 0.03185153683943814
+      },
+      {
+        "stage": "entered packed section",
+        "small_fraction_of_supplied": 0.9196666666666666,
+        "large_fraction_of_supplied": 0.36533333333333334,
+        "cumulative_log_size_discrimination": 0.9232011067093251,
+        "incremental_log_size_discrimination": 0.8252206983491213,
+        "fraction_of_total_log_discrimination_to_one_dp": 0.2682632978779231
+      },
+      {
+        "stage": "maximum depth >= 0.25 dp",
+        "small_fraction_of_supplied": 0.6166666666666667,
+        "large_fraction_of_supplied": 0.144,
+        "cumulative_log_size_discrimination": 1.4545153298282605,
+        "incremental_log_size_discrimination": 0.5313142231189354,
+        "fraction_of_total_log_discrimination_to_one_dp": 0.1727199838642826
+      },
+      {
+        "stage": "maximum depth >= 0.5 dp",
+        "small_fraction_of_supplied": 0.44433333333333336,
+        "large_fraction_of_supplied": 0.056,
+        "cumulative_log_size_discrimination": 2.07122334077545,
+        "incremental_log_size_discrimination": 0.6167080109471894,
+        "fraction_of_total_log_discrimination_to_one_dp": 0.20047985366265683
+      },
+      {
+        "stage": "maximum depth >= 1 dp",
+        "small_fraction_of_supplied": 0.289,
+        "large_fraction_of_supplied": 0.013333333333333334,
+        "cumulative_log_size_discrimination": 3.0761595226666056,
+        "incremental_log_size_discrimination": 1.0049361818911557,
+        "fraction_of_total_log_discrimination_to_one_dp": 0.32668532775569936
+      }
+    ],
+    "total_log_size_discrimination_to_one_dp": 3.0761595226666056,
+    "phase_contribution_fractions": {
+      "static_route_availability": 0.03185153683943814,
+      "realized_inlet_utilization": 0.2682632978779231,
+      "post_entry_penetration_to_one_dp": 0.6998851652826388
+    },
+    "fraction_arising_after_static_route_availability": 0.9681484631605619,
+    "additive_closure_error": 0.0
+  },
+  "interpretation": "Particle-size discrimination is distributed across serial entry and penetration stages rather than being reducible to one binary pore-route test.",
+  "scope": "Descriptive comparison for one common bed; independent-bed repeats are required before assigning packing-level uncertainty."
+}

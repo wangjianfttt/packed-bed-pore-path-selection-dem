@@ -1,0 +1,10 @@
+source_run_id: kikuchi2015_disp_b401_n3000_e0p5_cv1p0
+target_mass_rate_kg_s: 0.015
+fine_particle_density_kg_m3: 3950.0
+fine_particle_radius_m: 0.00025
+run_steps: 8000000
+request_rate_multipliers: [1.5, 2.0]
+feed_region_heights_m: [0.01, 0.02, 0.03]
+acceptance:
+  maximum_relative_realized_mass_rate_error: 0.10
+  maximum_relative_requested_rate_loss: 0.05

@@ -1,0 +1,75 @@
+{
+  "small_run_id": "paper1_equal_volume_df0p1_b501_r501",
+  "large_run_id": "paper1_equal_volume_df0p2_b501_r501",
+  "supplied_count": null,
+  "small_supplied_count": 3000,
+  "large_supplied_count": 375,
+  "small_df_over_dp": 0.1,
+  "large_df_over_dp": 0.2,
+  "small_supplied_fine_solid_volume_proxy": 3.000000000000001,
+  "large_supplied_fine_solid_volume_proxy": 3.000000000000001,
+  "relative_supplied_volume_difference": 0.0,
+  "comparison_basis": "equal_supplied_fine_solid_volume",
+  "ever_entered_fraction_relative_change": -0.6871345029239766,
+  "particle_age_to_first_entry_median_difference_s": 0.013999999999999999,
+  "returned_upstream_fraction_of_entered_difference": -0.08095247854839593,
+  "mechanism_interpretation": "Entry fractions are compared using each supplied population as its own denominator. A lower entry fraction represents failure to enter within the finite window; post-entry return is reported separately so that it is not combined with later upstream return.",
+  "scope": "Exact supplied-fine-solid-volume comparison in one common bed; particle size still changes Stokes response, collision geometry, particle count, and the number of possible fine-particle interactions.",
+  "upstream_stokes_reference": {
+    "paper1_equal_volume_df0p1_b501_r501": {
+      "particle_count": 3000,
+      "gas_velocity_m_s": 0.5,
+      "gas_viscosity_pa_s": 1.96e-05,
+      "particle_density_kg_m3": 2390.0,
+      "reference_reaches_inlet_by_final_count": 3000,
+      "reference_reaches_inlet_by_final_fraction": 1.0,
+      "observed_entry_count": 2736,
+      "observed_entry_among_reference_reachable_count": 2736,
+      "observed_entry_fraction_among_reference_reachable": 0.912,
+      "censored_despite_reference_arrival_count": 264,
+      "censored_despite_reference_arrival_fraction_of_reachable": 0.088,
+      "median_contact_free_time_to_inlet_s": 0.029939580568549753,
+      "median_actual_to_reference_entry_time_ratio": 1.0332925699517683,
+      "interpretation": "Reference-unreachable particles have not had enough saved physical age to reach the inlet under contact-free Stokes motion. Censoring after reference arrival indicates additional delay from collective upstream motion, boundaries, inlet contacts, or pore geometry; it does not by itself identify which of these mechanisms dominates."
+    },
+    "paper1_equal_volume_df0p2_b501_r501": {
+      "particle_count": 375,
+      "gas_velocity_m_s": 0.5,
+      "gas_viscosity_pa_s": 1.96e-05,
+      "particle_density_kg_m3": 2390.0,
+      "reference_reaches_inlet_by_final_count": 207,
+      "reference_reaches_inlet_by_final_fraction": 0.552,
+      "observed_entry_count": 107,
+      "observed_entry_among_reference_reachable_count": 98,
+      "observed_entry_fraction_among_reference_reachable": 0.47342995169082125,
+      "censored_despite_reference_arrival_count": 109,
+      "censored_despite_reference_arrival_fraction_of_reachable": 0.5265700483091788,
+      "median_contact_free_time_to_inlet_s": 0.0554358031344704,
+      "median_actual_to_reference_entry_time_ratio": 1.0363266794616262,
+      "interpretation": "Reference-unreachable particles have not had enough saved physical age to reach the inlet under contact-free Stokes motion. Censoring after reference arrival indicates additional delay from collective upstream motion, boundaries, inlet contacts, or pore geometry; it does not by itself identify which of these mechanisms dominates."
+    }
+  },
+  "matched_window_entry_rates": [
+    {
+      "window_start_s": 0.006,
+      "window_end_s": 0.02,
+      "small_entry_rate_s-1": 0.2380952380952381,
+      "large_entry_rate_s-1": 0.0,
+      "large_to_small_entry_rate_ratio": 0.0
+    },
+    {
+      "window_start_s": 0.02,
+      "window_end_s": 0.04,
+      "small_entry_rate_s-1": 31.789297658862875,
+      "large_entry_rate_s-1": 1.8666666666666667,
+      "large_to_small_entry_rate_ratio": 0.05871997194459057
+    },
+    {
+      "window_start_s": 0.04,
+      "window_end_s": 0.060500000000000005,
+      "small_entry_rate_s-1": 36.95491500369548,
+      "large_entry_rate_s-1": 12.566718464968579,
+      "large_to_small_entry_rate_ratio": 0.34005540166204984
+    }
+  ]
+}

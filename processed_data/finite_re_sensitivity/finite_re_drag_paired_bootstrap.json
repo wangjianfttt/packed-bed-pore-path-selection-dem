@@ -1,0 +1,122 @@
+[
+  {
+    "df_over_dp": 0.025,
+    "gas_velocity_m_s": 1.0,
+    "predeclared_role": "low_drive_large_fine",
+    "resamples": 2000,
+    "seed": 401,
+    "paired_particle_count": 3000,
+    "particle_id_sets_identical": true,
+    "reference_particle_id_sha256": "aea31f052be356a640b3979342a0b50f640118a5726837c41a72fee2cbd1a872",
+    "alternative_particle_id_sha256": "aea31f052be356a640b3979342a0b50f640118a5726837c41a72fee2cbd1a872",
+    "alternative_minus_reference_event_fraction": {
+      "observed": 0.0,
+      "median": 0.0,
+      "ci95_lower": 0.0,
+      "ci95_upper": 0.0,
+      "finite_resamples": 2000
+    },
+    "alternative_vs_reference_relative_rmst_change": {
+      "observed": 0.0,
+      "median": 0.0,
+      "ci95_lower": 0.0,
+      "ci95_upper": 0.0,
+      "finite_resamples": 2000
+    },
+    "crossing_id_jaccard": {
+      "observed": null,
+      "median": null,
+      "ci95_lower": null,
+      "ci95_upper": null,
+      "finite_resamples": 0
+    },
+    "common_crossing_time_signed_median_difference_s": {
+      "observed": null,
+      "median": null,
+      "ci95_lower": null,
+      "ci95_upper": null,
+      "finite_resamples": 0
+    },
+    "interpretation_scope": "Paired finite-particle uncertainty within one matched case pair; not uncertainty among independently prepared packed beds."
+  },
+  {
+    "df_over_dp": 0.0225,
+    "gas_velocity_m_s": 2.0,
+    "predeclared_role": "central_parameter_point",
+    "resamples": 2000,
+    "seed": 402,
+    "paired_particle_count": 3000,
+    "particle_id_sets_identical": true,
+    "reference_particle_id_sha256": "aea31f052be356a640b3979342a0b50f640118a5726837c41a72fee2cbd1a872",
+    "alternative_particle_id_sha256": "aea31f052be356a640b3979342a0b50f640118a5726837c41a72fee2cbd1a872",
+    "alternative_minus_reference_event_fraction": {
+      "observed": 0.0,
+      "median": 0.0,
+      "ci95_lower": 0.0,
+      "ci95_upper": 0.0,
+      "finite_resamples": 2000
+    },
+    "alternative_vs_reference_relative_rmst_change": {
+      "observed": 0.0,
+      "median": 0.0,
+      "ci95_lower": 0.0,
+      "ci95_upper": 0.0,
+      "finite_resamples": 2000
+    },
+    "crossing_id_jaccard": {
+      "observed": null,
+      "median": null,
+      "ci95_lower": null,
+      "ci95_upper": null,
+      "finite_resamples": 0
+    },
+    "common_crossing_time_signed_median_difference_s": {
+      "observed": null,
+      "median": null,
+      "ci95_lower": null,
+      "ci95_upper": null,
+      "finite_resamples": 0
+    },
+    "interpretation_scope": "Paired finite-particle uncertainty within one matched case pair; not uncertainty among independently prepared packed beds."
+  },
+  {
+    "df_over_dp": 0.0175,
+    "gas_velocity_m_s": 3.0,
+    "predeclared_role": "high_drive_small_fine",
+    "resamples": 2000,
+    "seed": 403,
+    "paired_particle_count": 3000,
+    "particle_id_sets_identical": true,
+    "reference_particle_id_sha256": "aea31f052be356a640b3979342a0b50f640118a5726837c41a72fee2cbd1a872",
+    "alternative_particle_id_sha256": "aea31f052be356a640b3979342a0b50f640118a5726837c41a72fee2cbd1a872",
+    "alternative_minus_reference_event_fraction": {
+      "observed": 0.00033333333333333305,
+      "median": 0.00033333333333333305,
+      "ci95_lower": -0.004,
+      "ci95_upper": 0.004666666666666666,
+      "finite_resamples": 2000
+    },
+    "alternative_vs_reference_relative_rmst_change": {
+      "observed": 1.2632630685252992e-05,
+      "median": 9.197365036827374e-05,
+      "ci95_lower": -0.001048111105813046,
+      "ci95_upper": 0.0011644048852110628,
+      "finite_resamples": 2000
+    },
+    "crossing_id_jaccard": {
+      "observed": 0.0425531914893617,
+      "median": 0.039215686274509796,
+      "ci95_lower": 0.0,
+      "ci95_upper": 0.10869565217391305,
+      "finite_resamples": 2000
+    },
+    "common_crossing_time_signed_median_difference_s": {
+      "observed": 0.0024300000000000016,
+      "median": 0.0024300000000000016,
+      "ci95_lower": -0.005670000000000001,
+      "ci95_upper": 0.010530000000000005,
+      "finite_resamples": 1722
+    },
+    "interpretation_scope": "Paired finite-particle uncertainty within one matched case pair; not uncertainty among independently prepared packed beds."
+  }
+]

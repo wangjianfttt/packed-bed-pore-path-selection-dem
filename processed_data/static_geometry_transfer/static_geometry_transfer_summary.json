@@ -1,0 +1,31 @@
+{
+  "train_bed": "b401",
+  "bed_count": 3,
+  "bed_results": {
+    "b401": {
+      "particle_count": 375,
+      "nominally_passable_fraction": 0.9013333333333333,
+      "entry_fraction": 0.32
+    },
+    "b501": {
+      "particle_count": 375,
+      "nominally_passable_fraction": 0.9253333333333333,
+      "entry_fraction": 0.2853333333333333
+    },
+    "b601": {
+      "particle_count": 375,
+      "nominally_passable_fraction": 0.9066666666666666,
+      "entry_fraction": 0.36533333333333334
+    }
+  },
+  "combined_static_geometry_held_out_auc_min": 0.4868182452224857,
+  "combined_static_geometry_held_out_auc_max": 0.5179108139606208,
+  "combined_static_geometry_held_out_auc_mean": 0.5023645295915532,
+  "all_combined_held_out_auc_within_0p1_of_chance": true,
+  "combined_static_geometry_held_out_brier_skill_min": -0.00972985674914506,
+  "combined_static_geometry_held_out_brier_skill_max": -0.008768305089473571,
+  "combined_static_geometry_held_out_brier_skill_mean": -0.009249080919309316,
+  "all_combined_held_out_brier_skill_nonpositive": true,
+  "interpretation_scope": "Descriptive transfer across packed-bed realizations; no particle-level independence or population-level significance is assumed.",
+  "df_over_dp": 0.2
+}

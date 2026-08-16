@@ -1,0 +1,327 @@
+{
+  "bed_count": 3,
+  "bed_seeds": [
+    401,
+    501,
+    601
+  ],
+  "all_beds_preserve_age_corrected_size_contrast": true,
+  "all_beds_show_serial_penetration_selection": true,
+  "all_beds_show_distributed_positive_size_discrimination": true,
+  "dominant_finite_discrimination_stage_by_bed": {
+    "401": "0.5 dp -> 1 dp",
+    "501": "0.5 dp -> 1 dp",
+    "601": "0.5 dp -> 1 dp"
+  },
+  "largest_median_log_discrimination_stage": "0.5 dp -> 1 dp",
+  "all_beds_exact_log_decomposition_closes": true,
+  "all_beds_half_dp_log_decomposition_closes": true,
+  "beds_with_zero_larger_survival_by_half_dp": [],
+  "metrics": {
+    "smaller_entry_fraction": {
+      "finite_bed_count": 3,
+      "minimum": 0.912,
+      "mean": 0.918888888888889,
+      "median": 0.9196666666666666,
+      "maximum": 0.925,
+      "sample_standard_deviation": 0.006534807090014496
+    },
+    "larger_entry_fraction": {
+      "finite_bed_count": 3,
+      "minimum": 0.2853333333333333,
+      "mean": 0.32355555555555554,
+      "median": 0.32,
+      "maximum": 0.36533333333333334,
+      "sample_standard_deviation": 0.04011834345385515
+    },
+    "smaller_age_corrected_entry_fraction": {
+      "finite_bed_count": 3,
+      "minimum": 0.912,
+      "mean": 0.918888888888889,
+      "median": 0.9196666666666666,
+      "maximum": 0.925,
+      "sample_standard_deviation": 0.006534807090014496
+    },
+    "larger_age_corrected_entry_fraction": {
+      "finite_bed_count": 3,
+      "minimum": 0.47342995169082125,
+      "mean": 0.5072647872775201,
+      "median": 0.5021459227467812,
+      "maximum": 0.5462184873949579,
+      "sample_standard_deviation": 0.036663262444184344
+    },
+    "larger_to_smaller_static_route_fraction_ratio": {
+      "finite_bed_count": 3,
+      "minimum": 0.9022355689022356,
+      "mean": 0.9118236646377872,
+      "median": 0.9066666666666666,
+      "maximum": 0.9265687583444593,
+      "sample_standard_deviation": 0.012960401157502537
+    },
+    "larger_to_smaller_entry_fraction_ratio": {
+      "finite_bed_count": 3,
+      "minimum": 0.31286549707602335,
+      "mean": 0.3520189405941299,
+      "median": 0.3459459459459459,
+      "maximum": 0.3972453787604205,
+      "sample_standard_deviation": 0.04251649157992542
+    },
+    "larger_to_smaller_half_dp_fraction_ratio": {
+      "finite_bed_count": 3,
+      "minimum": 0.07108239095315023,
+      "mean": 0.103029671823622,
+      "median": 0.11197511664074651,
+      "maximum": 0.12603150787696923,
+      "sample_standard_deviation": 0.028545877108770854
+    },
+    "larger_to_smaller_one_dp_fraction_ratio": {
+      "finite_bed_count": 3,
+      "minimum": 0.02150537634408602,
+      "mean": 0.034682161177263825,
+      "median": 0.03640500568828214,
+      "maximum": 0.04613610149942331,
+      "sample_standard_deviation": 0.012405414153759668
+    },
+    "larger_to_smaller_two_dp_fraction_ratio": {
+      "finite_bed_count": 3,
+      "minimum": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "maximum": 0.0,
+      "sample_standard_deviation": 0.0
+    },
+    "smaller_half_dp_count": {
+      "finite_bed_count": 3,
+      "minimum": 1238.0,
+      "mean": 1285.6666666666667,
+      "median": 1286.0,
+      "maximum": 1333.0,
+      "sample_standard_deviation": 47.50087718488295
+    },
+    "larger_half_dp_count": {
+      "finite_bed_count": 3,
+      "minimum": 11.0,
+      "mean": 16.666666666666668,
+      "median": 18.0,
+      "maximum": 21.0,
+      "sample_standard_deviation": 5.131601439446884
+    },
+    "smaller_one_dp_count": {
+      "finite_bed_count": 3,
+      "minimum": 744.0,
+      "mean": 830.0,
+      "median": 867.0,
+      "maximum": 879.0,
+      "sample_standard_deviation": 74.71947537289057
+    },
+    "larger_one_dp_count": {
+      "finite_bed_count": 3,
+      "minimum": 2.0,
+      "mean": 3.6666666666666665,
+      "median": 4.0,
+      "maximum": 5.0,
+      "sample_standard_deviation": 1.5275252316519468
+    },
+    "log_discrimination_route_to_entry": {
+      "finite_bed_count": 3,
+      "minimum": 0.9249200585722095,
+      "mean": 1.031481966116119,
+      "median": 1.0176153697638088,
+      "maximum": 1.1519104700123386,
+      "sample_standard_deviation": 0.11412875883070928
+    },
+    "log_discrimination_entry_to_0p25dp": {
+      "finite_bed_count": 3,
+      "minimum": 0.531314223118935,
+      "mean": 0.7520348547788066,
+      "median": 0.7953831287172302,
+      "maximum": 0.9294072125002549,
+      "sample_standard_deviation": 0.20255570021285355
+    },
+    "log_discrimination_0p25dp_to_0p5dp": {
+      "finite_bed_count": 3,
+      "minimum": 0.3326227347856809,
+      "mean": 0.5006190897994172,
+      "median": 0.5525265236653809,
+      "maximum": 0.6167080109471895,
+      "sample_standard_deviation": 0.1489862319170876
+    },
+    "log_discrimination_0p5dp_to_1dp": {
+      "finite_bed_count": 3,
+      "minimum": 1.004936181891156,
+      "mean": 1.1080144151273394,
+      "median": 1.1235703896638864,
+      "maximum": 1.1955366738269757,
+      "sample_standard_deviation": 0.09624774355474729
+    },
+    "exact_log_discrimination_static_route": {
+      "finite_bed_count": 3,
+      "minimum": 0.07626702301041492,
+      "mean": 0.09237568717480908,
+      "median": 0.09798040836020382,
+      "maximum": 0.10287963015380847,
+      "sample_standard_deviation": 0.014163946816359477
+    },
+    "exact_log_discrimination_route_to_entry": {
+      "finite_bed_count": 3,
+      "minimum": 0.8252206983491213,
+      "mean": 0.9565095631680833,
+      "median": 0.9585931115648445,
+      "maximum": 1.085714879590284,
+      "sample_standard_deviation": 0.13025958888146075
+    },
+    "exact_log_discrimination_entry_to_0p25dp": {
+      "finite_bed_count": 3,
+      "minimum": 0.5313142231189354,
+      "mean": 0.7520348547788069,
+      "median": 0.7953831287172304,
+      "maximum": 0.929407212500255,
+      "sample_standard_deviation": 0.20255570021285335
+    },
+    "exact_log_discrimination_0p25dp_to_0p5dp": {
+      "finite_bed_count": 3,
+      "minimum": 0.33262273478568094,
+      "mean": 0.500619089799417,
+      "median": 0.5525265236653807,
+      "maximum": 0.6167080109471894,
+      "sample_standard_deviation": 0.14898623191708749
+    },
+    "exact_log_discrimination_0p5dp_to_1dp": {
+      "finite_bed_count": 3,
+      "minimum": 1.0049361818911557,
+      "mean": 1.1080144151273392,
+      "median": 1.123570389663886,
+      "maximum": 1.1955366738269757,
+      "sample_standard_deviation": 0.09624774355474737
+    },
+    "fraction_total_log_discrimination_static_route": {
+      "finite_bed_count": 3,
+      "minimum": 0.01986403705556153,
+      "mean": 0.027589476309172672,
+      "median": 0.031052855032518336,
+      "maximum": 0.03185153683943814,
+      "sample_standard_deviation": 0.00670233406382456
+    },
+    "fraction_total_log_discrimination_route_to_entry": {
+      "finite_bed_count": 3,
+      "minimum": 0.2682632978779231,
+      "mean": 0.2801268419966954,
+      "median": 0.2827785817339534,
+      "maximum": 0.2893386463782097,
+      "sample_standard_deviation": 0.010785006783852687
+    },
+    "fraction_total_log_discrimination_entry_to_0p25dp": {
+      "finite_bed_count": 3,
+      "minimum": 0.1727199838642826,
+      "mean": 0.21828783672572824,
+      "median": 0.24007587269162345,
+      "maximum": 0.24206765362127872,
+      "sample_standard_deviation": 0.03947548237348981
+    },
+    "fraction_total_log_discrimination_0p25dp_to_0p5dp": {
+      "finite_bed_count": 3,
+      "minimum": 0.10039777114650895,
+      "mean": 0.1482617551506149,
+      "median": 0.14390764064267894,
+      "maximum": 0.20047985366265683,
+      "sample_standard_deviation": 0.05018291088660982
+    },
+    "fraction_total_log_discrimination_0p5dp_to_1dp": {
+      "finite_bed_count": 3,
+      "minimum": 0.31138208694652736,
+      "mean": 0.32573408981778873,
+      "median": 0.32668532775569936,
+      "maximum": 0.3391348547511395,
+      "sample_standard_deviation": 0.01390081545863658
+    },
+    "fraction_total_log_discrimination_post_entry": {
+      "finite_bed_count": 3,
+      "minimum": 0.679608498589272,
+      "mean": 0.6922836816941319,
+      "median": 0.697357381210485,
+      "maximum": 0.6998851652826388,
+      "sample_standard_deviation": 0.011049553074000488
+    },
+    "fraction_log_discrimination_after_static_route": {
+      "finite_bed_count": 3,
+      "minimum": 0.9681484631605619,
+      "mean": 0.9724105236908273,
+      "median": 0.9689471449674817,
+      "maximum": 0.9801359629444385,
+      "sample_standard_deviation": 0.006702334063824554
+    },
+    "total_log_discrimination_to_one_dp": {
+      "finite_bed_count": 3,
+      "minimum": 3.0761595226666056,
+      "mean": 3.409553610048455,
+      "median": 3.3130489948854502,
+      "maximum": 3.8394523125933104,
+      "sample_standard_deviation": 0.3906901922871151
+    },
+    "exact_log_discrimination_closure_error": {
+      "finite_bed_count": 3,
+      "minimum": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "maximum": 0.0,
+      "sample_standard_deviation": 0.0
+    },
+    "fraction_half_dp_log_discrimination_static_route": {
+      "finite_bed_count": 3,
+      "minimum": 0.028846239226453355,
+      "mean": 0.041046666639272665,
+      "median": 0.046988187008750223,
+      "maximum": 0.047305573682614406,
+      "sample_standard_deviation": 0.010567071749864824
+    },
+    "fraction_half_dp_log_discrimination_route_to_entry": {
+      "finite_bed_count": 3,
+      "minimum": 0.3984218804912487,
+      "mean": 0.41562881078097574,
+      "median": 0.4106465666570528,
+      "maximum": 0.43781798519462567,
+      "sample_standard_deviation": 0.020165077084718357
+    },
+    "fraction_half_dp_log_discrimination_entry_to_0p25dp": {
+      "finite_bed_count": 3,
+      "minimum": 0.25652193689552355,
+      "mean": 0.32377462394897055,
+      "median": 0.35152680322807933,
+      "maximum": 0.3632751317233089,
+      "sample_standard_deviation": 0.05853801109142348
+    },
+    "fraction_half_dp_log_discrimination_0p25dp_to_0p5dp": {
+      "finite_bed_count": 3,
+      "minimum": 0.15191869607331523,
+      "mean": 0.219549898630781,
+      "median": 0.20898039088841447,
+      "maximum": 0.29775060893061334,
+      "sample_standard_deviation": 0.07348824785189538
+    },
+    "fraction_half_dp_log_discrimination_post_entry": {
+      "finite_bed_count": 3,
+      "minimum": 0.5151938277966241,
+      "mean": 0.5433245225797516,
+      "median": 0.5542725458261368,
+      "maximum": 0.5605071941164939,
+      "sample_standard_deviation": 0.024560531377847243
+    },
+    "total_log_discrimination_to_half_dp": {
+      "finite_bed_count": 3,
+      "minimum": 2.07122334077545,
+      "mean": 2.301539194921116,
+      "median": 2.1894786052215642,
+      "maximum": 2.6439156387663347,
+      "sample_standard_deviation": 0.30234466899116746
+    },
+    "half_dp_log_discrimination_closure_error": {
+      "finite_bed_count": 3,
+      "minimum": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "maximum": 0.0,
+      "sample_standard_deviation": 0.0
+    }
+  },
+  "scope": "Variation across independently packed beds; each bed contains one release realization for each size at equal supplied solid volume. The sample standard deviation describes variation among these beds and is not a population confidence interval. A finite log-ratio is left undefined after an observed zero-survival stage; no arbitrary continuity correction is imposed."
+}

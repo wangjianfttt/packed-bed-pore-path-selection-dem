@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:29:59.507236+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_validation_figures.R",
+    "bytes": 33068,
+    "sha256": "061d48c432f2a721d00675a7d10dcf76df12b11be3f25fe51d7c53175208f9f5"
+  },
+  "panel_count": 2,
+  "figure_size_mm": [
+    183,
+    83
+  ],
+  "source_doi": "10.2355/isijinternational.ISIJINT-2020-066",
+  "predefined_reference_group": {
+    "density_kg_per_m3": 2500.0,
+    "kt_over_kn": 0.2857142857142857,
+    "selection_basis": "Common linear-spring DEM relation selected before comparing transit-time errors; not fitted to the six experimental values.",
+    "metrics": {
+      "mae_s": 0.04702733849670124,
+      "rmse_s": 0.05336566924089542,
+      "bias_s": -0.03602401254670839,
+      "pearson_r": 0.39420350511094226,
+      "predicted_mean_s": 0.36230932078662487,
+      "observed_mean_s": 0.3983333333333334,
+      "mean_relative_error_percent": -9.043685158169499
+    }
+  },
+  "scope": "Gravity- and contact-controlled passage through a single three-sphere pore throat; this is not a validation of gas-swept breakthrough curves.",
+  "benchmark_r_validation": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/validation_summary/completed_benchmarks_r_validation.json",
+    "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0",
+    "status": "complete_benchmarks_r_validation",
+    "check_count": 27
+  },
+  "input_sha256": {
+    "transit_times": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_transit_times.csv",
+      "bytes": 3278,
+      "sha256": "efee8ea01a686232cc2053c502b2def780a3d875382afd0aa698763161f7c04d"
+    },
+    "parameter_sensitivity": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_parameter_sensitivity.csv",
+      "bytes": 1089,
+      "sha256": "0e8726c959d2cbdc4b46b78aacabf55c9e5aa19e675601b15db3d618509f5e60"
+    },
+    "validation_summary": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_validation_summary.json",
+      "bytes": 1727,
+      "sha256": "4117d58fc05dfd23963dd81cf3e1fd84ee39c8266f92fa2f01ad1ad32e312231"
+    },
+    "benchmark_r_validation": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/validation_summary/completed_benchmarks_r_validation.json",
+      "bytes": 2659,
+      "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_single_orifice_validation.pdf",
+      "bytes": 23317,
+      "sha256": "4b65293492df7e4861fc14303a561765242df00c43b6dac5e802040d5e37096d"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_single_orifice_validation.eps",
+      "bytes": 101689,
+      "sha256": "05483159eed928ccde8c76f68c07e8f3514f46e36c1c266d800d67b25dd8c69b"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_single_orifice_validation.tiff",
+      "bytes": 311640,
+      "sha256": "638d8d81ffff1108f5c7ada32b1897ef63ba2bb9da86a073a34b080ca23f806f"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_single_orifice_validation.png",
+      "bytes": 150937,
+      "sha256": "1eebafa317ce3cbf4b992176d9d637c86f42c812d8c6d4360f89830e4396dbbe"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_single_orifice_validation.svg",
+      "bytes": 34307,
+      "sha256": "f6619e3432c57d5ff055e5e78a17d5ebcc00a57e8eb679b9091116366dfea2c5"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "bed_count": 3,
+  "bed_seeds": [
+    401,
+    501,
+    601
+  ],
+  "all_beds_same_response_direction": true,
+  "paired_ratio_statistics": {
+    "small_to_large_in_bed_supplied_volume_fraction_ratio": {
+      "minimum": 2.4451530612244903,
+      "mean": 2.9337297953369386,
+      "maximum": 3.2534722222222223,
+      "sample_standard_deviation": 0.42979499064283744
+    },
+    "small_to_large_connectivity_loss_ratio": {
+      "minimum": 2.5786770170377635,
+      "mean": 3.12767115272797,
+      "maximum": 3.436363228837093,
+      "sample_standard_deviation": 0.4766709759958689
+    },
+    "small_to_large_kozeny_carman_resistance_increase_ratio": {
+      "minimum": 3.350617735266455,
+      "mean": 4.711426515304079,
+      "maximum": 6.315597646157322,
+      "sample_standard_deviation": 1.497396204530545
+    },
+    "small_to_large_porosity_loss_x90_m_ratio": {
+      "minimum": 2.314285714285714,
+      "mean": 2.522125504921204,
+      "maximum": 2.7037037037037037,
+      "sample_standard_deviation": 0.19603276773431821
+    }
+  },
+  "entrance_localization": {
+    "small_fraction_within_1mm": {
+      "minimum": 0.5444149243,
+      "mean": 0.5628398677,
+      "maximum": 0.5993968637,
+      "sample_standard_deviation": 0.03165962592424605
+    },
+    "large_fraction_within_1mm": {
+      "minimum": 0.9437330229,
+      "mean": 0.9576017433333334,
+      "maximum": 0.9735099338,
+      "sample_standard_deviation": 0.014992854438007517
+    }
+  },
+  "internal_loading_normalized_response": {
+    "connectivity_loss_amplification": {
+      "minimum": 1.054607606341996,
+      "mean": 1.0654555964618375,
+      "maximum": 1.0855450849591166,
+      "sample_standard_deviation": 0.01741653998334155
+    },
+    "resistance_increase_amplification": {
+      "minimum": 1.370310017970214,
+      "mean": 1.5838722564059173,
+      "maximum": 1.941186896577704,
+      "sample_standard_deviation": 0.3114059527141813
+    },
+    "definition": "Within each bed, the small-to-large structural-response ratio is divided by the corresponding small-to-large ratio of supplied fine-solid volume whose particle centres are inside the packed section."
+  },
+  "connected_void_loss_decomposition": {
+    "direct_void_occupation_contribution": {
+      "minimum": 8.46285e-05,
+      "mean": 0.00019715888333333333,
+      "maximum": 0.0003032468,
+      "sample_standard_deviation": 0.00011037889342459303
+    },
+    "disconnected_void_change_contribution": {
+      "minimum": 7.01e-08,
+      "mean": 4.6705000000000004e-07,
+      "maximum": 1.0158e-06,
+      "sample_standard_deviation": 4.2477245555709005e-07
+    },
+    "direct_occupation_share_of_total": {
+      "minimum": 0.9966611089693217,
+      "mean": 0.9980545116493192,
+      "maximum": 0.9992251494354659,
+      "sample_standard_deviation": 0.0010842115717499936
+    },
+    "maximum_absolute_closure_residual": 3.176373552e-20,
+    "all_loaded_masks_reach_outlet": true,
+    "identity": "connected_void_loss = direct_void_occupation + disconnected_void_change",
+    "sign_convention": "A positive disconnected-void change denotes newly isolated retained void; a negative value denotes preferential occupation of void that was already disconnected in the clean mask."
+  },
+  "uncertainty_scope": "Sample standard deviations describe variation among three independent packed beds and are not population confidence intervals.",
+  "physical_scope": "Numerical-CT geometry and porosity-derived Kozeny-Carman resistance only; no pressure field, adhesion law or two-way gas feedback is solved.",
+  "source_files": {
+    "b401_small": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/b401_small/ct_time_evolution_summary.json",
+      "sha256": "644f9306282d0a1f6cb56f0725101e6957b0af9f56af8f71f2c7d9a646ab50f5"
+    },
+    "b401_large": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/b401_large/ct_time_evolution_summary.json",
+      "sha256": "8e1f1184f67eb20e8288b9958fe862f1184416e600cec0aaf1ffb8e318a44eb0"
+    },
+    "b501_small": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/b501_small/ct_time_evolution_summary.json",
+      "sha256": "912c0d0c9253e82a73c440c1380089e7a85408648bfb5a49ab246ef70856ceed"
+    },
+    "b501_large": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/b501_large/ct_time_evolution_summary.json",
+      "sha256": "8d6604be466d317394d1346f8191449cfc097eb5bb439469d9972af8e9f2218f"
+    },
+    "b601_small": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/b601_small/ct_time_evolution_summary.json",
+      "sha256": "46dc10b5cbfce33cf7e5f51c2001c20e17bdcd062ac5c8e3d76b462bd90386e6"
+    },
+    "b601_large": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/b601_large/ct_time_evolution_summary.json",
+      "sha256": "72292d0200f2a56008b0eb2ce8cde4c8539fd59da9535d80d5771ec711be77b4"
+    }
+  },
+  "raw_input_files": {
+    "b401_large/paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume_type2_7562500.dump": "03ce9d2dccb750e59b93fc5649ffe1b9aea90926d83cfbeda39905af05b7880f",
+    "b401_small/paper1_clogging_df0p1_ug0p5_n3000_type2_15125000.dump": "ac56d7b35c4e986f2469a27b411b21ad2fa798b40a1b6e24399c6af87df7216b",
+    "b501_large/paper1_equal_volume_df0p2_b501_r501_type2_0.dump": "1d78c1ba6411e10f8b939720d443ce694645f1e2b880f8af957c6df48fc64401",
+    "b501_large/paper1_equal_volume_df0p2_b501_r501_type2_7562500.dump": "ec91eb0f369cb47a3962c3c798802f512343bb1456daa1f5967668581a280250",
+    "b501_small/paper1_equal_volume_df0p1_b501_r501_type2_0.dump": "1d78c1ba6411e10f8b939720d443ce694645f1e2b880f8af957c6df48fc64401",
+    "b501_small/paper1_equal_volume_df0p1_b501_r501_type2_15125000.dump": "37026650170f8c997b42841d33751a2d8ec6758a6011d1999b138218c6c54728",
+    "b601_large/paper1_equal_volume_df0p2_b601_r601_type2_0.dump": "acfd23253fb2caf38d2b82202e8af5beeed33b99f14b02c13116f457d4f1f8eb",
+    "b601_large/paper1_equal_volume_df0p2_b601_r601_type2_7562500.dump": "59e65eadb0fea60f61412ae49574c67bc48cf7e78f61c96afaa9ce47991fdb35",
+    "b601_small/paper1_equal_volume_df0p1_b601_r601_type2_0.dump": "acfd23253fb2caf38d2b82202e8af5beeed33b99f14b02c13116f457d4f1f8eb",
+    "b601_small/paper1_equal_volume_df0p1_b601_r601_type2_15125000.dump": "1821cbe98977a6172579fbb3f1663926fc39c14a0082d3b10f6e53475e34d780",
+    "beds/paper1_bed_b401_reequilibrated_stage2_90gpa.data": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+    "beds/paper1_bed_b501_reequilibrated_stage2_90gpa.data": "8e463f8e248f6eb5985892e897259ac1b986fde8296aa8c1f12be9678dd9d577",
+    "beds/paper1_bed_b601_reequilibrated_stage2_90gpa.data": "cb32c3b0ed281c6fdbd4d9d4308f09450e2ee787b2fa6584422660bacb144a16"
+  }
+}

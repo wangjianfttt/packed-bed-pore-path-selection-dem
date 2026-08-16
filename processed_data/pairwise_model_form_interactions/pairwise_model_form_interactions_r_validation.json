@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "status": "complete_pairwise_model_form_r_validation",
+  "backend": "R_only",
+  "terminal_mode": true,
+  "mechanism_id": "M2",
+  "check_count": 17,
+  "checks": {
+    "m2_has_21_metric_rows": true,
+    "m2_has_seven_models_per_state": true,
+    "m2_has_nine_unique_interactions": true,
+    "m2_has_three_robustness_rows": true,
+    "m2_particle_count_is_3000": true,
+    "m2_common_horizon_is_0p04_s": true,
+    "m2_all_21_first_passage_sha_match": true,
+    "m2_all_21_raw_event_counts_match_metrics": true,
+    "m2_all_aggregate_interaction_values_recompute": true,
+    "m2_all_boolean_interaction_values_recompute": true,
+    "m2_all_rmst_directions_recompute": true,
+    "m2_particle_identity_scores_close_to_aggregate_counts": true,
+    "m2_all_condition_robustness_values_recompute": true,
+    "m2_all_condition_robustness_labels_recompute": true,
+    "m2_all_condition_robustness_booleans_recompute": true,
+    "m2_summary_headlines_recompute": true,
+    "m2_summary_scope_stays_descriptive": true
+  },
+  "all_checks_passed": true,
+  "input_sha256": {
+    "metrics": {
+      "path": "results/production/pairwise_model_form_interactions/pairwise_model_form_metrics.csv",
+      "bytes": 22992,
+      "sha256": "b230ae977003201b840de81df042f291288ea4374c42842ea2bb6ff2e3297d2e"
+    },
+    "interactions": {
+      "path": "results/production/pairwise_model_form_interactions/pairwise_model_form_interactions.csv",
+      "bytes": 6026,
+      "sha256": "2158b27447c376a1a340ba6c5c9a3935979c0c641bd0c429703d16600a5749a6"
+    },
+    "condition_robustness": {
+      "path": "results/production/pairwise_model_form_interactions/pairwise_model_form_condition_robustness.csv",
+      "bytes": 1942,
+      "sha256": "4a04b51878362387d6216e1be61cb32ded813049858a91b9e4dd0f9822f80e84"
+    },
+    "summary": {
+      "path": "results/production/pairwise_model_form_interactions/pairwise_model_form_interactions_summary.json",
+      "bytes": 13259,
+      "sha256": "c245f08b8f6ed2343d1fe008e6b014d0b0230d74ec323dbcb6389ab3b15d4789"
+    },
+    "first_passage": {
+      "paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/early_sensitivity_decisions/matched_stokes_reference_analysis/cases/paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2456038,
+        "sha256": "c64e472975b0a9a5243469ccf6d7a33843c98d735d8f87e65792273b35ccb537"
+      },
+      "paper1_drag_sn_df0p0175_ug3_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/finite_re_drag_sensitivity/analysis_results/cases/paper1_drag_sn_df0p0175_ug3_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2456358,
+        "sha256": "1b75444a8d45340f33f1d76de74dce55f6a2b44779d2955513aa7f8ae2981948"
+      },
+      "paper1_drag_vector_df0p0175_ug3_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/vector_stokes_drag_sensitivity/analysis_results/cases/paper1_drag_vector_df0p0175_ug3_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2467599,
+        "sha256": "f160a11504bfe0624b330f2a610ba94101b7176925a25416f3753adb7e9b9c55"
+      },
+      "paper1_dynamic_bed_df0p0175_ug3_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/dynamic_bed_sensitivity/analysis_results/cases/paper1_dynamic_bed_df0p0175_ug3_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2443027,
+        "sha256": "624fddd0ad9a65916722a93e93f7914e524e745e5d832475f01b1c2c4f281d6e"
+      },
+      "paper1_combined_finite_re_full_vector_open_df0p0175_ug3_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/pairwise_model_form_interactions/analysis/combined_finite_re_full_vector/cases/paper1_combined_finite_re_full_vector_open_df0p0175_ug3_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2467024,
+        "sha256": "fdad5ec2cad8c6ea163a51c445cf5d5302b2492354e38c9d41b75fbbd68a8d77"
+      },
+      "paper1_combined_finite_re_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/pairwise_model_form_interactions/analysis/combined_finite_re_dynamic_bed/cases/paper1_combined_finite_re_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2438430,
+        "sha256": "eaf59546343ddf52bf476f940838b5fdbfa63f8c1889d6b918a283006e42da9a"
+      },
+      "paper1_combined_full_vector_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/pairwise_model_form_interactions/analysis/combined_full_vector_dynamic_bed/cases/paper1_combined_full_vector_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2451804,
+        "sha256": "f595407d4fe02e97576837f225a4999a09d7d53640bc48d189f325bed7fc97b4"
+      },
+      "paper1_rescue_open_df0p0225_ug2_b401_r401_t0p12": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/early_sensitivity_decisions/matched_stokes_reference_analysis/cases/paper1_rescue_open_df0p0225_ug2_b401_r401_t0p12/particle_first_passage.csv",
+        "bytes": 2479898,
+        "sha256": "162c639cf14e17607e56f5b60eee5af0c8e4a1a688ec789f1cc1753a5c88ec5e"
+      },
+      "paper1_drag_sn_df0p0225_ug2_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/finite_re_drag_sensitivity/analysis_results/cases/paper1_drag_sn_df0p0225_ug2_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2477585,
+        "sha256": "d737b6c3edccc636852ba66dde854ac29d18c4a1257cecd301dbe8a84937bbe5"
+      },
+      "paper1_drag_vector_df0p0225_ug2_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/vector_stokes_drag_sensitivity/analysis_results/cases/paper1_drag_vector_df0p0225_ug2_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2478937,
+        "sha256": "a4f55fff4b70e347c25be7540f4e44a6d150fca46de75a49faa880dcf7e93c49"
+      },
+      "paper1_dynamic_bed_df0p0225_ug2_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/dynamic_bed_sensitivity/analysis_results/cases/paper1_dynamic_bed_df0p0225_ug2_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2480835,
+        "sha256": "302aacf36927ba49670f8ce1a04cb190ae3db3a3e0487f8eac51d6026286ff0e"
+      },
+      "paper1_combined_finite_re_full_vector_open_df0p0225_ug2_b401_r401_t0p12": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/pairwise_model_form_interactions/analysis/combined_finite_re_full_vector/cases/paper1_combined_finite_re_full_vector_open_df0p0225_ug2_b401_r401_t0p12/particle_first_passage.csv",
+        "bytes": 2474130,
+        "sha256": "23aab8eefeb8399b42fbc0b38fac264c0b4b14b9dc5e1b09e71956c8fcb5e35d"
+      },
+      "paper1_combined_finite_re_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/pairwise_model_form_interactions/analysis/combined_finite_re_dynamic_bed/cases/paper1_combined_finite_re_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12/particle_first_passage.csv",
+        "bytes": 2475012,
+        "sha256": "902e4bd4992b005c907cec6a8b4cf9efed293ff0ec3c2f0f1271459e7d4bc67a"
+      },
+      "paper1_combined_full_vector_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/pairwise_model_form_interactions/analysis/combined_full_vector_dynamic_bed/cases/paper1_combined_full_vector_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12/particle_first_passage.csv",
+        "bytes": 2474630,
+        "sha256": "d299db4e85c47528369e77347b0ee6b06e5a0eac0047284371b9e09e24e1ea94"
+      },
+      "paper1_rescue_open_df0p025_ug1_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/early_sensitivity_decisions/matched_stokes_reference_analysis/cases/paper1_rescue_open_df0p025_ug1_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2505441,
+        "sha256": "9390350d3077b2f283aa5d3ee01fe25b1dcea26355b58902008423c1dc808d08"
+      },
+      "paper1_drag_sn_df0p025_ug1_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/finite_re_drag_sensitivity/analysis_results/cases/paper1_drag_sn_df0p025_ug1_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2500618,
+        "sha256": "25a137c4300d2dad7e899400d168077bbc8a2f160a1e688de222267b91166418"
+      },
+      "paper1_drag_vector_df0p025_ug1_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/vector_stokes_drag_sensitivity/analysis_results/cases/paper1_drag_vector_df0p025_ug1_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2503608,
+        "sha256": "58bc6b0228bd3fc471fc8d3abb7ffca0d913ab30a38eb89bfe561964d96d2bbf"
+      },
+      "paper1_dynamic_bed_df0p025_ug1_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/dynamic_bed_sensitivity/analysis_results/cases/paper1_dynamic_bed_df0p025_ug1_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2504942,
+        "sha256": "2f2751af521e8aa5fe1fba140334acdec9f2352075f742ed1bba152ccc0f02aa"
+      },
+      "paper1_combined_finite_re_full_vector_open_df0p025_ug1_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/pairwise_model_form_interactions/analysis/combined_finite_re_full_vector/cases/paper1_combined_finite_re_full_vector_open_df0p025_ug1_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2499995,
+        "sha256": "6506c9876e036353961c4dd7821d3dc3bf1c5797c7d0811e3a80e264bd2cd2f5"
+      },
+      "paper1_combined_finite_re_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/pairwise_model_form_interactions/analysis/combined_finite_re_dynamic_bed/cases/paper1_combined_finite_re_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2499990,
+        "sha256": "da8bffe27750c8897e42d761abd4e11316c0c83fad70c90978d7b5103d519661"
+      },
+      "paper1_combined_full_vector_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04": {
+        "path": "results/production/pairwise_model_form_interactions/source_first_passage/analysis_results/pairwise_model_form_interactions/analysis/combined_full_vector_dynamic_bed/cases/paper1_combined_full_vector_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04/particle_first_passage.csv",
+        "bytes": 2501694,
+        "sha256": "97d262144cf7ffc7f13ddaa33eadcde0950b56f5f1a6066d2355f2f5d4e9522e"
+      }
+    }
+  },
+  "recomputed": {
+    "condition_count": 3,
+    "model_count_per_condition": 7,
+    "pairwise_contrast_count": 9,
+    "headline": {
+      "pairwise_contrast_count": 9,
+      "maximum_absolute_btc_interaction": 0.0056666666666666671,
+      "maximum_absolute_btc_interaction_particle_count": 17,
+      "interactions_exceeding_one_particle_btc_resolution": 3,
+      "maximum_rmst_interaction_bound_over_horizon": 0.004261096114501102,
+      "rmst_interactions_with_resolved_direction": 3,
+      "btc_interactions_with_particle_level_cancellation": 4,
+      "net_zero_btc_interactions_with_particle_identity_rearrangement": 0,
+      "maximum_particle_interaction_nonzero_contributor_count": 114,
+      "maximum_particle_interaction_cancellation_fraction": 0.96470588235294119,
+      "btc_contrasts_same_nonzero_sign_all_conditions": 0,
+      "btc_contrasts_with_condition_sign_reversal": 2,
+      "maximum_single_condition_share_of_total_absolute_btc_count": 1,
+      "maximum_absolute_leave_one_condition_out_pooled_btc": 0.0028333333333333335,
+      "rmst_contrasts_same_resolved_direction_all_conditions": 0
+    },
+    "interactions": [
+      {
+        "predeclared_role": "high_drive_small_fine",
+        "contrast": "finite_re_x_full_vector",
+        "btc_interaction_particle_count": -5,
+        "btc_interaction": -0.0016666666666666668,
+        "particle_interaction_nonzero_contributor_count": 114,
+        "particle_interaction_cancellation_fraction": 0.95798319327731096,
+        "rmst_interaction_point_s": -1.2757412382630173e-05,
+        "rmst_interaction_lower_s": -5.2492528473044309e-05,
+        "rmst_interaction_upper_s": 3.2460475564446978e-05,
+        "rmst_interaction_direction": "unresolved_at_saved_frame_resolution"
+      },
+      {
+        "predeclared_role": "high_drive_small_fine",
+        "contrast": "finite_re_x_dynamic_bed",
+        "btc_interaction_particle_count": 3,
+        "btc_interaction": 0.001,
+        "particle_interaction_nonzero_contributor_count": 83,
+        "particle_interaction_cancellation_fraction": 0.96470588235294119,
+        "rmst_interaction_point_s": -3.1160685624607998e-05,
+        "rmst_interaction_lower_s": -5.2435693296319641e-05,
+        "rmst_interaction_upper_s": 1.5889932643974036e-05,
+        "rmst_interaction_direction": "unresolved_at_saved_frame_resolution"
+      },
+      {
+        "predeclared_role": "high_drive_small_fine",
+        "contrast": "full_vector_x_dynamic_bed",
+        "btc_interaction_particle_count": 17,
+        "btc_interaction": 0.0056666666666666671,
+        "particle_interaction_nonzero_contributor_count": 111,
+        "particle_interaction_cancellation_fraction": 0.85470085470085466,
+        "rmst_interaction_point_s": -0.00010095745289989688,
+        "rmst_interaction_lower_s": -0.00017044384458004408,
+        "rmst_interaction_upper_s": -4.0281764819363741e-05,
+        "rmst_interaction_direction": "negative_faster_than_additive"
+      },
+      {
+        "predeclared_role": "central_parameter_point",
+        "contrast": "finite_re_x_full_vector",
+        "btc_interaction_particle_count": 1,
+        "btc_interaction": 0.00033333333333333332,
+        "particle_interaction_nonzero_contributor_count": 5,
+        "particle_interaction_cancellation_fraction": 0.80000000000000004,
+        "rmst_interaction_point_s": -9.4673716873744374e-07,
+        "rmst_interaction_lower_s": -1.79210137050273e-06,
+        "rmst_interaction_upper_s": -4.7796369368607872e-07,
+        "rmst_interaction_direction": "negative_faster_than_additive"
+      },
+      {
+        "predeclared_role": "central_parameter_point",
+        "contrast": "finite_re_x_dynamic_bed",
+        "btc_interaction_particle_count": 0,
+        "btc_interaction": 0,
+        "particle_interaction_nonzero_contributor_count": 0,
+        "particle_interaction_cancellation_fraction": 0,
+        "rmst_interaction_point_s": 0,
+        "rmst_interaction_lower_s": 0,
+        "rmst_interaction_upper_s": 0,
+        "rmst_interaction_direction": "unresolved_at_saved_frame_resolution"
+      },
+      {
+        "predeclared_role": "central_parameter_point",
+        "contrast": "full_vector_x_dynamic_bed",
+        "btc_interaction_particle_count": -1,
+        "btc_interaction": -0.00033333333333333332,
+        "particle_interaction_nonzero_contributor_count": 1,
+        "particle_interaction_cancellation_fraction": 0,
+        "rmst_interaction_point_s": 1.3839637412541017e-06,
+        "rmst_interaction_lower_s": 1.1139637412574399e-06,
+        "rmst_interaction_upper_s": 1.8527372163054667e-06,
+        "rmst_interaction_direction": "positive_slower_than_additive"
+      },
+      {
+        "predeclared_role": "low_drive_large_fine",
+        "contrast": "finite_re_x_full_vector",
+        "btc_interaction_particle_count": 0,
+        "btc_interaction": 0,
+        "particle_interaction_nonzero_contributor_count": 0,
+        "particle_interaction_cancellation_fraction": 0,
+        "rmst_interaction_point_s": 0,
+        "rmst_interaction_lower_s": 0,
+        "rmst_interaction_upper_s": 0,
+        "rmst_interaction_direction": "unresolved_at_saved_frame_resolution"
+      },
+      {
+        "predeclared_role": "low_drive_large_fine",
+        "contrast": "finite_re_x_dynamic_bed",
+        "btc_interaction_particle_count": 0,
+        "btc_interaction": 0,
+        "particle_interaction_nonzero_contributor_count": 0,
+        "particle_interaction_cancellation_fraction": 0,
+        "rmst_interaction_point_s": 0,
+        "rmst_interaction_lower_s": 0,
+        "rmst_interaction_upper_s": 0,
+        "rmst_interaction_direction": "unresolved_at_saved_frame_resolution"
+      },
+      {
+        "predeclared_role": "low_drive_large_fine",
+        "contrast": "full_vector_x_dynamic_bed",
+        "btc_interaction_particle_count": 0,
+        "btc_interaction": 0,
+        "particle_interaction_nonzero_contributor_count": 0,
+        "particle_interaction_cancellation_fraction": 0,
+        "rmst_interaction_point_s": 0,
+        "rmst_interaction_lower_s": 0,
+        "rmst_interaction_upper_s": 0,
+        "rmst_interaction_direction": "unresolved_at_saved_frame_resolution"
+      }
+    ],
+    "condition_robustness": [
+      {
+        "contrast": "finite_re_x_full_vector",
+        "pooled_btc_interaction_particle_count": -4,
+        "btc_sign_reversal_across_conditions": true,
+        "maximum_single_condition_share_of_total_absolute_count": 0.83333333333333337,
+        "leave_one_condition_out_pooled_btc_minimum": -0.00083333333333333339,
+        "leave_one_condition_out_pooled_btc_maximum": 0.00016666666666666666
+      },
+      {
+        "contrast": "finite_re_x_dynamic_bed",
+        "pooled_btc_interaction_particle_count": 3,
+        "btc_sign_reversal_across_conditions": false,
+        "maximum_single_condition_share_of_total_absolute_count": 1,
+        "leave_one_condition_out_pooled_btc_minimum": 0,
+        "leave_one_condition_out_pooled_btc_maximum": 0.00050000000000000001
+      },
+      {
+        "contrast": "full_vector_x_dynamic_bed",
+        "pooled_btc_interaction_particle_count": 16,
+        "btc_sign_reversal_across_conditions": true,
+        "maximum_single_condition_share_of_total_absolute_count": 0.94444444444444442,
+        "leave_one_condition_out_pooled_btc_minimum": -0.00016666666666666666,
+        "leave_one_condition_out_pooled_btc_maximum": 0.0028333333333333335
+      }
+    ]
+  },
+  "scope": "R independently recomputes the nine completed M2 interactions from 21 frozen metric rows and 21 SHA-matched first-passage tables, including exact particle-identity cancellation. The result is descriptive for three fixed operating states and adds no population-level significance claim or uncomputed three-factor interaction."
+}

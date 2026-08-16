@@ -1,0 +1,11 @@
+{
+  "source_input": "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed/in.dispersion",
+  "source_input_sha256": "92258bfdce7b3e482f579423a65159e329476fa218e3e9e67324d3a330b2b774",
+  "stage_input": "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed/in.dispersion_stage1",
+  "stage_input_sha256": "c622fd71152dc5164cb708a7dc6eac16492965060e84218d1c5997da2e052df2",
+  "timestep_s": 1e-08,
+  "target_final_step": 80000000,
+  "production_run_steps": 79999999,
+  "stage_end_time_s": 0.8,
+  "full_run_completion_files_preserved": false
+}

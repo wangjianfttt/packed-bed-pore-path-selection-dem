@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "particle_relaxation_time_s": 0.002709750566893425,
+  "stokes_drag_to_weight_ratio": 75.23703504663926,
+  "force_ratio_identity_u_over_g_tau": 75.23703504663926,
+  "vx_normalized_rmse": 1.3985787499503281e-06,
+  "vz_normalized_rmse": 6.599957902381715e-17,
+  "x_normalized_rmse": 9.736060374562474e-07,
+  "z_normalized_rmse": 2.6707478858788936e-05,
+  "sample_count": 151,
+  "passed": true,
+  "interpretation": "Implementation and scale-identity check only; not packed-bed or gas-phase validation."
+}

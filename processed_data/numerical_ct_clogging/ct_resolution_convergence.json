@@ -1,0 +1,65 @@
+{
+  "status": "complete_resolution_envelope",
+  "case_count": 2,
+  "voxel_sizes_um": [
+    100.0,
+    50.0,
+    25.0
+  ],
+  "predeclared_absolute_tolerances": {
+    "baseline_porosity": 0.01,
+    "combined_porosity": 0.01,
+    "connectivity_loss": 0.01,
+    "mean_local_porosity_loss": 0.01,
+    "max_local_porosity_loss": 0.05,
+    "max_axial_connected_area_loss": 0.05,
+    "bottleneck_connected_area_loss": 0.05,
+    "kozeny_carman_viscous_resistance_ratio": 0.05
+  },
+  "maximum_absolute_differences_50_to_25um": {
+    "baseline_porosity": 0.001207574178942239,
+    "combined_porosity": 0.001226043973799551,
+    "connectivity_loss": 0.00010334931084711105,
+    "mean_local_porosity_loss": 4.873226546762131e-05,
+    "max_local_porosity_loss": 0.0006806624667260452,
+    "max_axial_connected_area_loss": 0.002905833654692415,
+    "bottleneck_connected_area_loss": 0.0003966419817547362,
+    "kozeny_carman_viscous_resistance_ratio": 0.00024098986418286117
+  },
+  "all_50um_metrics_within_tolerance": true,
+  "cases": [
+    {
+      "run_id": "paper1_clogging_df0p1_ug0p5_n30000",
+      "df_over_dp": 0.1,
+      "debris_total_number": 30000,
+      "absolute_differences_50_to_25um": {
+        "baseline_porosity": 0.001207574178942239,
+        "combined_porosity": 0.001226043973799551,
+        "connectivity_loss": 0.00010334931084711105,
+        "mean_local_porosity_loss": 4.873226546762131e-05,
+        "max_local_porosity_loss": 0.0006806624667260452,
+        "max_axial_connected_area_loss": 0.002905833654692415,
+        "bottleneck_connected_area_loss": 0.0001883860268679198,
+        "kozeny_carman_viscous_resistance_ratio": 0.00024098986418286117
+      },
+      "passed": true
+    },
+    {
+      "run_id": "paper1_clogging_df0p2_ug0p5_n30000",
+      "df_over_dp": 0.2,
+      "debris_total_number": 30000,
+      "absolute_differences_50_to_25um": {
+        "baseline_porosity": 0.001207574178942239,
+        "combined_porosity": 0.0012099766698927539,
+        "connectivity_loss": 1.7202339149912597e-05,
+        "mean_local_porosity_loss": 1.0345109821225393e-05,
+        "max_local_porosity_loss": 0.00043918745689267014,
+        "max_axial_connected_area_loss": 0.00043918745689267014,
+        "bottleneck_connected_area_loss": 0.0003966419817547362,
+        "kozeny_carman_viscous_resistance_ratio": 8.25662964947238e-05
+      },
+      "passed": true
+    }
+  ],
+  "interpretation": "Grid-sensitivity evidence for numerical-CT geometry, connected void and a porosity-derived resistance proxy; not a solved pressure-drop result."
+}

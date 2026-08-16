@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "status": "axial_baseline_retained",
+  "decision": "retain_axial_baseline",
+  "activation_required": false,
+  "paired_case_count": 3,
+  "contingency_case_count": 35,
+  "limits": {
+    "max_abs_delta_btc": 0.05,
+    "max_abs_relative_rmst_change": 0.15
+  },
+  "observed": {
+    "max_abs_delta_btc": 0.0133333333333333,
+    "max_abs_relative_rmst_change": 0.0046266995732671
+  },
+  "terminal_evidence": {
+    "expected_particle_count": 3000,
+    "comparison_horizon_s": 0.04,
+    "event_informative_case_count": 2,
+    "zero_event_pair_count": 1,
+    "case_diagnostics": [
+      {
+        "df_over_dp": 0.0175,
+        "gas_velocity_m_s": 3.0,
+        "predeclared_role": "high_drive_small_fine",
+        "reference_crossing_events": 24,
+        "candidate_crossing_events": 64,
+        "delta_btc": 0.0133333333333333,
+        "relative_rmst_change_lower_endpoint": -0.0046266995732671,
+        "relative_rmst_change_upper_endpoint": -0.0042394099588795,
+        "max_abs_relative_rmst_change": 0.0046266995732671,
+        "outlet_event_informative": true
+      },
+      {
+        "df_over_dp": 0.0225,
+        "gas_velocity_m_s": 2.0,
+        "predeclared_role": "central_parameter_point",
+        "reference_crossing_events": 0,
+        "candidate_crossing_events": 2,
+        "delta_btc": 0.0006666666666666,
+        "relative_rmst_change_lower_endpoint": -9.813908011269593e-05,
+        "relative_rmst_change_upper_endpoint": -8.617752167793441e-05,
+        "max_abs_relative_rmst_change": 9.813908011269593e-05,
+        "outlet_event_informative": true
+      },
+      {
+        "df_over_dp": 0.025,
+        "gas_velocity_m_s": 1.0,
+        "predeclared_role": "low_drive_large_fine",
+        "reference_crossing_events": 0,
+        "candidate_crossing_events": 0,
+        "delta_btc": 0.0,
+        "relative_rmst_change_lower_endpoint": 0.0,
+        "relative_rmst_change_upper_endpoint": 0.0,
+        "max_abs_relative_rmst_change": 0.0,
+        "outlet_event_informative": false
+      }
+    ]
+  },
+  "activation_reasons": [],
+  "comparison_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/vector_stokes_drag_sensitivity/analysis_results/comparison/vector_stokes_drag_paired_differences.csv",
+  "comparison_sha256": "55a7fed101ddcd4286981f19d125ecc93ba3eb10d6670017dbb2492b26e0c0ea",
+  "contingency_manifest_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/full_vector_formal_contingency/full_vector_formal_manifest.csv",
+  "contingency_manifest_sha256": "7be1136a4f6137ee884352091b3eae934bf950e101b098765a723752d1b6375e",
+  "decided_at_utc": "2026-07-26T00:19:25.777678+00:00"
+}

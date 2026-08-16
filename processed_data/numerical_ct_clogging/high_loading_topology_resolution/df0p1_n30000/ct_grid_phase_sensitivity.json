@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "status": "complete_terminal_ct_grid_phase_sensitivity",
+  "case_label": "b401_df0p1_n30000",
+  "source_timestep": 25125000,
+  "source_frame_fine_particle_count": 30000,
+  "fine_particles_intersecting_physical_ct_domain": 15615,
+  "voxel_size_um": 50.0,
+  "physical_box_sizes_mm": [
+    0.2,
+    0.4,
+    0.8,
+    1.6,
+    3.2
+  ],
+  "physical_domain_m": [
+    0.045,
+    0.015,
+    0.013072137558885437
+  ],
+  "grid_phase_definition": "Nominal voxel centres plus the eight Cartesian combinations of safe axis-wise +/- one-quarter-voxel shifts. Clean and loaded masks share the same phase and voxel count.",
+  "phase_offsets_m": {
+    "nominal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "phase_mmm": [
+      -1.2499999999999999e-05,
+      -1.2499999999999999e-05,
+      -1.2499999999999999e-05
+    ],
+    "phase_mmp": [
+      -1.2499999999999999e-05,
+      -1.2499999999999999e-05,
+      1.2499999999999999e-05
+    ],
+    "phase_mpm": [
+      -1.2499999999999999e-05,
+      1.2499999999999999e-05,
+      -1.2499999999999999e-05
+    ],
+    "phase_mpp": [
+      -1.2499999999999999e-05,
+      1.2499999999999999e-05,
+      1.2499999999999999e-05
+    ],
+    "phase_pmm": [
+      1.2499999999999999e-05,
+      -1.2499999999999999e-05,
+      -1.2499999999999999e-05
+    ],
+    "phase_pmp": [
+      1.2499999999999999e-05,
+      -1.2499999999999999e-05,
+      1.2499999999999999e-05
+    ],
+    "phase_ppm": [
+      1.2499999999999999e-05,
+      1.2499999999999999e-05,
+      -1.2499999999999999e-05
+    ],
+    "phase_ppp": [
+      1.2499999999999999e-05,
+      1.2499999999999999e-05,
+      1.2499999999999999e-05
+    ]
+  },
+  "void_connectivity_definition": "6-neighbour face connectivity for foreground void with complementary 26-neighbour connectivity for the non-void phase",
+  "domain_boundary_convention": "Finite clipped physical domain; exterior voxels are not added and domain faces are not counted as pore-solid interface",
+  "box_partition_convention": "At each scale, nonempty-box counts are averaged over the eight Cartesian combinations of zero and half-box origin shifts; incomplete domain-edge boxes are padded only with false exterior values",
+  "source_provenance": {
+    "bed_data": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+    "bed_data_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+    "fine_dump": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/cloud_completed_trajectory_job_18388/paper1_clogging_df0p1_ug0p5_n30000/paper1_clogging_df0p1_ug0p5_n30000_type2_25125000.dump",
+    "fine_dump_sha256": "04241cfb9a530b3c50305f24de048fb9d4b726c5f9557fec51a9e419281730c3",
+    "analysis_script_sha256": "692c8d6d003dc08e4d87394dadc22d99f93d71cc79d47ee16facca0f59a69ff9",
+    "transport_audit_sha256": "0c0eb53c5367ce74b9f4a230569ed95f95ab3f15cecf8b057486b33d2db97118",
+    "inserted_count_final": 30000,
+    "in_domain_fine_count_final": 30000,
+    "removed_count_final": 0,
+    "inventory_balance_closed": true
+  },
+  "phase_count": 9,
+  "predeclared_grid_phase_stability_limits": {
+    "interface_relative_spread_max": 0.15,
+    "euler_absolute_spread_max_percentage_points": 0.5,
+    "euler_relative_spread_max": 0.25,
+    "interface_fit_r2_minimum": 0.99
+  },
+  "interface_same_sign_all_phases": true,
+  "interface_relative_spread": 0.13527584207164406,
+  "minimum_interface_fit_r2": 0.9994919095583438,
+  "interface_grid_phase_stable": true,
+  "euler_same_sign_all_phases": true,
+  "clean_loaded_euler_same_nonzero_sign_all_phases": true,
+  "euler_absolute_spread_percentage_points": 4.840772376039109,
+  "euler_relative_spread": 0.42948144633898927,
+  "euler_grid_phase_stable": false,
+  "decision": "interface_response_grid_phase_stable_euler_phase_sensitive",
+  "interpretation_scope": "Terminal numerical grid-phase sensitivity bound to a completed particle-balance record. It complements, but does not replace, the 25/50/100 micrometre resolution comparison.",
+  "nominal_reference_check": {
+    "reference_json": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_resolution/df0p1_n30000/ct_topology_resolution.json",
+    "reference_json_sha256": "8f45e8e5776148a4b6a2f9e54bfdefc9e30313d9cbaac6c06f713e52b27a9572",
+    "checks": {
+      "shape_matches": true,
+      "clean_euler_matches": true,
+      "loaded_euler_matches": true,
+      "interface_delta_matches": true
+    },
+    "all_checks_passed": true
+  }
+}

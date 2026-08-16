@@ -1,0 +1,2 @@
+run_id,fine_particle_diameter_over_bed_diameter,bed_id,particle_id,first_crossing_time_s,first_crossing_position_resolved,nearest_confining_wall,nearest_wall_clearance_over_dp,within_0p5dp_of_wall,within_1dp_of_wall
+paper1_rescue_open_df0p02_ug2_b501_r401_t0p04,0.02,b501,11582,0.03807,True,z_low,0.0,True,True

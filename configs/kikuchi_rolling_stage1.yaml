@@ -1,0 +1,46 @@
+benchmark_root: /data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/published_dispersion_benchmark_kikuchi_rolling_v1
+paper_root: /data1/wangjian/fractional_dem_project/papers/paper1_dem_breakthrough/paper1_rescue_revision
+analysis_script: /data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_scripts/analyze_published_dispersion_benchmark.py
+stability_script: /data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_scripts/assess_kikuchi_profile_stability.py
+bed_integrity_script: /data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_scripts/assess_kikuchi_bed_integrity.py
+liggghts_binary: /data1/wangjian/fractional_dem_project/build/liggghts_kikuchi_20260720/src/lmp_mpi_ubuntu-22.04_kikuchi
+liggghts_binary_sha256: aae021e8d1aee713222a252181bd6a5ca26d0fad3c19e31c0709adb1aa86b916
+bed_case: kikuchi2015_bed_b401
+transport_case: kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed
+transport_stage_end_time_s: 0.8
+dynamic_extension_end_time_s: 1.2
+minimum_post_feed_time_s: 0.6
+bed_mpi_ranks: 4
+transport_mpi_ranks: 3
+maximum_active_liggghts_jobs: 12
+maximum_one_minute_load: 180.0
+poll_seconds: 600
+nice_level: 10
+profile_stability:
+  earlier_cumulative_fraction: 0.8
+  minimum_crossing_events: 600
+  maximum_total_variation_distance: 0.03
+  maximum_wasserstein_distance_mm: 1.0
+  maximum_mean_radius_change_mm: 1.0
+  maximum_outside_50mm_fraction_change: 0.01
+  maximum_experiment_nrmse: 0.20
+  minimum_experiment_correlation: 0.80
+bed_treatment_sensitivity:
+  maximum_total_variation_distance: 0.05
+  maximum_wasserstein_distance_mm: 1.5
+  maximum_mean_radius_change_mm: 1.5
+bed_integrity:
+  expected_particle_count: 813
+  minimum_late_snapshots: 5
+  wall_radius_m: 0.05
+  floor_z_m: 0.0
+  bed_particle_diameter_m: 0.01
+  gravity_m_s2: 9.81
+  minimum_packing_fraction: 0.45
+  maximum_packing_fraction: 0.68
+  maximum_rms_velocity_over_sqrt_gdp: 0.01
+  maximum_peak_velocity_over_sqrt_gdp: 0.05
+  maximum_relative_bed_height_span: 0.01
+  maximum_mean_displacement_over_dp: 0.01
+  boundary_tolerance_m: 1.0e-6
+  maximum_boundary_violation_fraction: 0.0

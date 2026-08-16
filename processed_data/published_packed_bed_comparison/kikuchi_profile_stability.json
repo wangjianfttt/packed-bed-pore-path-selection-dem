@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "scope": "collection-conditional radial-shape convergence; not absolute recovery validation",
+  "run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+  "crossing_event_count": 2833,
+  "minimum_crossing_events": 600,
+  "enough_crossing_events": true,
+  "earlier_cumulative_fraction": 0.8,
+  "earlier_crossing_event_count": 2266,
+  "profile_drift": {
+    "total_variation_distance": 0.018795004905306865,
+    "wasserstein_distance_mm": 0.425041178719228,
+    "mean_radius_change_mm": 0.42504117871922276,
+    "outside_50mm_fraction_change": 0.0,
+    "earlier_mean_radius_mm": 16.716681376875552,
+    "final_mean_radius_mm": 17.141722555594775,
+    "earlier_outside_50mm_fraction": 0.0,
+    "final_outside_50mm_fraction": 0.0
+  },
+  "stability_bounds": {
+    "total_variation_distance": 0.03,
+    "wasserstein_distance_mm": 1.0,
+    "absolute_mean_radius_change_mm": 1.0,
+    "absolute_outside_50mm_fraction_change": 0.01
+  },
+  "profile_stability_passed": true,
+  "experiment_shape_nrmse": 0.2359219666494894,
+  "experiment_shape_correlation": 0.9556063912641354,
+  "experiment_shape_agreement_passed": false,
+  "recommended_next_action": "stop_parameter_matrix_and_report_bounded_disagreement",
+  "recommended_next_action_reason": "stable_profile_disagrees_with_experimental_shape",
+  "profile_based_parameter_tuning_allowed": false
+}

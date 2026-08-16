@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "status": "outcome_blind_analysis_locked",
+  "locked_at": "2026-07-25T16:38:38+08:00",
+  "lock_state": {
+    "maximum_new_case_step_observed": 10000,
+    "first_scheduled_transport_dump_step": 1620000,
+    "outlet_or_terminal_result_seen": false
+  },
+  "comparison_horizon_s": 0.04,
+  "expected_particle_count": 3000,
+  "factors": {
+    "finite_re": "instantaneous-slip Schiller-Naumann correction",
+    "full_vector": "three-component one-way drag",
+    "dynamic_bed": "contacting mobile bed instead of a frozen skeleton"
+  },
+  "models": {
+    "baseline": [],
+    "finite_re": ["finite_re"],
+    "full_vector": ["full_vector"],
+    "dynamic_bed": ["dynamic_bed"],
+    "finite_re_full_vector": ["finite_re", "full_vector"],
+    "finite_re_dynamic_bed": ["finite_re", "dynamic_bed"],
+    "full_vector_dynamic_bed": ["full_vector", "dynamic_bed"]
+  },
+  "pairwise_contrasts": [
+    {
+      "label": "finite_re_x_full_vector",
+      "factor_a": "finite_re",
+      "factor_b": "full_vector",
+      "single_a": "finite_re",
+      "single_b": "full_vector",
+      "combined": "finite_re_full_vector"
+    },
+    {
+      "label": "finite_re_x_dynamic_bed",
+      "factor_a": "finite_re",
+      "factor_b": "dynamic_bed",
+      "single_a": "finite_re",
+      "single_b": "dynamic_bed",
+      "combined": "finite_re_dynamic_bed"
+    },
+    {
+      "label": "full_vector_x_dynamic_bed",
+      "factor_a": "full_vector",
+      "factor_b": "dynamic_bed",
+      "single_a": "full_vector",
+      "single_b": "dynamic_bed",
+      "combined": "full_vector_dynamic_bed"
+    }
+  ],
+  "conditions": [
+    {
+      "role": "high_drive_small_fine",
+      "df_over_dp": 0.0175,
+      "gas_velocity_m_s": 3.0,
+      "run_ids": {
+        "baseline": "paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04",
+        "finite_re": "paper1_drag_sn_df0p0175_ug3_b401_r401_t0p04",
+        "full_vector": "paper1_drag_vector_df0p0175_ug3_b401_r401_t0p04",
+        "dynamic_bed": "paper1_dynamic_bed_df0p0175_ug3_b401_r401_t0p04",
+        "finite_re_full_vector": "paper1_combined_finite_re_full_vector_open_df0p0175_ug3_b401_r401_t0p04",
+        "finite_re_dynamic_bed": "paper1_combined_finite_re_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04",
+        "full_vector_dynamic_bed": "paper1_combined_full_vector_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04"
+      }
+    },
+    {
+      "role": "central_parameter_point",
+      "df_over_dp": 0.0225,
+      "gas_velocity_m_s": 2.0,
+      "run_ids": {
+        "baseline": "paper1_rescue_open_df0p0225_ug2_b401_r401_t0p12",
+        "finite_re": "paper1_drag_sn_df0p0225_ug2_b401_r401_t0p04",
+        "full_vector": "paper1_drag_vector_df0p0225_ug2_b401_r401_t0p04",
+        "dynamic_bed": "paper1_dynamic_bed_df0p0225_ug2_b401_r401_t0p04",
+        "finite_re_full_vector": "paper1_combined_finite_re_full_vector_open_df0p0225_ug2_b401_r401_t0p12",
+        "finite_re_dynamic_bed": "paper1_combined_finite_re_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12",
+        "full_vector_dynamic_bed": "paper1_combined_full_vector_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12"
+      }
+    },
+    {
+      "role": "low_drive_large_fine",
+      "df_over_dp": 0.025,
+      "gas_velocity_m_s": 1.0,
+      "run_ids": {
+        "baseline": "paper1_rescue_open_df0p025_ug1_b401_r401_t0p04",
+        "finite_re": "paper1_drag_sn_df0p025_ug1_b401_r401_t0p04",
+        "full_vector": "paper1_drag_vector_df0p025_ug1_b401_r401_t0p04",
+        "dynamic_bed": "paper1_dynamic_bed_df0p025_ug1_b401_r401_t0p04",
+        "finite_re_full_vector": "paper1_combined_finite_re_full_vector_open_df0p025_ug1_b401_r401_t0p04",
+        "finite_re_dynamic_bed": "paper1_combined_finite_re_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04",
+        "full_vector_dynamic_bed": "paper1_combined_full_vector_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04"
+      }
+    }
+  ],
+  "interpretation": {
+    "btc_interaction": "combined - single_a - single_b + baseline",
+    "rmst_interaction_interval": "[L_combined-U_a-U_b+L_baseline, U_combined-L_a-L_b+U_baseline]",
+    "btc_resolution_rule": "report whether the exact interaction exceeds one particle out of 3000",
+    "rmst_direction_rule": "report a direction only when the propagated saved-frame interval excludes zero",
+    "inference_scope": "exact matched-trajectory decomposition; not a population-level statistical interaction test",
+    "three_factor_scope": "not estimated because the three-factor combined trajectories are outside the launched nine-case set"
+  }
+}

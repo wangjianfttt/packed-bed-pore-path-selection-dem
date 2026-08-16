@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:30:13.975826+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_mechanism_figures.R",
+    "bytes": 63555,
+    "sha256": "cc6f667df122b78988bec8ab966c676a2969ebcd8704515156dbb76f5801bf4e"
+  },
+  "panel_count": 3,
+  "model_count": 7,
+  "baseline_case_count": 25,
+  "scope": "Case-wise and held-out predictive comparisons plus direct near-equal force-ratio contrasts; the figure does not claim a universal scalar threshold.",
+  "input_sha256": {
+    "baseline_matrix": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/tables/open_outlet_baseline_matrix.csv",
+      "bytes": 76280,
+      "sha256": "bb41fd49b5882d6cc17e95b805459de534bcd15a714c225fb51d4a84de3e0fb2"
+    },
+    "model_comparison": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/tables/mechanistic_model_comparison.json",
+      "bytes": 64183,
+      "sha256": "e3cb43f39fbc23b1726bdc3bb186b33533191a0b148498b849fe345e0f7f192f"
+    },
+    "near_equal_force_ratio_pairs": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/tables/open_outlet_near_equal_fdw_pairs.csv",
+      "bytes": 3458,
+      "sha256": "84542bbba73c62df6707bf697e7f44d0ad81db8c2a5514df27e4639682143362"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/mechanistic_descriptor_comparison.pdf",
+      "bytes": 46631,
+      "sha256": "d1a8616dd570cec08d5e48d58b6e2b85fb038c4e748b9751629dfd5b7a429378"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/mechanistic_descriptor_comparison.eps",
+      "bytes": 168271,
+      "sha256": "653906c8d5c71d7f67008240b58d090d41a98ddc2eb42fecc90c8bc68e170db9"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/mechanistic_descriptor_comparison.tiff",
+      "bytes": 591218,
+      "sha256": "f87744c53874be4d81b4365788a1234b9cf95db899b6c59d97aac104d5f31790"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/mechanistic_descriptor_comparison.png",
+      "bytes": 225263,
+      "sha256": "a08b65ba6c38f59b8a4caeb14a4dc160304f97fa53c34efc2fd1015f2c00e5db"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/open_outlet_evidence/figures/mechanistic_descriptor_comparison.svg",
+      "bytes": 60471,
+      "sha256": "3d53661de43be15ab33bf65bffc0f85b3b2283458995f264040dd5db28550a05"
+    }
+  }
+}

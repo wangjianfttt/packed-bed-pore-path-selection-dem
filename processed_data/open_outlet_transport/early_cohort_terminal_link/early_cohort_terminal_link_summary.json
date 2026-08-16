@@ -1,0 +1,49 @@
+{
+  "status": "terminal_link_available",
+  "scope": "Case-level descriptive linkage of early leading cohorts to later first passage; particle outcomes are correlated and no particle-level confidence interval or significance test is reported.",
+  "case_time_rows": 7,
+  "by_early_time": [
+    {
+      "early_time_s": 0.00648,
+      "case_count": 7,
+      "informative_case_count": 3,
+      "median_case_level_enrichment": 2.348993288590604,
+      "case_level_enrichment_range": [
+        1.2578616352201257,
+        4.642857142857143
+      ]
+    }
+  ],
+  "first_passage_sources": [
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p0225_ug2_b401_r401_t0p12/particle_first_passage.csv",
+      "sha256": "67528dd12cd35eb7ac08e4b1eec4a0b70911e891aefa5668d41983a49c2c03fe"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p0225_ug2_b401_r501_t0p12/particle_first_passage.csv",
+      "sha256": "87b4c4da324765202f94b0ef3a6b9513b46d8b3bb87c992fb5c3037bdd3c83f4"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p0225_ug2_b401_r601_t0p12/particle_first_passage.csv",
+      "sha256": "4725f00ab8c67128f75ee9bd2152dd697d8c9cd88695d18e4690062eed6dce1e"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p0225_ug2_b401_r701_t0p04/particle_first_passage.csv",
+      "sha256": "a978d8c4ed29ca3f532ce1d44010edcc3653c0fe2e208713167232a0b6b6fc98"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p0225_ug2_b401_r801_t0p04/particle_first_passage.csv",
+      "sha256": "4377ee3c7358c5c977c804e0c896f3558df8b1c9898f0f890eed3a68a48ead5c"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p0225_ug2_b501_r401_t0p04/particle_first_passage.csv",
+      "sha256": "4c8d10709e116484567a2d039c24b06582edb5ce2730b304e61e92d2c02ae275"
+    },
+    {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_cohort_terminal_link/analysis_root/cases/paper1_rescue_open_df0p0225_ug2_b601_r401_t0p04/particle_first_passage.csv",
+      "sha256": "111c72bbd08bd8a672c51cffef3d7f7c4ce99ab3beed61d148f82a99ac685dc6"
+    }
+  ],
+  "membership": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_leading_cohort_membership.csv",
+  "membership_sha256": "bd3c372f757727da461a973e2c6464c55002c7f1a3225ec19767db43f1e20824"
+}

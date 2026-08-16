@@ -1,0 +1,14 @@
+{
+  "target_restitution": 0.5,
+  "measured_restitution": 0.49998253894999994,
+  "absolute_error": 1.7461050000056044e-05,
+  "relative_error": 3.492210000011209e-05,
+  "approach_relative_speed_m_s": 0.2,
+  "rebound_relative_speed_m_s": 0.09999650779,
+  "first_contact_timestep": 994,
+  "last_contact_timestep": 1152,
+  "samples": 3001,
+  "limit_force": true,
+  "input_restitution": 0.43624,
+  "dt_s": 5e-10
+}

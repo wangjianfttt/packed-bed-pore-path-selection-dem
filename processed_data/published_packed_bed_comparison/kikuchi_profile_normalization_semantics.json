@@ -1,0 +1,32 @@
+{
+  "status": "source_normalization_semantics_bounded",
+  "doi": "10.2355/isijinternational.55.1313",
+  "equation": 5,
+  "reported_denominator_phrase": "Total amount of powder",
+  "experimental_profile_area_integral": 0.9941343963553533,
+  "experimental_profile_area_integral_digitization_range": [
+    0.9310364464692485,
+    1.0572323462414581
+  ],
+  "published_dem_profile_area_integral": 0.950113895216401,
+  "published_dem_profile_area_integral_digitization_range": [
+    0.8870159453302963,
+    1.0132118451025058
+  ],
+  "terminal_collection_fraction_reported": false,
+  "post_feed_observation_time_reported": false,
+  "terminal_collection_fraction_identifiable_from_source": false,
+  "mathematical_alternatives": {
+    "total_collected_denominator": "The area integral is unity by definition apart from digitization.",
+    "total_supplied_denominator": "The area integral equals the fraction recovered on the reported collection sites."
+  },
+  "required_interpretation": "Because the source does not identify the denominator as supplied mass and does not report terminal recovery or observation time, Eq. (5) cannot be used to infer a 95% breakthrough fraction. The published curve supports a comparison of radial dispersion conditional on collection. Present-run crossing and retained fractions must be reported separately and cannot be externally validated from this figure.",
+  "source_files": {
+    "pdf": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/source/kikuchi2015_isij_55_1313.pdf",
+    "pdf_sha256": "f50547be73b3dc87efa0c9c2bd762827e2ff8a306259dcc6a7db483cf55319d7",
+    "experiment_profile": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/kikuchi2015_digitized_profile.csv",
+    "experiment_profile_sha256": "4dde00fb6d9acbec6573c38050b71b223181dac3e59069daa173fd2f87e60610",
+    "published_dem_profile": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/kikuchi2015_digitized_calculation_profile.csv",
+    "published_dem_profile_sha256": "5177919bf9afa36a4cf769a2f9b4510ca3bfc5405612f172d4f4876b3ddcfef6"
+  }
+}

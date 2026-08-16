@@ -1,0 +1,198 @@
+{
+  "source_doi": "10.2355/isijinternational.55.1313",
+  "source_table": "Kikuchi et al. (2015), Tables 1 and 2 and Section 3",
+  "exact_source_match_count": 12,
+  "exact_source_match_required": 12,
+  "rows": [
+    {
+      "parameter": "source.doi",
+      "source_value": "10.2355/isijinternational.55.1313",
+      "model_value": "10.2355/isijinternational.55.1313",
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "source.figure",
+      "source_value": 4,
+      "model_value": 4,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "particles.bed_number",
+      "source_value": 813,
+      "model_value": 813,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "particles.bed_diameter_m",
+      "source_value": 0.01,
+      "model_value": 0.01,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "particles.fine_diameter_m",
+      "source_value": 0.0005,
+      "model_value": 0.0005,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "particles.density_kg_m3",
+      "source_value": 3950.0,
+      "model_value": 3950.0,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "contact.youngs_modulus_pa",
+      "source_value": 400000000000.0,
+      "model_value": 400000000000.0,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "contact.poisson_ratio",
+      "source_value": 0.24,
+      "model_value": 0.24,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "contact.friction",
+      "source_value": 0.5,
+      "model_value": 0.5,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "contact.rolling_friction",
+      "source_value": 0.1,
+      "model_value": 0.1,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "feeding.mass_rate_kg_s",
+      "source_value": 0.015,
+      "model_value": 0.015,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "geometry.bed_height_target_m",
+      "source_value": 0.1,
+      "model_value": 0.1,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "geometry.feed_radius_m",
+      "source_status": "derived from the reported 7 mm funnel-stem inner diameter",
+      "source_value": 0.0035,
+      "model_value": 0.0035,
+      "classification": "source_derived_geometric_scale",
+      "passed": true
+    },
+    {
+      "parameter": "geometry.source_outlet_clearance_m",
+      "source_status": "reported tube outlet 10 mm above the packed-bed top",
+      "source_value": 0.01,
+      "model_value": 0.01,
+      "classification": "source_reported_exact_match",
+      "passed": true
+    },
+    {
+      "parameter": "integration.transport_dt_s",
+      "source_value_s": 1e-06,
+      "model_value_s": 1e-08,
+      "classification": "declared_conservative_numerical_refinement",
+      "reason": "The source timestep is reduced for the present solver and stiff-contact stability audit.",
+      "passed": true
+    },
+    {
+      "parameter": "integration.bed_dt_s",
+      "source_value_s": 1e-05,
+      "model_value_s": 2e-07,
+      "classification": "declared_conservative_numerical_refinement",
+      "reason": "The source timestep is reduced for the present solver and stiff-contact stability audit.",
+      "passed": true
+    },
+    {
+      "parameter": "contact.restitution_values",
+      "source_status": "not reported",
+      "model_values": [
+        0.3,
+        0.5,
+        0.7
+      ],
+      "classification": "predeclared_sensitivity_not_source_match",
+      "passed": true
+    },
+    {
+      "parameter": "contact.characteristic_velocity_values_m_s",
+      "source_status": "not reported for the Hooke implementation",
+      "model_values": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "classification": "predeclared_sensitivity_not_source_match",
+      "passed": true
+    },
+    {
+      "parameter": "feeding.insertion_algorithm_velocity_and_funnel_wall",
+      "source_status": "The source reports a funnel-shaped DEM wall and apparatus dimensions, but not the DEM insertion algorithm, insertion-region height, or initial velocity.",
+      "model_values": {
+        "algorithm": "liggghts_insert_rate_region",
+        "initial_velocity_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feed_region_height_m": 0.02,
+        "funnel_wall_implemented": false
+      },
+      "classification": "declared_source_geometry_approximation_requiring_sensitivity",
+      "passed": true
+    },
+    {
+      "parameter": "geometry.collection_boundary",
+      "source_status": "The source counts particles that passed the bed bottom; the post-crossing numerical boundary treatment is not reported.",
+      "model_values": {
+        "counting_plane_m": 0.0,
+        "domain_z_min_m": -0.02,
+        "open_collector": true
+      },
+      "classification": "declared_collection_boundary_interpretation",
+      "reason": "First passage is counted at z=0 and crossed particles leave without a rebound wall that could alter later arrivals.",
+      "passed": true
+    },
+    {
+      "parameter": "geometry.cylinder_radius_m",
+      "source_experimental_tube_radius_m": 0.05,
+      "source_dem_radius_m": 0.05,
+      "source_glass_funnel_radius_m": 0.045,
+      "source_figure_outer_marker_radius_m": 0.05,
+      "model_radius_m": 0.05,
+      "classification": "source_reported_exact_match",
+      "handling": "Use the reported 0.05 m experimental-tube and DEM radius and retain all nine Figure 4 collection radii. The separate 0.045 m radius describes the glass funnel, not the packed-bed tube.",
+      "passed": true
+    },
+    {
+      "parameter": "geometry.bed_top_by_seed_m",
+      "source_status": "measured from each settled benchmark bed",
+      "model_values": {
+        "401": 0.106555,
+        "501": 0.105466,
+        "601": 0.106016
+      },
+      "classification": "realized_bed_geometry_used_for_source_clearance",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "A passing audit proves transparent parameter transcription and declared adaptations; it does not prove agreement with the experiment."
+}

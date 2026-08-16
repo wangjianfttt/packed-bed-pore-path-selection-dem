@@ -1,0 +1,70 @@
+{
+  "source": {
+    "title": "Numerical Simulation on Phenomena of Fine Particles Passing through an Orifice under Gas Flow Condition",
+    "doi": "10.2355/isijinternational.ISIJINT-2020-066",
+    "journal": "ISIJ International",
+    "year": 2020,
+    "publisher_pdf_sha256": "85dc85bf84b3bf0f885173cf360173744ef9149e467c98fb80cbcbacf210bd1d"
+  },
+  "reported": {
+    "coarse_diameter_m": 0.025,
+    "fine_diameter_m": 0.0025,
+    "prism_side_m": 0.025,
+    "prism_height_m": 0.070,
+    "sensor_separation_m": 0.051,
+    "coarse_center_height_m": 0.035,
+    "normal_spring_stiffness_N_per_m": 100.0,
+    "friction_coefficient": 0.2,
+    "normal_restitution": 0.92,
+    "gas_velocity_m_per_s": 0.0,
+    "release_positions_mm": {
+      "A": [4.167, 4.333],
+      "B": [5.830, 1.440],
+      "C": [19.167, 1.440],
+      "D": [20.835, 4.330],
+      "E": [14.167, 15.877],
+      "F": [10.835, 15.877]
+    },
+    "experimental_transit_time_s": {
+      "A": 0.33,
+      "B": 0.43,
+      "C": 0.36,
+      "D": 0.44,
+      "E": 0.41,
+      "F": 0.42
+    },
+    "source_dem_transit_time_s": {
+      "A": 0.40,
+      "B": 0.49,
+      "C": 0.34,
+      "D": 0.32,
+      "E": 0.48,
+      "F": 0.43
+    }
+  },
+  "unreported_sensitivity": {
+    "glass_density_kg_per_m3": [2400.0, 2500.0, 2600.0],
+    "tangential_to_normal_stiffness_ratio": [0.2857142857142857, 1.0]
+  },
+  "numerics": {
+    "timestep_s": 1e-5,
+    "duration_s": 1.0,
+    "dump_interval_steps": 100,
+    "thermo_interval_steps": 1000,
+    "gravity_m_per_s2": 9.81,
+    "neighbor_skin_m": 0.0005,
+    "lower_sensor_height_m": 0.0095,
+    "upper_sensor_height_m": 0.0605
+  },
+  "interpretation": {
+    "validation_scope": "Gravity- and contact-controlled passage through a single three-sphere pore throat; this is not a validation of gas-swept breakthrough curves.",
+    "missing_source_values": [
+      "glass density",
+      "tangential spring stiffness",
+      "tangential damping coefficient",
+      "exact initial vertical velocity at the upper sensor"
+    ],
+    "initial_velocity_assumption": "The particle centre starts at the upper sensor plane with zero velocity.",
+    "tangential_damping_assumption": "Tangential dashpot damping is set to zero because the source gives no tangential damping coefficient. Coulomb friction and tangential spring history remain active."
+  }
+}

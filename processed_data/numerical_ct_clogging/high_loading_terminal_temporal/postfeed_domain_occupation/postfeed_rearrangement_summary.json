@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "status": "complete_terminal_postfeed_domain_occupation_evolution",
+  "manuscript_claims_allowed": true,
+  "analysis_mode": "terminal",
+  "scope": "Deterministic fixed-domain void-fraction evolution after the inserted-fine count first reaches 30,000; the paired particle-ID analysis is required to distinguish continued domain admission from internal rearrangement, and the slopes are neither terminal P4 results nor material compaction rates.",
+  "source_frame_count": 204,
+  "case_count": 2,
+  "all_cases_nondecreasing": true,
+  "start_median_ratio_df0p2_over_df0p1": 0.93691259746812638,
+  "latest_median_ratio_df0p2_over_df0p1": 1.0295663134515449,
+  "saved_frame_ordering_reversed": true,
+  "linear_postfeed_slope_ratio_df0p2_over_df0p1": 2.2153261085882709,
+  "cases": {
+    "1": [
+      {
+        "case_id": "paper1_clogging_df0p1_ug0p5_n30000",
+        "case_label": "df/dp = 0.10",
+        "postfeed_frame_count": 42,
+        "postfeed_interval_count": 41,
+        "postfeed_start_time_ms": 60.000000000000007,
+        "postfeed_end_time_ms": 100.5,
+        "postfeed_duration_ms": 40.499999999999993,
+        "median_loss_start": 0.0004777140429148008,
+        "median_loss_end": 0.00087364032292330807,
+        "median_loss_net_change": 0.00039592628000850727,
+        "median_loss_relative_change_percent": 82.879347149340504,
+        "all_saved_intervals_nondecreasing": true,
+        "linear_slope_loss_per_ms": 1.0287472663093928e-05,
+        "linear_fit_r_squared": 0.95559038018726006,
+        "median_interval_slope_loss_per_ms": 1.1511224417559696e-05,
+        "minimum_interval_slope_loss_per_ms": 7.0816514408100772e-07,
+        "maximum_interval_slope_loss_per_ms": 1.6505559096380062e-05,
+        "maximum_grid_origin_envelope_span": 1.8810636640498313e-05,
+        "net_change_to_maximum_envelope_span_ratio": 21.047999999962723,
+        "final_grid_origin_relative_span_percent": 1.6783290473312142
+      }
+    ],
+    "2": [
+      {
+        "case_id": "paper1_clogging_df0p2_ug0p5_n30000",
+        "case_label": "df/dp = 0.20",
+        "postfeed_frame_count": 42,
+        "postfeed_interval_count": 41,
+        "postfeed_start_time_ms": 30,
+        "postfeed_end_time_ms": 50.25,
+        "postfeed_duration_ms": 20.25,
+        "median_loss_start": 0.00044757630479430599,
+        "median_loss_end": 0.00089947064655476749,
+        "median_loss_net_change": 0.0004518943417604615,
+        "median_loss_relative_change_percent": 100.9647599571072,
+        "all_saved_intervals_nondecreasing": true,
+        "linear_slope_loss_per_ms": 2.2790106781940088e-05,
+        "linear_fit_r_squared": 0.97765779283270238,
+        "median_interval_slope_loss_per_ms": 2.3468592875830474e-05,
+        "minimum_interval_slope_loss_per_ms": 7.5136321791013927e-06,
+        "maximum_interval_slope_loss_per_ms": 3.5064797110684331e-05,
+        "maximum_grid_origin_envelope_span": 3.8141774661826222e-05,
+        "net_change_to_maximum_envelope_span_ratio": 11.847753434837813,
+        "final_grid_origin_relative_span_percent": 4.2168496841860366
+      }
+    ]
+  },
+  "source_csv": "PAPER_ROOT/results/production/geometric_clogging/high_loading_terminal_temporal/temporal_summary/high_loading_ct_temporal_scan_current.csv"
+}

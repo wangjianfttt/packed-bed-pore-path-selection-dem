@@ -1,0 +1,3 @@
+run_id,df_over_dp,passable_and_entered,passable_and_not_entered,nonpassable_and_entered,nonpassable_and_not_entered,entry_probability_if_passable,entry_probability_if_nonpassable,entry_probability_difference,fisher_odds_ratio,fisher_two_sided_p,matthews_correlation
+paper1_equal_volume_df0p1_b501_r501,0.1,2732,264,4,0,0.9118825100133512,1.0,-0.08811748998664881,0.0,1.0,-0.011350186771439608
+paper1_equal_volume_df0p2_b501_r501,0.2,100,247,7,21,0.2881844380403458,0.25,0.038184438040345825,1.214574898785425,0.8285172437402075,0.0222264892947442

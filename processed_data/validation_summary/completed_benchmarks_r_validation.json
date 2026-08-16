@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "status": "complete_benchmarks_r_validation",
+  "backend": "R_only",
+  "terminal_mode": true,
+  "check_count": 27,
+  "checks": {
+    "stokes_sample_count_matches": true,
+    "stokes_rmse_matches": true,
+    "stokes_normalized_rmse_matches": true,
+    "orthogonal_sample_count_matches": true,
+    "orthogonal_raw_errors_finite": true,
+    "orthogonal_reported_check_passed": true,
+    "collision_restitution_matches": true,
+    "collision_restitution_within_0p01_percent": true,
+    "voxel_50um_error_matches": true,
+    "voxel_25um_error_matches": true,
+    "voxel_50um_limit_passed": true,
+    "voxel_25um_limit_passed": true,
+    "siahaan_exact_six_positions": true,
+    "siahaan_predicted_mean_matches": true,
+    "siahaan_observed_mean_matches": true,
+    "siahaan_rmse_matches": true,
+    "siahaan_position_correlation_matches": true,
+    "siahaan_mean_scale_error_bounded": true,
+    "kikuchi_exact_nine_radial_points": true,
+    "kikuchi_rmse_matches_table": true,
+    "kikuchi_nrmse_matches_table": true,
+    "kikuchi_correlation_matches_table": true,
+    "kikuchi_nrmse_matches_summary": true,
+    "kikuchi_correlation_matches_summary": true,
+    "kikuchi_amplitude_criterion_not_met": true,
+    "kikuchi_profile_stability_passed": true,
+    "benchmark_scope_remains_bounded": true
+  },
+  "all_checks_passed": true,
+  "recomputed": {
+    "component_verification": {
+      "stokes_rmse_m_s": 2.7971574999039889e-06,
+      "stokes_normalized_rmse": 1.3985787499519944e-06,
+      "orthogonal_max_velocity_error": 6.1887362770018939e-06,
+      "orthogonal_max_position_error_m": 5.7577855282209267e-08,
+      "collision_restitution": 0.49998253894999994,
+      "maximum_voxel_error_50um": 0.0084057194302491391,
+      "maximum_voxel_error_25um": 0.0012437469911138238
+    },
+    "single_orifice": {
+      "case_count": 6,
+      "predicted_mean_s": 0.36230932078662492,
+      "observed_mean_s": 0.39833333333333332,
+      "mae_s": 0.047027338496701238,
+      "rmse_s": 0.053365669240895426,
+      "bias_s": -0.036024012546708381,
+      "pearson_r": 0.39420350511094232,
+      "mean_relative_error_percent": -9.0436851581694686
+    },
+    "packed_bed_dispersion": {
+      "radial_point_count": 9,
+      "rmse": 0.86925690445455406,
+      "range_normalized_rmse": 0.23592196664948947,
+      "correlation": 0.9556063912641356,
+      "amplitude_criterion_met": false
+    }
+  },
+  "scope": "R independently recomputes the component-verification headlines, the six-position single-orifice comparison and the selected Kikuchi radial-profile comparison. These checks retain the stated component-level and bounded-disagreement scope."
+}

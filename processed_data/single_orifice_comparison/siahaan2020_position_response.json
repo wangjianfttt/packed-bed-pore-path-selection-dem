@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "scope": "Six fixed release positions in the predefined 2500 kg/m3, kt/kn=2/7 Siahaan single-orifice comparison.",
+  "input_csv": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_transit_times.csv",
+  "input_sha256": "efee8ea01a686232cc2053c502b2def780a3d875382afd0aa698763161f7c04d",
+  "release_positions": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "experiment": {
+    "mean_s": 0.3983333333333334,
+    "position_range_s": 0.10999999999999999,
+    "population_standard_deviation_s": 0.03975620147292187
+  },
+  "present_dem": {
+    "mean_s": 0.362309320786625,
+    "position_range_s": 0.002677831387595142,
+    "population_standard_deviation_s": 0.001001578395425149,
+    "pearson_r_vs_experiment": 0.3942035051109423,
+    "centered_rmse_s_vs_experiment": 0.03937213702052822,
+    "position_range_ratio_vs_experiment": 0.024343921705410384
+  },
+  "source_dem": {
+    "mean_s": 0.41,
+    "position_range_s": 0.16999999999999998,
+    "population_standard_deviation_s": 0.06429100507328635,
+    "pearson_r_vs_experiment": 0.221703509859007,
+    "centered_rmse_s_vs_experiment": 0.06767980168082317,
+    "position_range_ratio_vs_experiment": 1.5454545454545454
+  },
+  "interpretation": "The present DEM reproduces the ensemble transit-time scale but not the experimental release-position spread. These six fixed positions are a descriptive component comparison, not independent population replicates."
+}

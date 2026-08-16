@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "status": "complete_directional_clean_outlet_wall_enrichment",
+  "scope": "Wall-resolved descriptive first-passage comparison for the 42 resolved b401 events. Nearest-wall classes are mutually exclusive; conditions share one packed bed.",
+  "matrix_sha256": "bb41fd49b5882d6cc17e95b805459de534bcd15a714c225fb51d4a84de3e0fb2",
+  "event_table_sha256": "4bf1a472fabf8c11d54909a8e47b943ffe6a74c8ae1e11e6d8a66dbc5a489d90",
+  "bed_data_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+  "resolved_events": 42,
+  "crossing_condition_count": 7,
+  "outlet_plane_m": 0.045,
+  "resolutions_um": [
+    2.5,
+    5.0,
+    10.0
+  ],
+  "primary_resolution_um": 2.5,
+  "primary": [
+    {
+      "target_resolution_um": 2.5,
+      "wall": "y_low",
+      "wall_band_dp": 0.5,
+      "resolved_events": 42,
+      "observed_wall_events": 5,
+      "observed_wall_fraction": 0.11904761904761904,
+      "clean_bed_accessible_void_expected_events": 1.3571744134828247,
+      "clean_bed_accessible_void_area_fraction": 0.032313676511495824,
+      "clean_bed_void_normalized_enrichment": 3.6841248628972005,
+      "directional_reference_partition_sum": 0.13986574890358414,
+      "crossing_condition_count": 7,
+      "conditions_with_directional_wall_event": 2,
+      "leave_one_crossing_run_out_enrichment_min": 2.443050038913204,
+      "leave_one_crossing_run_out_enrichment_max": 4.551547548103289
+    },
+    {
+      "target_resolution_um": 2.5,
+      "wall": "y_high",
+      "wall_band_dp": 0.5,
+      "resolved_events": 42,
+      "observed_wall_events": 3,
+      "observed_wall_fraction": 0.07142857142857142,
+      "clean_bed_accessible_void_expected_events": 1.3587321205791065,
+      "clean_bed_accessible_void_area_fraction": 0.032350764775693014,
+      "clean_bed_void_normalized_enrichment": 2.207940737222998,
+      "directional_reference_partition_sum": 0.13986574890358414,
+      "crossing_condition_count": 7,
+      "conditions_with_directional_wall_event": 2,
+      "leave_one_crossing_run_out_enrichment_min": 0.9093134862701835,
+      "leave_one_crossing_run_out_enrichment_max": 5.1473313356378805
+    },
+    {
+      "target_resolution_um": 2.5,
+      "wall": "z_low",
+      "wall_band_dp": 0.5,
+      "resolved_events": 42,
+      "observed_wall_events": 4,
+      "observed_wall_fraction": 0.09523809523809523,
+      "clean_bed_accessible_void_expected_events": 1.5699893594621996,
+      "clean_bed_accessible_void_area_fraction": 0.03738069903481428,
+      "clean_bed_void_normalized_enrichment": 2.547787968047249,
+      "directional_reference_partition_sum": 0.13986574890358414,
+      "crossing_condition_count": 7,
+      "conditions_with_directional_wall_event": 4,
+      "leave_one_crossing_run_out_enrichment_min": 1.95745776624585,
+      "leave_one_crossing_run_out_enrichment_max": 4.455784852911469
+    },
+    {
+      "target_resolution_um": 2.5,
+      "wall": "z_high",
+      "wall_band_dp": 0.5,
+      "resolved_events": 42,
+      "observed_wall_events": 26,
+      "observed_wall_fraction": 0.6190476190476191,
+      "clean_bed_accessible_void_expected_events": 1.5884655604264026,
+      "clean_bed_accessible_void_area_fraction": 0.03782060858158102,
+      "clean_bed_void_normalized_enrichment": 16.367997297354464,
+      "directional_reference_partition_sum": 0.13986574890358414,
+      "crossing_condition_count": 7,
+      "conditions_with_directional_wall_event": 5,
+      "leave_one_crossing_run_out_enrichment_min": 13.194792884868098,
+      "leave_one_crossing_run_out_enrichment_max": 17.113181331779973
+    },
+    {
+      "target_resolution_um": 2.5,
+      "wall": "y_low",
+      "wall_band_dp": 1.0,
+      "resolved_events": 42,
+      "observed_wall_events": 5,
+      "observed_wall_fraction": 0.11904761904761904,
+      "clean_bed_accessible_void_expected_events": 2.601912347731554,
+      "clean_bed_accessible_void_area_fraction": 0.061950293993608435,
+      "clean_bed_void_normalized_enrichment": 1.921663504291061,
+      "directional_reference_partition_sum": 0.267990388829981,
+      "crossing_condition_count": 7,
+      "conditions_with_directional_wall_event": 2,
+      "leave_one_crossing_run_out_enrichment_min": 1.2743194947868426,
+      "leave_one_crossing_run_out_enrichment_max": 2.3740812129504785
+    },
+    {
+      "target_resolution_um": 2.5,
+      "wall": "y_high",
+      "wall_band_dp": 1.0,
+      "resolved_events": 42,
+      "observed_wall_events": 3,
+      "observed_wall_fraction": 0.07142857142857142,
+      "clean_bed_accessible_void_expected_events": 2.6021862725200817,
+      "clean_bed_accessible_void_area_fraction": 0.0619568160123829,
+      "clean_bed_void_normalized_enrichment": 1.1528767297256766,
+      "directional_reference_partition_sum": 0.267990388829981,
+      "crossing_condition_count": 7,
+      "conditions_with_directional_wall_event": 2,
+      "leave_one_crossing_run_out_enrichment_min": 0.47478885954531996,
+      "leave_one_crossing_run_out_enrichment_max": 2.6879718641480554
+    },
+    {
+      "target_resolution_um": 2.5,
+      "wall": "z_low",
+      "wall_band_dp": 1.0,
+      "resolved_events": 42,
+      "observed_wall_events": 4,
+      "observed_wall_fraction": 0.09523809523809523,
+      "clean_bed_accessible_void_expected_events": 3.0187036907617855,
+      "clean_bed_accessible_void_area_fraction": 0.07187389739909013,
+      "clean_bed_void_normalized_enrichment": 1.3250720871483015,
+      "directional_reference_partition_sum": 0.267990388829981,
+      "crossing_condition_count": 7,
+      "conditions_with_directional_wall_event": 4,
+      "leave_one_crossing_run_out_enrichment_min": 1.0180437608592157,
+      "leave_one_crossing_run_out_enrichment_max": 2.318102826393216
+    },
+    {
+      "target_resolution_um": 2.5,
+      "wall": "z_high",
+      "wall_band_dp": 1.0,
+      "resolved_events": 42,
+      "observed_wall_events": 28,
+      "observed_wall_fraction": 0.6666666666666666,
+      "clean_bed_accessible_void_expected_events": 3.032794019845782,
+      "clean_bed_accessible_void_area_fraction": 0.07220938142489956,
+      "clean_bed_void_normalized_enrichment": 9.232410713281414,
+      "directional_reference_partition_sum": 0.267990388829981,
+      "crossing_condition_count": 7,
+      "conditions_with_directional_wall_event": 5,
+      "leave_one_crossing_run_out_enrichment_min": 7.6855507503162075,
+      "leave_one_crossing_run_out_enrichment_max": 9.474578142895426
+    }
+  ],
+  "resolution_sensitivity": [
+    {
+      "wall": "y_high",
+      "wall_band_dp": 0.5,
+      "resolution_count": 3,
+      "enrichment_min": 2.206821365717146,
+      "enrichment_max": 2.207940737222998
+    },
+    {
+      "wall": "y_high",
+      "wall_band_dp": 1.0,
+      "resolution_count": 3,
+      "enrichment_min": 1.152234947786611,
+      "enrichment_max": 1.1528767297256766
+    },
+    {
+      "wall": "y_low",
+      "wall_band_dp": 0.5,
+      "resolution_count": 3,
+      "enrichment_min": 3.681943816861363,
+      "enrichment_max": 3.6841248628972005
+    },
+    {
+      "wall": "y_low",
+      "wall_band_dp": 1.0,
+      "resolution_count": 3,
+      "enrichment_min": 1.920550347569693,
+      "enrichment_max": 1.921663504291061
+    },
+    {
+      "wall": "z_high",
+      "wall_band_dp": 0.5,
+      "resolution_count": 3,
+      "enrichment_min": 16.367997297354464,
+      "enrichment_max": 16.387246453098477
+    },
+    {
+      "wall": "z_high",
+      "wall_band_dp": 1.0,
+      "resolution_count": 3,
+      "enrichment_min": 9.232410713281414,
+      "enrichment_max": 9.243592510431132
+    },
+    {
+      "wall": "z_low",
+      "wall_band_dp": 0.5,
+      "resolution_count": 3,
+      "enrichment_min": 2.547787968047249,
+      "enrichment_max": 2.550606682045693
+    },
+    {
+      "wall": "z_low",
+      "wall_band_dp": 1.0,
+      "resolution_count": 3,
+      "enrichment_min": 1.3250720871483015,
+      "enrichment_max": 1.326601360267859
+    }
+  ],
+  "top_wall_summary": {
+    "nearest_top_wall_event_count": 30,
+    "within_0p5dp_event_count": 26,
+    "within_0p5dp_expected_fraction": 0.03782060858158102,
+    "within_0p5dp_enrichment": 16.367997297354464,
+    "within_1dp_event_count": 28,
+    "within_1dp_expected_fraction": 0.07220938142489956,
+    "within_1dp_enrichment": 9.232410713281414
+  },
+  "interpretation": "The aggregate boundary bias is strongly directional and is dominated by the physical z-high lid. This is a finite-channel near-lid pathway result, not evidence for an isotropic wall effect, a bulk-bed transport law or a universal bypass length."
+}

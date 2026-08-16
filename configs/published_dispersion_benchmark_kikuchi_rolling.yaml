@@ -1,0 +1,64 @@
+source:
+  doi: 10.2355/isijinternational.55.1313
+  figure: 4
+  rolling_equation: "M_r = (3/8) alpha b F_n"
+geometry:
+  cylinder_radius_m: 0.05
+  bed_height_target_m: 0.10
+  bed_top_by_seed_m:
+    '401': 0.106555
+    '501': 0.105466
+    '601': 0.106016
+  domain_z_min_m: -0.02
+  domain_z_max_m: 0.16
+  feed_radius_m: 0.0035
+  feed_region_height_m: 0.02
+  funnel_wall_implemented: false
+  insertion_region_shape: cylinder
+  source_funnel_stem_inner_diameter_m: 0.007
+  source_plastic_tube_inner_diameter_m: 0.008
+  source_outlet_clearance_m: 0.01
+  feed_z_min_m: 0.11
+  feed_z_max_m: 0.115
+  counting_plane_m: 0.0
+  open_collector: true
+particles:
+  bed_number: 813
+  bed_diameter_m: 0.01
+  fine_diameter_m: 0.0005
+  density_kg_m3: 3950.0
+contact:
+  youngs_modulus_pa: 400000000000.0
+  poisson_ratio: 0.24
+  friction: 0.5
+  rolling_friction: 0.1
+  rolling_model: kikuchi
+  contact_radius_definition: "b = sqrt(R_eff * overlap)"
+  characteristic_velocity_m_s: 1.0
+  characteristic_velocity_values_m_s: [0.5, 1.0, 2.0]
+  restitution_values: [0.3, 0.5, 0.7]
+integration:
+  bed_dt_s: 2.0e-7
+  bed_settle_time_s: 2.0
+  transport_dt_s: 1.0e-8
+  post_feed_time_s: 3.0
+  dump_interval_s: 0.005
+  checkpoint_interval_s: 0.1
+feeding:
+  mass_rate_kg_s: 0.015
+  request_rate_multiplier: 1.0
+  insertion_algorithm: liggghts_insert_rate_region
+  initial_velocity_m_s: [0.0, 0.0, 0.0]
+  sample_sizes: [6000]
+acceptance:
+  source_count_range_normalized_rmse_max: 0.20
+  source_count_correlation_min: 0.80
+  source_terminal_collection_fraction_identifiable: false
+  source_post_feed_observation_time_reported: false
+  profile_normalization: collected_within_reported_50mm_radius
+seeds:
+  bed: [401]
+  release: 401
+execution:
+  required_binary_sha256: aae021e8d1aee713222a252181bd6a5ca26d0fad3c19e31c0709adb1aa86b916
+  profile_based_parameter_tuning_used: false

@@ -1,0 +1,7 @@
+{
+  "status": "source_terminal_collection_fraction_unreported",
+  "run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+  "source_terminal_collection_fraction_reported": false,
+  "absolute_crossing_fraction_is_source_validation_target": false,
+  "selected_observation_end_time_s": 0.8
+}

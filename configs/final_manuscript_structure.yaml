@@ -1,0 +1,120 @@
+schema_version: 1
+journal: Powder Technology
+main_results_word_target:
+  minimum: 4500
+  maximum: 6100
+results_subsection_budget_tolerance_fraction: 0.10
+section_word_targets:
+  abstract:
+    maximum: 250
+  introduction:
+    maximum: 2000
+  methodology:
+    maximum: 7000
+  results_and_discussion:
+    minimum: 4500
+    maximum: 6100
+  conclusions:
+    maximum: 800
+  narrative_total:
+    maximum: 17000
+main_text_max_figure_count: 17
+
+submission_format_policy:
+  default: main_text_only
+  decision_stage: terminal_assembled_manuscript
+  supplementary_is_fallback_only: true
+  activate_fallback_if_any:
+    results_and_discussion_words_above: 6100
+    methodology_words_above: 7000
+    narrative_total_words_above: 17000
+    main_text_figures_above: 17
+  fallback_requirements:
+    - Preserve every migrated method, result, figure and table without numerical alteration.
+    - Retain a specific main-text cross-reference for every migrated item.
+    - Re-run scientific-evidence, word-count, figure-allocation and LaTeX checks on both files.
+    - Do not activate the fallback from a preterminal working-manuscript page count.
+
+figure_style:
+  default_output: color
+  palette: ["#2F5597", "#009E73", "#D55E00", "#E69F00", "#56B4E9"]
+  color_roles:
+    primary: "#2F5597"
+    transport: "#009E73"
+    obstruction: "#D55E00"
+    threshold: "#E69F00"
+    secondary: "#56B4E9"
+    neutral: "#5B6573"
+  design: restrained high-end color scientific palette with consistent semantic roles
+  submission_intent: polished full-colour online and print presentation
+  color_priority: colour carries the primary scientific grouping; line style and marker shape are secondary safeguards
+  saturation_policy: low-to-moderate saturation for data series; vermilion is reserved for adverse or obstructive response
+  visual_hierarchy: one dominant color family plus one signal color per panel
+  panel_color_limit: one dominant colour plus at most two semantic accents
+  continuous_maps: [cividis, viridis]
+  forbidden_maps: [jet, rainbow]
+  redundant_encoding: line style and marker shape
+  grayscale_use: readability check only
+  grayscale_submission: false
+  background: white
+  panel_finish: clean whitespace, restrained annotations, no decorative gradients
+  depth_and_polish: use controlled luminance contrast, selective filled/open markers, and restrained translucent bands to establish hierarchy without decorative effects
+  ct_rendering: preserve distinct pore, bed-particle and fine-particle colours; do not convert numerical-CT panels to grayscale
+  heatmap_rendering: use perceptually uniform colour maps with a labelled colour bar and legible cell values where present
+  final_composition: harmonize panel proportions, legend placement, whitespace and annotation density after terminal data are available
+  vector_formats: [PDF, EPS]
+  raster_format: 500-dpi TIFF
+
+main_text:
+  - section: Numerical verification and packed-bed structure
+    word_budget: 950
+    scientific_question: Are the force, contact and pore-geometry calculations credible?
+    figures:
+      - paper1_solver_verification.pdf
+      - paper1_siahaan2020_orifice_validation.pdf
+      - paper1_rescue_fig9_published_benchmark.pdf
+      - paper1_rescue_fig1_pore_accessibility.pdf
+  - section: Finite-time size--velocity response
+    word_budget: 900
+    scientific_question: How do size and carrier velocity alter first passage rather than a fitted threshold?
+    figures:
+      - paper1_rescue_fig2_btc_matrix.pdf
+      - paper1_rescue_fig3b_wall_void_mechanism.pdf
+      - paper1_rescue_fig3_first_passage.pdf
+  - section: Descriptor sufficiency and realization sensitivity
+    word_budget: 600
+    scientific_question: Does F_d/W transfer better than simpler or equal-complexity alternatives?
+    figures:
+      - paper1_rescue_fig4_descriptor_comparison.pdf
+      - paper1_rescue_fig5a_prebreakthrough_seed_mechanism.pdf
+      - paper1_rescue_fig5_reporting_sensitivity.pdf
+  - section: Serial stages of size selection
+    word_budget: 1100
+    scientific_question: At which transport stage does size separation develop across the three bed realizations?
+    figures:
+      - paper1_rescue_fig6_stagewise_penetration.pdf
+      - paper1_rescue_fig6b_equal_volume_ct.pdf
+  - section: Breakthrough versus resolved structural response
+    word_budget: 1100
+    scientific_question: Does outlet release coincide with connected-pore change and the axial-porosity-only resistance estimate?
+    figures:
+      - paper1_rescue_fig7c_ct_resolution.pdf
+      - paper1_rescue_fig7_clogging_ct.pdf
+      - paper1_rescue_fig7b_screening_clogging_pathway.pdf
+      - paper1_rescue_fig8_breakthrough_hydraulic.pdf
+  - section: Model-form sensitivity and validation boundary
+    word_budget: 800
+    scientific_question: Which conclusions remain stable under the tested model replacements, and which depend on omitted physics?
+    figures:
+      - paper1_rescue_fig10_model_form_sensitivity.pdf
+    tables:
+      - paired finite-Re, full-vector-drag and dynamic-bed sensitivity summary
+
+supplementary: []
+
+interpretation_rules:
+  - Report complete BTC histories and right censoring before any percentage reporting level.
+  - Treat F_d/W as a candidate mobility coordinate and known scale relation, not new force physics.
+  - Separate supplied loading, bed entry, in-bed occupation, outlet release and connected-pore loss.
+  - Describe the Kikuchi result as validation only if its predeclared collection and profile criteria pass.
+  - Do not infer permanent deposition, universal thresholds or pressure-calibrated clogging from the one-way model.

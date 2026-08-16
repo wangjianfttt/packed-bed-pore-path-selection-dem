@@ -1,0 +1,7 @@
+{
+  "beds": 3,
+  "all_lid_geometry_gates_passed": true,
+  "minimum_clearance_m": 9.999999500930057e-07,
+  "maximum_clearance_m": 1.0000000141303228e-06,
+  "minimum_top5um_particles": 339
+}

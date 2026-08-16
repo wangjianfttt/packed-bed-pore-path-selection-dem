@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "formal_figure_backend": "R_only_local_after_sync",
+  "completed_at_utc": "2026-08-14T08:37:33.826339+00:00",
+  "manuscript_decision": "omit_quantitative_topology_claim_resolution_sensitive",
+  "artifacts": {
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_interpretation/high_loading_topology_resolution_comparison.csv": "6933918c9e06286f33eed80fb7715dd8f7c5aedc7b1fe4042324a1fe2941a565",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_interpretation/high_loading_topology_interpretation.json": "95d3eb204dedf9d4511ba42ed836621ef63c3d756aef81f6e53db897ecc513ab",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/ct_resolution_convergence.csv": "732b2b126b02fd31c71f0025cad8ac488ec3923255ecf62a51926fc6e1192166"
+  }
+}

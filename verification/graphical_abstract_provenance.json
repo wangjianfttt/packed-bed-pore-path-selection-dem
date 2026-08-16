@@ -1,0 +1,63 @@
+{
+  "schema_version": 4,
+  "artifact_class": "graphical_abstract",
+  "rendering_method": "deterministic_R_vector_and_raster_export",
+  "rendering_backend": "R_only",
+  "rendering_engine": {
+    "R": "R version 4.6.1 (2026-06-24)",
+    "svglite": "2.2.2",
+    "ragg": "1.5.2"
+  },
+  "source_script": {
+    "name": "generate_rescue_graphical_abstract.py",
+    "sha256": "1ffc32ccc72bd9b1d51da0cdc1b710ca35ceb8200c97e9f3f6e08ffd01d8a630"
+  },
+  "rendering_script": {
+    "name": "render_rescue_graphical_abstract.R",
+    "sha256": "0b13f187dffe07606537206249e4cba1d77c946fcdfe6cd423803c6fa5a61718"
+  },
+  "design_sources": {
+    "graphical_abstract_rescue_brief.md": {
+      "sha256": "951091ba9332c095e19e3bf1769543dd7c37455052ccb6373396742280c7a027",
+      "bytes": 3595
+    },
+    "graphical_abstract_rescue_caption.md": {
+      "sha256": "6e9d13c98922c6ca0f44752474944d54a0661439444e44f524fda8319329e5c7",
+      "bytes": 1492
+    }
+  },
+  "scientific_sources": {
+    "open_outlet_directional_wall_enrichment.json": {
+      "sha256": "861b0c372cf38486f2765dbb104f111ab2f7f2f7415da3fff70ebbcb918802c8",
+      "bytes": 8511,
+      "extracted_values": {
+        "event_count": 42,
+        "top_lid_count": 30
+      }
+    }
+  },
+  "image_generation_policy": {
+    "general_purpose_generative_image_model_invoked": false,
+    "underlying_data_or_geometry_fabricated": false,
+    "classification": "author_controlled_R_scientific_illustration_workflow",
+    "statement": "The R renderer uses fixed coordinates, geometric primitives and explicit labels; it does not invoke a generative image model."
+  },
+  "outputs": {
+    "graphical_abstract_paper1_current.svg": {
+      "sha256": "daf494200aa907cc1d20827066f8ecd08b73ea4fa7996fcd5ef3bbd720da7360",
+      "bytes": 25283
+    },
+    "graphical_abstract_paper1_current.pdf": {
+      "sha256": "3ef914aa8bd9556d13158523cc33321f928bb711a153aea693239a836b6ee523",
+      "bytes": 34121
+    },
+    "graphical_abstract_paper1_current.tiff": {
+      "sha256": "0a2501fbf64f0a53e613d82f8b083ef5f19cff74fbd6310f74b8b4c988b57d98",
+      "bytes": 727070
+    },
+    "graphical_abstract_paper1_current.png": {
+      "sha256": "ae63a264b498fa368406f742cc2c70cb25904aadeeeb0af4a4e6c2a6cba49362",
+      "bytes": 323432
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "status": "frozen_bed_retained",
+  "decision": "retain_frozen_bed",
+  "activation_required": false,
+  "paired_case_count": 3,
+  "contingency_case_count": 35,
+  "limits": {
+    "max_abs_delta_btc": 0.05,
+    "max_abs_relative_rmst_change": 0.15
+  },
+  "observed": {
+    "max_abs_delta_btc": 0.002,
+    "max_abs_relative_rmst_change": 0.0004950441988731
+  },
+  "terminal_evidence": {
+    "expected_particle_count": 3000,
+    "comparison_horizon_s": 0.04,
+    "event_informative_case_count": 1,
+    "zero_event_pair_count": 2,
+    "case_diagnostics": [
+      {
+        "df_over_dp": 0.025,
+        "gas_velocity_m_s": 1.0,
+        "predeclared_role": "low_drive_large_fine",
+        "reference_crossing_events": 0,
+        "candidate_crossing_events": 0,
+        "delta_btc": 0.0,
+        "relative_rmst_change_lower_endpoint": 0.0,
+        "relative_rmst_change_upper_endpoint": 0.0,
+        "max_abs_relative_rmst_change": 0.0,
+        "outlet_event_informative": false
+      },
+      {
+        "df_over_dp": 0.0225,
+        "gas_velocity_m_s": 2.0,
+        "predeclared_role": "central_parameter_point",
+        "reference_crossing_events": 0,
+        "candidate_crossing_events": 0,
+        "delta_btc": 0.0,
+        "relative_rmst_change_lower_endpoint": 0.0,
+        "relative_rmst_change_upper_endpoint": 0.0,
+        "max_abs_relative_rmst_change": 0.0,
+        "outlet_event_informative": false
+      },
+      {
+        "df_over_dp": 0.0175,
+        "gas_velocity_m_s": 3.0,
+        "predeclared_role": "high_drive_small_fine",
+        "reference_crossing_events": 24,
+        "candidate_crossing_events": 30,
+        "delta_btc": 0.002,
+        "relative_rmst_change_lower_endpoint": -0.0004950441988731,
+        "relative_rmst_change_upper_endpoint": -6.241665802525213e-05,
+        "max_abs_relative_rmst_change": 0.0004950441988731,
+        "outlet_event_informative": true
+      }
+    ]
+  },
+  "activation_reasons": [],
+  "comparison_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/dynamic_bed_sensitivity/analysis_results/comparison/dynamic_bed_paired_differences.csv",
+  "comparison_sha256": "dacf4ce3bfd44d7bb445c7b400114e6464fc696eb8632a7ae2df491f0ac012d0",
+  "contingency_manifest_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/dynamic_bed_formal_contingency/dynamic_bed_formal_manifest.csv",
+  "contingency_manifest_sha256": "857ec336b156a04283beb5a5f15a954234f2e1b42cec02b374540af904da93df",
+  "decided_at_utc": "2026-07-26T00:20:10.697285+00:00"
+}

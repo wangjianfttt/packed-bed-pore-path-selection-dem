@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "approved_for_fresh_restart": true,
+  "run_id": "paper1_rescue_open_df0p02_ug2_b601_r401_t0p04",
+  "input_sha256": "6633df5116e792825b62bb0d7b1747a35a7c087cee79c8495dd6d8289334485c",
+  "expected_latest_logged_step": 80001,
+  "verified_saved_dump_steps": [0],
+  "verified_restart_file_count": 0,
+  "verified_active_solver_count": 0,
+  "reason": "The original monitor read a dump while it was being written and exited before the first 16200000-step restart. Only step-zero dumps exist, so checkpoint continuation is impossible and a provenance-preserving fresh restart is required.",
+  "approved_at_utc": "2026-07-20T08:30:00Z"
+}

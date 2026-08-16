@@ -1,0 +1,13 @@
+{
+  "case_count": 35,
+  "passed_case_count": 35,
+  "all_35_formal_case_gates_passed": true,
+  "maximum_rayleigh_fraction": 0.064760662,
+  "maximum_rayleigh_fraction_run_id": "paper1_rescue_open_df0p0175_ug1_b401_r401_t0p04",
+  "maximum_hertz_fraction": 0.011661425,
+  "maximum_hertz_fraction_run_id": "paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04",
+  "runtime_timestep_safety_limit": 0.1,
+  "dangerous_neighbor_builds_all_35_audited_zero": true,
+  "all_35_log_sequences_monotonic": true,
+  "all_35_duplicate_executors_absent": true
+}

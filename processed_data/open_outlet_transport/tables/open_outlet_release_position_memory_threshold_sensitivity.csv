@@ -1,0 +1,8 @@
+z_percentile_threshold,reference_role,supplied_particle_count,supplied_particle_count_above_threshold,event_count,events_above_threshold,event_fraction_above_threshold,finite_source_expected_event_count,finite_source_expected_event_fraction,event_enrichment,top_lid_event_count,top_lid_events_above_threshold,other_wall_event_count,other_wall_events_above_threshold
+0.5,fixed_grid_sensitivity_only,21000,10500,42,35,0.8333333333333334,21.0,0.5,1.6666666666666667,30,30,12,5
+0.6,fixed_grid_sensitivity_only,21000,8400,42,35,0.8333333333333334,16.8,0.4,2.0833333333333335,30,30,12,5
+0.7,fixed_grid_sensitivity_only,21000,6300,42,35,0.8333333333333334,12.600000000000001,0.30000000000000004,2.7777777777777777,30,30,12,5
+0.75,primary_upper_quartile,21000,5250,42,35,0.8333333333333334,10.5,0.25,3.3333333333333335,30,30,12,5
+0.8,fixed_grid_sensitivity_only,21000,4200,42,34,0.8095238095238095,8.4,0.2,4.0476190476190474,30,30,12,4
+0.9,fixed_grid_sensitivity_only,21000,2100,42,29,0.6904761904761905,4.2,0.1,6.904761904761904,30,25,12,4
+0.95,fixed_grid_sensitivity_only,21000,1050,42,24,0.5714285714285714,2.1,0.05,11.428571428571427,30,21,12,3

@@ -1,0 +1,23 @@
+source:
+  paper: "Kikuchi et al., ISIJ International 55 (2015) 1313-1320"
+  equation: "M_r = (3/8) alpha b F_n"
+  doi: "10.2355/isijinternational.55.1313"
+
+contact:
+  particle_radius_m: 0.00025
+  overlap_m: 0.000001
+  density_kg_m3: 3950.0
+  youngs_modulus_pa: 400000000000.0
+  poisson_ratio: 0.24
+  restitution: 0.5
+  source_sliding_friction: 0.5
+  sliding_friction: 0.0
+  sliding_friction_test_role: "Set to zero only to isolate rolling torque from the tangential-force lever-arm torque."
+  rolling_coefficient_alpha: 0.1
+  characteristic_velocity_m_s: 1.0
+  initial_angular_velocity_rad_s: [1.0, 0.0, 0.0]
+
+solver:
+  timestep_s: 1.0e-8
+  run_steps: 0
+  relative_tolerance: 1.0e-8

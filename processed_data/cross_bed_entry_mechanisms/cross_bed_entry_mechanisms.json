@@ -1,0 +1,152 @@
+{
+  "df_over_dp": 0.2,
+  "bed_count": 3,
+  "beds": {
+    "b401": {
+      "bed": "b401",
+      "particle_count": 375,
+      "contact_free_reachable_count": 233,
+      "contact_free_reachable_fraction": 0.6213333333333333,
+      "entered_count": 120,
+      "entered_fraction": 0.32,
+      "entered_among_contact_free_reachable_count": 117,
+      "entered_fraction_among_contact_free_reachable": 0.5021459227467812,
+      "delayed_despite_contact_free_arrival_count": 116,
+      "delayed_despite_contact_free_arrival_fraction_of_all": 0.30933333333333335,
+      "delayed_despite_contact_free_arrival_fraction": 0.4978540772532189,
+      "returned_upstream_fraction_of_entered": 0.4,
+      "actual_to_contact_free_entry_time_ratio_median": 1.029751297579066,
+      "bed_proximity_fraction": {
+        "count": 120,
+        "median": 0.898989898989899,
+        "q25": 0.5,
+        "q75": 1.0,
+        "q90": 1.0
+      },
+      "inbed_backtracking_fraction": {
+        "count": 101,
+        "median": 0.0407503470750098,
+        "q25": 0.0,
+        "q75": 0.4910385395073647,
+        "q90": 0.5779194984529327
+      },
+      "transverse_to_axial_path_ratio": {
+        "count": 101,
+        "median": 1.4746599491003771,
+        "q25": 0.7069220149310748,
+        "q75": 2.822479049507717,
+        "q90": 5.623626877334226
+      }
+    },
+    "b501": {
+      "bed": "b501",
+      "particle_count": 375,
+      "contact_free_reachable_count": 207,
+      "contact_free_reachable_fraction": 0.552,
+      "entered_count": 107,
+      "entered_fraction": 0.2853333333333333,
+      "entered_among_contact_free_reachable_count": 98,
+      "entered_fraction_among_contact_free_reachable": 0.47342995169082125,
+      "delayed_despite_contact_free_arrival_count": 109,
+      "delayed_despite_contact_free_arrival_fraction_of_all": 0.2906666666666667,
+      "delayed_despite_contact_free_arrival_fraction": 0.5265700483091788,
+      "returned_upstream_fraction_of_entered": 0.40186915887850466,
+      "actual_to_contact_free_entry_time_ratio_median": 1.0363266794616262,
+      "bed_proximity_fraction": {
+        "count": 107,
+        "median": 0.875,
+        "q25": 0.6666666666666666,
+        "q75": 1.0,
+        "q90": 1.0
+      },
+      "inbed_backtracking_fraction": {
+        "count": 92,
+        "median": 0.052424466635192055,
+        "q25": 0.0,
+        "q75": 0.4516046490952681,
+        "q90": 0.735557916899072
+      },
+      "transverse_to_axial_path_ratio": {
+        "count": 92,
+        "median": 1.7350160540862536,
+        "q25": 0.8498381856779711,
+        "q75": 3.3519563906794985,
+        "q90": 5.203346192617618
+      }
+    },
+    "b601": {
+      "bed": "b601",
+      "particle_count": 375,
+      "contact_free_reachable_count": 238,
+      "contact_free_reachable_fraction": 0.6346666666666667,
+      "entered_count": 137,
+      "entered_fraction": 0.36533333333333334,
+      "entered_among_contact_free_reachable_count": 130,
+      "entered_fraction_among_contact_free_reachable": 0.5462184873949579,
+      "delayed_despite_contact_free_arrival_count": 108,
+      "delayed_despite_contact_free_arrival_fraction_of_all": 0.288,
+      "delayed_despite_contact_free_arrival_fraction": 0.453781512605042,
+      "returned_upstream_fraction_of_entered": 0.32116788321167883,
+      "actual_to_contact_free_entry_time_ratio_median": 1.0383360992757389,
+      "bed_proximity_fraction": {
+        "count": 137,
+        "median": 0.75,
+        "q25": 0.4545454545454545,
+        "q75": 1.0,
+        "q90": 1.0
+      },
+      "inbed_backtracking_fraction": {
+        "count": 127,
+        "median": 0.0645760975389973,
+        "q25": 0.0,
+        "q75": 0.4143566693956384,
+        "q90": 0.5486364582592769
+      },
+      "transverse_to_axial_path_ratio": {
+        "count": 127,
+        "median": 1.4376015127364312,
+        "q25": 0.6944555763245939,
+        "q75": 2.7442779846853016,
+        "q90": 5.1023798040217505
+      }
+    }
+  },
+  "cross_bed_ranges": {
+    "contact_free_reachable_fraction": {
+      "minimum": 0.552,
+      "median": 0.6213333333333333,
+      "maximum": 0.6346666666666667
+    },
+    "entered_fraction": {
+      "minimum": 0.2853333333333333,
+      "median": 0.32,
+      "maximum": 0.36533333333333334
+    },
+    "entered_fraction_among_contact_free_reachable": {
+      "minimum": 0.47342995169082125,
+      "median": 0.5021459227467812,
+      "maximum": 0.5462184873949579
+    },
+    "delayed_despite_contact_free_arrival_fraction_of_all": {
+      "minimum": 0.288,
+      "median": 0.2906666666666667,
+      "maximum": 0.30933333333333335
+    },
+    "delayed_despite_contact_free_arrival_fraction": {
+      "minimum": 0.453781512605042,
+      "median": 0.4978540772532189,
+      "maximum": 0.5265700483091788
+    },
+    "returned_upstream_fraction_of_entered": {
+      "minimum": 0.32116788321167883,
+      "median": 0.4,
+      "maximum": 0.40186915887850466
+    }
+  },
+  "median_transverse_to_axial_path_ratio_min": 1.4376015127364312,
+  "median_transverse_to_axial_path_ratio_max": 1.7350160540862536,
+  "median_inbed_backtracking_fraction_min": 0.0407503470750098,
+  "median_inbed_backtracking_fraction_max": 0.0645760975389973,
+  "interpretation": "Contact-free arrival time alone is not sufficient to predict realized entry. Entered trajectories are strongly non-axial and include backtracking and upstream return, consistent with dynamic pore searching rather than direct passage through the nearest static throat.",
+  "scope": "Descriptive comparison of three bed realizations at one size ratio, gas velocity, particle loading and finite observation time."
+}

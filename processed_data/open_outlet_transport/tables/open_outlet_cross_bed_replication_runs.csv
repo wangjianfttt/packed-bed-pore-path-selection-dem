@@ -1,0 +1,10 @@
+run_id,fine_particle_diameter_over_bed_diameter,gas_velocity_m_s,bed_id,independent_bed_repeat,reporting_horizon_s,particle_count,first_passage_count,resolved_first_passage_count,within_0p5dp_of_wall_count,within_1dp_of_wall_count,particle_first_passage_sha256
+paper1_rescue_open_df0p02_ug2_b401_r401_t0p04,0.02,2.0,b401,False,0.04,3000,0,0,0,0,57ef13b6397104c7b410b99541c813d457b72196b33a33a49c81fad8f824805b
+paper1_rescue_open_df0p02_ug2_b501_r401_t0p04,0.02,2.0,b501,True,0.04,3000,1,1,1,1,d5211bfa97dd563e9530d2e8840c10bedc7f1e6586d2ff2269f989b698360c14
+paper1_rescue_open_df0p02_ug2_b601_r401_t0p04,0.02,2.0,b601,True,0.04,3000,0,0,0,0,8b65ef0db445c42c76f77d8fc94b2f7dcc4e1ed9e6b18f2790bea1f478bea91e
+paper1_rescue_open_df0p0225_ug2_b401_r401_t0p12,0.0225,2.0,b401,False,0.04,3000,0,0,0,0,67528dd12cd35eb7ac08e4b1eec4a0b70911e891aefa5668d41983a49c2c03fe
+paper1_rescue_open_df0p0225_ug2_b501_r401_t0p04,0.0225,2.0,b501,True,0.04,3000,0,0,0,0,4c8d10709e116484567a2d039c24b06582edb5ce2730b304e61e92d2c02ae275
+paper1_rescue_open_df0p0225_ug2_b601_r401_t0p04,0.0225,2.0,b601,True,0.04,3000,0,0,0,0,111c72bbd08bd8a672c51cffef3d7f7c4ce99ab3beed61d148f82a99ac685dc6
+paper1_rescue_open_df0p025_ug2_b401_r401_t0p04,0.025,2.0,b401,False,0.04,3000,0,0,0,0,cc0d55aad2c91f34c05f7b86241e78a3c77b9f85720af1a0f8e582df4219967f
+paper1_rescue_open_df0p025_ug2_b501_r401_t0p04,0.025,2.0,b501,True,0.04,3000,0,0,0,0,6d1cf830d67953e96f478fd4d191e8232e1d9e4a995f60be4c751f0b771c5d41
+paper1_rescue_open_df0p025_ug2_b601_r401_t0p04,0.025,2.0,b601,True,0.04,3000,0,0,0,0,df4ccc60442d0a23360038158a4c974ff90bc5683680d9c01f27ba1ff05b6135

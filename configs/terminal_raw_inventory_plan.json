@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "require_initial_bed_identity": true,
+  "expected_unique_initial_bed_count": 3,
+  "expected_standard_case_count": 58,
+  "initial_beds": [
+    {
+      "bed_seed": "401",
+      "path": "cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+      "sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9"
+    },
+    {
+      "bed_seed": "501",
+      "path": "cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b501_reequilibrated_stage2_90gpa/paper1_bed_b501_reequilibrated_stage2_90gpa.data",
+      "sha256": "8e463f8e248f6eb5985892e897259ac1b986fde8296aa8c1f12be9678dd9d577"
+    },
+    {
+      "bed_seed": "601",
+      "path": "cases/clogging_scan/paper1_rescue_revision/bed_reequilibration_stage2_90gpa/paper1_bed_b601_reequilibrated_stage2_90gpa/paper1_bed_b601_reequilibrated_stage2_90gpa.data",
+      "sha256": "cb32c3b0ed281c6fdbd4d9d4308f09450e2ee787b2fa6584422660bacb144a16"
+    }
+  ],
+  "standard_case_groups": [
+    {
+      "name": "principal_open_outlet_transport",
+      "manifest": "cases/clogging_scan/paper1_rescue_revision/rescue_unique_run_manifest.csv",
+      "expected_case_count": 35
+    },
+    {
+      "name": "five_case_loading_ct",
+      "manifest": "cases/clogging_scan/paper1_rescue_revision/geometric_clogging_corrected_branch/geometric_clogging_manifest.csv",
+      "expected_case_count": 5,
+      "run_ids": [
+        "paper1_clogging_df0p1_ug0p5_n3000",
+        "paper1_clogging_df0p1_ug0p5_n30000",
+        "paper1_clogging_df0p2_ug0p5_n3000",
+        "paper1_clogging_df0p2_ug0p5_n10000",
+        "paper1_clogging_df0p2_ug0p5_n30000"
+      ],
+      "required_resolved_case_dir_fragments": {
+        "paper1_clogging_df0p1_ug0p5_n30000": "corrective_full_rerun_20260730/paper1_clogging_df0p1_ug0p5_n30000",
+        "paper1_clogging_df0p2_ug0p5_n30000": "corrective_full_rerun_20260730/paper1_clogging_df0p2_ug0p5_n30000"
+      },
+      "resolved_case_lineage_records": {
+        "paper1_clogging_df0p1_ug0p5_n30000": "cases/clogging_scan/paper1_rescue_revision/analysis_results/P4_CLOUD_PROMOTION_COMPLETE.json"
+      }
+    },
+    {
+      "name": "single_factor_finite_re",
+      "manifest": "cases/clogging_scan/paper1_rescue_revision/finite_re_drag_sensitivity/finite_re_drag_manifest.csv",
+      "expected_case_count": 3
+    },
+    {
+      "name": "single_factor_full_vector",
+      "manifest": "cases/clogging_scan/paper1_rescue_revision/vector_stokes_drag_sensitivity/vector_stokes_drag_manifest.csv",
+      "expected_case_count": 3
+    },
+    {
+      "name": "single_factor_dynamic_bed",
+      "manifest": "cases/clogging_scan/paper1_rescue_revision/dynamic_bed_sensitivity/dynamic_bed_manifest.csv",
+      "expected_case_count": 3
+    },
+    {
+      "name": "pairwise_finite_re_dynamic_bed",
+      "manifest": "cases/clogging_scan/paper1_rescue_revision/combined_model_form_contingencies/combined_finite_re_dynamic_bed/combined_model_form_manifest.csv",
+      "expected_case_count": 3,
+      "run_ids": [
+        "paper1_combined_finite_re_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04",
+        "paper1_combined_finite_re_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12",
+        "paper1_combined_finite_re_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04"
+      ]
+    },
+    {
+      "name": "pairwise_finite_re_full_vector",
+      "manifest": "cases/clogging_scan/paper1_rescue_revision/combined_model_form_contingencies/combined_finite_re_full_vector/combined_model_form_manifest.csv",
+      "expected_case_count": 3,
+      "run_ids": [
+        "paper1_combined_finite_re_full_vector_open_df0p0175_ug3_b401_r401_t0p04",
+        "paper1_combined_finite_re_full_vector_open_df0p0225_ug2_b401_r401_t0p12",
+        "paper1_combined_finite_re_full_vector_open_df0p025_ug1_b401_r401_t0p04"
+      ]
+    },
+    {
+      "name": "pairwise_full_vector_dynamic_bed",
+      "manifest": "cases/clogging_scan/paper1_rescue_revision/combined_model_form_contingencies/combined_full_vector_dynamic_bed/combined_model_form_manifest.csv",
+      "expected_case_count": 3,
+      "run_ids": [
+        "paper1_combined_full_vector_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04",
+        "paper1_combined_full_vector_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12",
+        "paper1_combined_full_vector_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04"
+      ]
+    }
+  ]
+}

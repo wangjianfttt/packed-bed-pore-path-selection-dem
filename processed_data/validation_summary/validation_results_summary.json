@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "status": "complete_quantitative_validation_summary",
+  "row_count": 6,
+  "rendered_table_sha256": "5b983253f977e8a6bed246e97b3f9da7e661a8c1ab3c7d7e5a956b37a2d24f30",
+  "public_rows_sha256": "f46830a0a17262818d5a90ea6b4324ca9b3759cdf8af0971d82b5559e02120c7",
+  "source_sha256": {
+    "orthogonal_drag_gravity": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/single_particle_orthogonal_forces_metrics.json",
+      "sha256": "8e98322b0f5dc11dae06963e5bc52a4963ded8d87931c9048db119a618fd2f2e"
+    },
+    "hertz_collision": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/fine_bed_collision_limitforce_calibrated/dt5p0em10/collision_metrics.json",
+      "sha256": "08178207a008ace0fbe285f0624a85a8b517f30bf964765337174ef43015b60d"
+    },
+    "voxel_geometry": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/voxel_geometry_validation/voxel_geometry_validation.json",
+      "sha256": "928df42b02cd23fd672b2a9486986885205ab831a3ab3cdee504dc230aaad66e"
+    },
+    "independent_beds": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/bed_realizations_stage2/independent_bed_structure_metrics.csv",
+      "sha256": "6ea39071157232a875b92611675c723b62086624dc0725443338a751819d9cff"
+    },
+    "single_orifice": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_validation_summary.json",
+      "sha256": "4117d58fc05dfd23963dd81cf3e1fd84ee39c8266f92fa2f01ad1ad32e312231"
+    },
+    "single_orifice_position_response": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/siahaan2020_single_orifice/siahaan2020_position_response.json",
+      "sha256": "e9acf84299668205e3baeb55c39c2668fe232c324b267e9ed61a3eb673c72839"
+    },
+    "packed_bed_dispersion": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_validation_metrics.csv",
+      "sha256": "84ed73d308856d66f3feeb4121369107a1a6b4ab93249191f4366cde9e147571"
+    }
+  },
+  "headline_metrics": {
+    "single_orifice": {
+      "predicted_mean_s": 0.36230932078662487,
+      "observed_mean_s": 0.3983333333333334,
+      "rmse_s": 0.05336566924089542,
+      "position_pearson_r": 0.39420350511094226
+    },
+    "packed_bed_dispersion": {
+      "correlation": 0.9556063912641354,
+      "range_normalized_rmse": 0.2359219666494894,
+      "range_normalized_rmse_limit": 0.2,
+      "amplitude_criterion_met": false
+    }
+  },
+  "interpretation": "Component-level evidence only. No row validates absolute gas-swept BTC, pressure drop, or resolved gas-solid coupling."
+}

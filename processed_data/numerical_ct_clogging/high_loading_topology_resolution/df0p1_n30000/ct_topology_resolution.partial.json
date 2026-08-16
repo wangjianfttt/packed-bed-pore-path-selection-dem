@@ -1,0 +1,556 @@
+{
+  "status": "partial_resolution_comparison",
+  "case_label": "b401_df0p1_n30000",
+  "source_timestep": 25125000,
+  "completed_resolutions": [
+    {
+      "voxel_size_m": 9.999999999999999e-05,
+      "nx": 450,
+      "ny": 150,
+      "nz": 131,
+      "clean": {
+        "pore_euler_characteristic": -42571,
+        "pore_euler_density_m3": -4814362454.057111,
+        "physical_voxel_volume_m3": 8.842499999999999e-06,
+        "void_fraction": 0.40741668080294036,
+        "void_connectivity_definition": "6-neighbour face connectivity for foreground void with complementary 26-neighbour connectivity for the non-void phase",
+        "domain_boundary_convention": "Finite clipped physical domain; exterior voxels are not added and domain faces are not counted as pore-solid interface",
+        "box_partition_convention": "At each scale, nonempty-box counts are averaged over the eight Cartesian combinations of zero and half-box origin shifts; incomplete domain-edge boxes are padded only with false exterior values",
+        "interface_box_dimension": 2.6883493201110014,
+        "interface_box_fit_r2": 0.9988697592777062,
+        "physical_box_sizes_m": [
+          0.0002,
+          0.0004,
+          0.0008,
+          0.0016,
+          0.0032
+        ],
+        "box_sizes_voxels": [
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "interface_box_counts_mean": [
+          649913.75,
+          129663.0,
+          18836.125,
+          2606.125,
+          412.0
+        ],
+        "interface_box_counts_by_origin": [
+          [
+            647271,
+            648088,
+            650504,
+            651851,
+            648041,
+            649101,
+            651465,
+            652989
+          ],
+          [
+            128700,
+            130588,
+            128755,
+            130714,
+            128606,
+            130586,
+            128707,
+            130648
+          ],
+          [
+            18319,
+            18405,
+            19242,
+            19351,
+            18333,
+            18407,
+            19271,
+            19361
+          ],
+          [
+            2603,
+            2609,
+            2599,
+            2610,
+            2605,
+            2610,
+            2603,
+            2610
+          ],
+          [
+            374,
+            375,
+            447,
+            450,
+            375,
+            375,
+            450,
+            450
+          ]
+        ],
+        "box_origin_count_per_scale": 8,
+        "interface_voxel_count": 2152748,
+        "box_counting_scope": "Apparent exponent over the listed finite physical scales; not a scale-invariant material fractal dimension."
+      },
+      "loaded": {
+        "pore_euler_characteristic": -43013,
+        "pore_euler_density_m3": -4864348317.783433,
+        "physical_voxel_volume_m3": 8.842499999999999e-06,
+        "void_fraction": 0.406450438224484,
+        "void_connectivity_definition": "6-neighbour face connectivity for foreground void with complementary 26-neighbour connectivity for the non-void phase",
+        "domain_boundary_convention": "Finite clipped physical domain; exterior voxels are not added and domain faces are not counted as pore-solid interface",
+        "box_partition_convention": "At each scale, nonempty-box counts are averaged over the eight Cartesian combinations of zero and half-box origin shifts; incomplete domain-edge boxes are padded only with false exterior values",
+        "interface_box_dimension": 2.6892116538006547,
+        "interface_box_fit_r2": 0.9988854051995846,
+        "physical_box_sizes_m": [
+          0.0002,
+          0.0004,
+          0.0008,
+          0.0016,
+          0.0032
+        ],
+        "box_sizes_voxels": [
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "interface_box_counts_mean": [
+          651698.5,
+          129726.875,
+          18836.875,
+          2606.125,
+          412.0
+        ],
+        "interface_box_counts_by_origin": [
+          [
+            648676,
+            650010,
+            651945,
+            653793,
+            649681,
+            651160,
+            653192,
+            655131
+          ],
+          [
+            128720,
+            130650,
+            128774,
+            130772,
+            128674,
+            130697,
+            128771,
+            130757
+          ],
+          [
+            18319,
+            18405,
+            19242,
+            19352,
+            18334,
+            18407,
+            19272,
+            19364
+          ],
+          [
+            2603,
+            2609,
+            2599,
+            2610,
+            2605,
+            2610,
+            2603,
+            2610
+          ],
+          [
+            374,
+            375,
+            447,
+            450,
+            375,
+            375,
+            450,
+            450
+          ]
+        ],
+        "box_origin_count_per_scale": 8,
+        "interface_voxel_count": 2159634,
+        "box_counting_scope": "Apparent exponent over the listed finite physical scales; not a scale-invariant material fractal dimension."
+      },
+      "delta_pore_euler_characteristic": -442,
+      "delta_pore_euler_density_m3": -49985863.726322174,
+      "delta_interface_box_dimension": 0.0008623336896533829
+    },
+    {
+      "voxel_size_m": 4.9999999999999996e-05,
+      "nx": 900,
+      "ny": 300,
+      "nz": 261,
+      "clean": {
+        "pore_euler_characteristic": -45008,
+        "pore_euler_density_m3": -5109465020.576133,
+        "physical_voxel_volume_m3": 8.808749999999998e-06,
+        "void_fraction": 0.40548500070952176,
+        "void_connectivity_definition": "6-neighbour face connectivity for foreground void with complementary 26-neighbour connectivity for the non-void phase",
+        "domain_boundary_convention": "Finite clipped physical domain; exterior voxels are not added and domain faces are not counted as pore-solid interface",
+        "box_partition_convention": "At each scale, nonempty-box counts are averaged over the eight Cartesian combinations of zero and half-box origin shifts; incomplete domain-edge boxes are padded only with false exterior values",
+        "interface_box_dimension": 2.7374554733944985,
+        "interface_box_fit_r2": 0.9994941490701675,
+        "physical_box_sizes_m": [
+          0.0002,
+          0.0004,
+          0.0008,
+          0.0016,
+          0.0032
+        ],
+        "box_sizes_voxels": [
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "interface_box_counts_mean": [
+          756190.125,
+          134392.5,
+          18830.375,
+          2605.0,
+          411.75
+        ],
+        "interface_box_counts_by_origin": [
+          [
+            753079,
+            754682,
+            756665,
+            758344,
+            754083,
+            755752,
+            757789,
+            759127
+          ],
+          [
+            133455,
+            135278,
+            133488,
+            135414,
+            133417,
+            135326,
+            133461,
+            135301
+          ],
+          [
+            18308,
+            18405,
+            19230,
+            19352,
+            18324,
+            18407,
+            19258,
+            19359
+          ],
+          [
+            2602,
+            2609,
+            2598,
+            2610,
+            2601,
+            2610,
+            2600,
+            2610
+          ],
+          [
+            374,
+            375,
+            446,
+            450,
+            375,
+            375,
+            449,
+            450
+          ]
+        ],
+        "box_origin_count_per_scale": 8,
+        "interface_voxel_count": 9705326,
+        "box_counting_scope": "Apparent exponent over the listed finite physical scales; not a scale-invariant material fractal dimension."
+      },
+      "loaded": {
+        "pore_euler_characteristic": -49030,
+        "pore_euler_density_m3": -5566056477.933874,
+        "physical_voxel_volume_m3": 8.808749999999998e-06,
+        "void_fraction": 0.40459289059174114,
+        "void_connectivity_definition": "6-neighbour face connectivity for foreground void with complementary 26-neighbour connectivity for the non-void phase",
+        "domain_boundary_convention": "Finite clipped physical domain; exterior voxels are not added and domain faces are not counted as pore-solid interface",
+        "box_partition_convention": "At each scale, nonempty-box counts are averaged over the eight Cartesian combinations of zero and half-box origin shifts; incomplete domain-edge boxes are padded only with false exterior values",
+        "interface_box_dimension": 2.7384481483278393,
+        "interface_box_fit_r2": 0.9995042854061098,
+        "physical_box_sizes_m": [
+          0.0002,
+          0.0004,
+          0.0008,
+          0.0016,
+          0.0032
+        ],
+        "box_sizes_voxels": [
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "interface_box_counts_mean": [
+          758584.875,
+          134467.375,
+          18831.25,
+          2605.0,
+          411.75
+        ],
+        "interface_box_counts_by_origin": [
+          [
+            754875,
+            757122,
+            758547,
+            760919,
+            756346,
+            758591,
+            760154,
+            762125
+          ],
+          [
+            133486,
+            135345,
+            133512,
+            135473,
+            133509,
+            135455,
+            133539,
+            135420
+          ],
+          [
+            18308,
+            18405,
+            19230,
+            19353,
+            18325,
+            18407,
+            19259,
+            19363
+          ],
+          [
+            2602,
+            2609,
+            2598,
+            2610,
+            2601,
+            2610,
+            2600,
+            2610
+          ],
+          [
+            374,
+            375,
+            446,
+            450,
+            375,
+            375,
+            449,
+            450
+          ]
+        ],
+        "box_origin_count_per_scale": 8,
+        "interface_voxel_count": 9789604,
+        "box_counting_scope": "Apparent exponent over the listed finite physical scales; not a scale-invariant material fractal dimension."
+      },
+      "delta_pore_euler_characteristic": -4022,
+      "delta_pore_euler_density_m3": -456591457.35774136,
+      "delta_interface_box_dimension": 0.0009926749333408758
+    },
+    {
+      "voxel_size_m": 2.4999999999999998e-05,
+      "nx": 1800,
+      "ny": 600,
+      "nz": 523,
+      "clean": {
+        "pore_euler_characteristic": -50212,
+        "pore_euler_density_m3": -5689342114.581122,
+        "physical_voxel_volume_m3": 8.825624999999997e-06,
+        "void_fraction": 0.406692574888464,
+        "void_connectivity_definition": "6-neighbour face connectivity for foreground void with complementary 26-neighbour connectivity for the non-void phase",
+        "domain_boundary_convention": "Finite clipped physical domain; exterior voxels are not added and domain faces are not counted as pore-solid interface",
+        "box_partition_convention": "At each scale, nonempty-box counts are averaged over the eight Cartesian combinations of zero and half-box origin shifts; incomplete domain-edge boxes are padded only with false exterior values",
+        "interface_box_dimension": 2.75491060317603,
+        "interface_box_fit_r2": 0.9996316603479738,
+        "physical_box_sizes_m": [
+          0.0002,
+          0.0004,
+          0.0008,
+          0.0016,
+          0.0032
+        ],
+        "box_sizes_voxels": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "interface_box_counts_mean": [
+          798255.375,
+          136106.125,
+          18827.0,
+          2604.875,
+          411.75
+        ],
+        "interface_box_counts_by_origin": [
+          [
+            794688,
+            796676,
+            798380,
+            800649,
+            795817,
+            798216,
+            799967,
+            801650
+          ],
+          [
+            135214,
+            137019,
+            135215,
+            137027,
+            135155,
+            136970,
+            135257,
+            136992
+          ],
+          [
+            18303,
+            18405,
+            19220,
+            19349,
+            18322,
+            18407,
+            19252,
+            19358
+          ],
+          [
+            2602,
+            2609,
+            2598,
+            2610,
+            2601,
+            2610,
+            2599,
+            2610
+          ],
+          [
+            374,
+            375,
+            446,
+            450,
+            375,
+            375,
+            449,
+            450
+          ]
+        ],
+        "box_origin_count_per_scale": 8,
+        "interface_voxel_count": 40558176,
+        "box_counting_scope": "Apparent exponent over the listed finite physical scales; not a scale-invariant material fractal dimension."
+      },
+      "loaded": {
+        "pore_euler_characteristic": -69525,
+        "pore_euler_density_m3": -7877629063.097517,
+        "physical_voxel_volume_m3": 8.825624999999997e-06,
+        "void_fraction": 0.4058189345655407,
+        "void_connectivity_definition": "6-neighbour face connectivity for foreground void with complementary 26-neighbour connectivity for the non-void phase",
+        "domain_boundary_convention": "Finite clipped physical domain; exterior voxels are not added and domain faces are not counted as pore-solid interface",
+        "box_partition_convention": "At each scale, nonempty-box counts are averaged over the eight Cartesian combinations of zero and half-box origin shifts; incomplete domain-edge boxes are padded only with false exterior values",
+        "interface_box_dimension": 2.75587820043155,
+        "interface_box_fit_r2": 0.9996386496611264,
+        "physical_box_sizes_m": [
+          0.0002,
+          0.0004,
+          0.0008,
+          0.0016,
+          0.0032
+        ],
+        "box_sizes_voxels": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "interface_box_counts_mean": [
+          800700.75,
+          136186.375,
+          18827.875,
+          2604.875,
+          411.75
+        ],
+        "interface_box_counts_by_origin": [
+          [
+            796494,
+            799168,
+            800314,
+            803306,
+            798114,
+            801119,
+            802363,
+            804728
+          ],
+          [
+            135249,
+            137087,
+            135243,
+            137091,
+            135254,
+            137108,
+            135340,
+            137119
+          ],
+          [
+            18303,
+            18405,
+            19220,
+            19351,
+            18322,
+            18407,
+            19253,
+            19362
+          ],
+          [
+            2602,
+            2609,
+            2598,
+            2610,
+            2601,
+            2610,
+            2599,
+            2610
+          ],
+          [
+            374,
+            375,
+            446,
+            450,
+            375,
+            375,
+            449,
+            450
+          ]
+        ],
+        "box_origin_count_per_scale": 8,
+        "interface_voxel_count": 41043250,
+        "box_counting_scope": "Apparent exponent over the listed finite physical scales; not a scale-invariant material fractal dimension."
+      },
+      "delta_pore_euler_characteristic": -19313,
+      "delta_pore_euler_density_m3": -2188286948.5163946,
+      "delta_interface_box_dimension": 0.0009675972555198697
+    }
+  ]
+}

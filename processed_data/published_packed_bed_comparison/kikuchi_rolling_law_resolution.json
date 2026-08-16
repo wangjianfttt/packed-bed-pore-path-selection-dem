@@ -1,0 +1,25 @@
+{
+  "status": "resolved",
+  "source_equation": "M_r = (3/8) alpha b F_n",
+  "contact_radius_definition": "b = sqrt(R_eff * overlap)",
+  "single_contact_torque_verification_passed": true,
+  "single_contact_relative_error": 1.2151660667546567e-14,
+  "single_contact_relative_tolerance": 1e-08,
+  "profile_based_parameter_tuning_used": false,
+  "source_terminal_collection_fraction_inferred": false,
+  "artifact_count": 11,
+  "artifacts_sha256_verified_at_creation": true,
+  "artifacts_sha256": {
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/single_contact_torque_verification.json": "ce911394de8e7d35f986926a5a4ecfc9bc46f5887a1b55d0a6293571d2c8c4ac",
+    "/data1/wangjian/fractional_dem_project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/kikuchi_profile_normalization_semantics.json": "4c36c4e0a8bc194a429051f5bd8fa382e5f288beb30865fad1de1d357c81810a",
+    "/data1/wangjian/fractional_dem_project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/kikuchi_rolling_law_translation.json": "44a29238ff1ca45bed845b5d2b3b36931a51c34e26a96d441bb0b68f7d0fd212",
+    "/data1/wangjian/fractional_dem_project/papers/paper1_dem_breakthrough/paper1_rescue_revision/liggghts_extensions/rolling_model_kikuchi.h": "ad516c9f5c39bc2023a92a36cb54aa06f318c2ede5f928ef0b6e67b711466d99",
+    "/data1/wangjian/fractional_dem_project/build/liggghts_kikuchi_20260720/src/lmp_mpi_ubuntu-22.04_kikuchi": "aae021e8d1aee713222a252181bd6a5ca26d0fad3c19e31c0709adb1aa86b916",
+    "/data1/wangjian/fractional_dem_project/build/liggghts_kikuchi_20260720/kikuchi_build_sha256.txt": "57d91301a5d183fe1f9e20a5c63412e83639befb35512abf0f584b77729de7ae",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/in.kikuchi_single_contact": "cead8ff31d22e181e1b4292c3ac351ab7dba2c617b85d8a612ea8b42b291d14a",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/config.yaml": "47ecfeb2d1a75e2717ff08629059170a4639988b2c9222773976d5b383f79b80",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/single_contact.dump": "d1f28b53d272dd4525f4beed4e917a9a94d4c5afef257163f4dd756cedc27f2a",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/solver.stdout": "f2a15882ab42c365cf50f193fb2f2d9aef705a5759e0ad64c4c38d8affb135e2",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/kikuchi_rolling_single_contact_20260720/solver.stderr": "efc25ec29cc33a4aef089bf7d964cdee00735b93a46e2e8456b09110a4bdfe5d"
+  }
+}

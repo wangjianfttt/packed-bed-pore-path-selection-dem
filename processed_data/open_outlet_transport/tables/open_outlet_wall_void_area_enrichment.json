@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "scope": "Resolved first outlet events in the completed 25-case baseline matrix, normalized by the centre-accessible clean-bed void area at the physical outlet plane.",
+  "outlet_plane_m": 0.045,
+  "matrix_sha256": "bb41fd49b5882d6cc17e95b805459de534bcd15a714c225fb51d4a84de3e0fb2",
+  "bed_data_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+  "baseline_runs": 25,
+  "crossing_runs": 7,
+  "resolved_events": 42,
+  "fine_particle_diameters_m": [
+    1.75e-05,
+    2e-05,
+    2.25e-05,
+    2.5e-05,
+    3e-05
+  ],
+  "resolutions_um": [
+    10.0,
+    5.0,
+    2.5
+  ],
+  "primary_resolution_um": 2.5,
+  "primary_bands": [
+    {
+      "wall_band_dp": 0.5,
+      "resolved_events": 42,
+      "observed_wall_events": 38,
+      "observed_wall_fraction": 0.9047619047619048,
+      "clean_bed_accessible_void_expected_events": 5.8743614539505336,
+      "clean_bed_accessible_void_area_fraction": 0.13986574890358414,
+      "clean_bed_void_normalized_enrichment": 6.468788190492575,
+      "leave_one_crossing_run_out_enrichment_min": 6.396594491111586,
+      "leave_one_crossing_run_out_enrichment_max": 6.745595983754629
+    },
+    {
+      "wall_band_dp": 1.0,
+      "resolved_events": 42,
+      "observed_wall_events": 40,
+      "observed_wall_fraction": 0.9523809523809523,
+      "clean_bed_accessible_void_expected_events": 11.255596330859202,
+      "clean_bed_accessible_void_area_fraction": 0.267990388829981,
+      "clean_bed_void_normalized_enrichment": 3.553787718055679,
+      "leave_one_crossing_run_out_enrichment_min": 3.512312320487922,
+      "leave_one_crossing_run_out_enrichment_max": 3.7290148653209902
+    }
+  ],
+  "condition_consistency": [
+    {
+      "wall_band_dp": 0.5,
+      "crossing_condition_count": 7,
+      "conditions_with_enrichment_above_one": 7,
+      "condition_enrichment_min": 6.251847220337556,
+      "condition_enrichment_median": 7.1233303153981185,
+      "condition_enrichment_max": 7.155211247215516,
+      "interpretation": "Equal-condition descriptive consistency; the seven conditions share one packed bed and are not independent packing replicates."
+    },
+    {
+      "wall_band_dp": 1.0,
+      "crossing_condition_count": 7,
+      "conditions_with_enrichment_above_one": 7,
+      "condition_enrichment_min": 3.422215424697347,
+      "condition_enrichment_median": 3.7260890725584623,
+      "condition_enrichment_max": 3.733325917851652,
+      "interpretation": "Equal-condition descriptive consistency; the seven conditions share one packed bed and are not independent packing replicates."
+    }
+  ],
+  "resolution_summaries": [
+    {
+      "target_resolution_um": 10.0,
+      "fine_particle_size_count": 5,
+      "bands": [
+        {
+          "wall_band_dp": 0.5,
+          "resolved_events": 42,
+          "observed_wall_events": 38,
+          "observed_wall_fraction": 0.9047619047619048,
+          "clean_bed_accessible_void_expected_events": 5.872253688388666,
+          "clean_bed_accessible_void_area_fraction": 0.13981556400925393,
+          "clean_bed_void_normalized_enrichment": 6.471110073997353,
+          "leave_one_crossing_run_out_enrichment_min": 6.398897108178526,
+          "leave_one_crossing_run_out_enrichment_max": 6.748105923537342
+        },
+        {
+          "wall_band_dp": 1.0,
+          "resolved_events": 42,
+          "observed_wall_events": 40,
+          "observed_wall_fraction": 0.9523809523809523,
+          "clean_bed_accessible_void_expected_events": 11.251405195959293,
+          "clean_bed_accessible_void_area_fraction": 0.2678905999037927,
+          "clean_bed_void_normalized_enrichment": 3.555111499705402,
+          "leave_one_crossing_run_out_enrichment_min": 3.5134886216654624,
+          "leave_one_crossing_run_out_enrichment_max": 3.7304736807815515
+        }
+      ]
+    },
+    {
+      "target_resolution_um": 5.0,
+      "fine_particle_size_count": 5,
+      "bands": [
+        {
+          "wall_band_dp": 0.5,
+          "resolved_events": 42,
+          "observed_wall_events": 38,
+          "observed_wall_fraction": 0.9047619047619048,
+          "clean_bed_accessible_void_expected_events": 5.873868956237527,
+          "clean_bed_accessible_void_area_fraction": 0.13985402276756018,
+          "clean_bed_void_normalized_enrichment": 6.4693305695298795,
+          "leave_one_crossing_run_out_enrichment_min": 6.39714774741713,
+          "leave_one_crossing_run_out_enrichment_max": 6.7463875178424715
+        },
+        {
+          "wall_band_dp": 1.0,
+          "resolved_events": 42,
+          "observed_wall_events": 40,
+          "observed_wall_fraction": 0.9523809523809523,
+          "clean_bed_accessible_void_expected_events": 11.254534295899376,
+          "clean_bed_accessible_void_area_fraction": 0.2679651022833185,
+          "clean_bed_void_normalized_enrichment": 3.554123071496092,
+          "leave_one_crossing_run_out_enrichment_min": 3.5125771060099065,
+          "leave_one_crossing_run_out_enrichment_max": 3.729494394527187
+        }
+      ]
+    },
+    {
+      "target_resolution_um": 2.5,
+      "fine_particle_size_count": 5,
+      "bands": [
+        {
+          "wall_band_dp": 0.5,
+          "resolved_events": 42,
+          "observed_wall_events": 38,
+          "observed_wall_fraction": 0.9047619047619048,
+          "clean_bed_accessible_void_expected_events": 5.8743614539505336,
+          "clean_bed_accessible_void_area_fraction": 0.13986574890358414,
+          "clean_bed_void_normalized_enrichment": 6.468788190492575,
+          "leave_one_crossing_run_out_enrichment_min": 6.396594491111586,
+          "leave_one_crossing_run_out_enrichment_max": 6.745595983754629
+        },
+        {
+          "wall_band_dp": 1.0,
+          "resolved_events": 42,
+          "observed_wall_events": 40,
+          "observed_wall_fraction": 0.9523809523809523,
+          "clean_bed_accessible_void_expected_events": 11.255596330859202,
+          "clean_bed_accessible_void_area_fraction": 0.267990388829981,
+          "clean_bed_void_normalized_enrichment": 3.553787718055679,
+          "leave_one_crossing_run_out_enrichment_min": 3.512312320487922,
+          "leave_one_crossing_run_out_enrichment_max": 3.7290148653209902
+        }
+      ]
+    }
+  ],
+  "resolution_convergence": [
+    {
+      "wall_band_dp": 0.5,
+      "clean_bed_accessible_void_area_fraction_min": 0.13981556400925393,
+      "clean_bed_accessible_void_area_fraction_max": 0.13986574890358414,
+      "clean_bed_accessible_void_area_fraction_range": 5.01848943302019e-05,
+      "clean_bed_void_normalized_enrichment_min": 6.468788190492575,
+      "clean_bed_void_normalized_enrichment_max": 6.471110073997353,
+      "clean_bed_void_normalized_enrichment_range": 0.0023218835047780217
+    },
+    {
+      "wall_band_dp": 1.0,
+      "clean_bed_accessible_void_area_fraction_min": 0.2678905999037927,
+      "clean_bed_accessible_void_area_fraction_max": 0.267990388829981,
+      "clean_bed_accessible_void_area_fraction_range": 9.978892618828228e-05,
+      "clean_bed_void_normalized_enrichment_min": 3.553787718055679,
+      "clean_bed_void_normalized_enrichment_max": 3.555111499705402,
+      "clean_bed_void_normalized_enrichment_range": 0.0013237816497229105
+    }
+  ],
+  "interpretation": "The clean-bed outlet mask includes confining-wall clearance and bed-sphere exclusion at x=45 mm. It does not resolve local gas flux, a hydrodynamic wall-channeling coefficient, or transient fine-particle obstruction."
+}

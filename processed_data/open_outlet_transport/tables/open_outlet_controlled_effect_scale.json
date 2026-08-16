@@ -1,0 +1,32 @@
+{
+  "velocity_span_across_five_levels_by_size": [
+    0.008,
+    0.0026666666666666,
+    0.0006666666666666,
+    0.0006666666666666,
+    0.0
+  ],
+  "size_span_across_five_levels_by_velocity": [
+    0.0,
+    0.0,
+    0.0,
+    0.0013333333333333,
+    0.008
+  ],
+  "median_velocity_span": 0.0006666666666666,
+  "median_size_span": 0.0,
+  "release_realization_range": 0.0006666666666666,
+  "release_realizations": 5,
+  "packing_realization_range": 0.0,
+  "packing_realizations": 3,
+  "two_factor_descriptive_decomposition": {
+    "size_main_effect_fraction": 0.17640736262259976,
+    "velocity_main_effect_fraction": 0.3288996372430382,
+    "nonadditive_remainder_fraction": 0.49469300013436196,
+    "maximum_absolute_nonadditive_btc": 0.004293333333333368,
+    "sum_of_squares_closure_error": 0.0,
+    "scope": "exact descriptive decomposition of the complete 5 x 5 case grid; the nonadditive remainder is not an inferential interaction test or a population variance component because each cell has one realization"
+  },
+  "condition": "df/dp=0.0225, ug=2 m/s, t=0.04 s for realization ranges",
+  "scope": "descriptive effect-scale comparison; not a population variance decomposition, hypothesis test, or uncertainty propagation"
+}

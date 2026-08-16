@@ -1,0 +1,66 @@
+{
+  "status": "passed_runtime_snapshot",
+  "passed": true,
+  "scope": "nonterminal runtime health; not terminal transport, paired sensitivity or numerical-CT evidence",
+  "generated_at_utc": "2026-08-14T09:08:12.338475+00:00",
+  "case_count": 2,
+  "cases": [
+    {
+      "run_id": "paper1_clogging_df0p1_ug0p5_n30000",
+      "case_dir": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/cloud_completed_trajectory_job_18388/paper1_clogging_df0p1_ug0p5_n30000",
+      "latest_dump": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/cloud_completed_trajectory_job_18388/paper1_clogging_df0p1_ug0p5_n30000/paper1_clogging_df0p1_ug0p5_n30000_type2_25125000.dump",
+      "latest_step": 25125000,
+      "target_step": 25125000,
+      "saved_step_fraction": 1.0,
+      "intended_fine_count": 30000,
+      "inserted_count_at_latest_step": 30000,
+      "in_domain_fine_count": 30000,
+      "removed_or_crossed_count_lower_bound": 0,
+      "thermo_atom_count": 40000,
+      "thermo_atom_delta": 0,
+      "solver_stdout_sources": [
+        "run_stdout.log",
+        "accelerated_run_stdout.log",
+        "cloud_run_stdout.log"
+      ],
+      "checks": {
+        "saved_step_within_target": true,
+        "inserted_count_within_intended_count": true,
+        "in_domain_count_not_above_inserted": true,
+        "latest_ids_unique": true,
+        "current_attempt_has_no_fatal_signature": true,
+        "latest_dump_has_aligned_thermo": true,
+        "latest_thermo_atom_count_matches_dump": true
+      },
+      "passed": true
+    },
+    {
+      "run_id": "paper1_clogging_df0p2_ug0p5_n30000",
+      "case_dir": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/corrective_full_rerun_20260730/paper1_clogging_df0p2_ug0p5_n30000",
+      "latest_dump": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/corrective_full_rerun_20260730/paper1_clogging_df0p2_ug0p5_n30000/paper1_clogging_df0p2_ug0p5_n30000_type2_12562500.dump",
+      "latest_step": 12562500,
+      "target_step": 12562500,
+      "saved_step_fraction": 1.0,
+      "intended_fine_count": 30000,
+      "inserted_count_at_latest_step": 30000,
+      "in_domain_fine_count": 30000,
+      "removed_or_crossed_count_lower_bound": 0,
+      "thermo_atom_count": 40000,
+      "thermo_atom_delta": 0,
+      "solver_stdout_sources": [
+        "run_stdout.log",
+        "accelerated_run_stdout.log"
+      ],
+      "checks": {
+        "saved_step_within_target": true,
+        "inserted_count_within_intended_count": true,
+        "in_domain_count_not_above_inserted": true,
+        "latest_ids_unique": true,
+        "current_attempt_has_no_fatal_signature": true,
+        "latest_dump_has_aligned_thermo": true,
+        "latest_thermo_atom_count_matches_dump": true
+      },
+      "passed": true
+    }
+  ]
+}

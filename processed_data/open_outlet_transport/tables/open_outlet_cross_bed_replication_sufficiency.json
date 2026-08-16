@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "insufficient_for_cross_bed_pathway_replication",
+  "scope": "Frozen Ug=2 m/s packing-repeat subset at df/dp=0.0200, 0.0225 and 0.0250, evaluated at the common 0.04 s horizon.",
+  "reporting_horizon_s": 0.04,
+  "synthesis_provenance_sha256": "e05ffc191860ad6a187d25afc00a048086406b37168f48fdd62d9e2d41efddc6",
+  "case_count_all_three_beds": 9,
+  "particle_count_all_three_beds": 27000,
+  "first_passage_count_all_three_beds": 1,
+  "independent_repeat_case_count": 6,
+  "independent_repeat_particle_count": 18000,
+  "independent_repeat_first_passage_count": 1,
+  "independent_repeat_positive_case_count": 1,
+  "independent_repeat_resolved_first_passage_count": 1,
+  "independent_repeat_within_0p5dp_of_wall_count": 1,
+  "positive_beds_by_diameter": {
+    "0.02": [
+      "b501"
+    ],
+    "0.0225": [],
+    "0.025": []
+  },
+  "diameters_with_positive_passage_in_two_or_more_beds": 0,
+  "interpretation": "The one independent-bed event is spatially consistent with a wall-adjacent route, but one event in one of six repeat runs cannot establish cross-bed replication or a population event frequency. The three-bed clean-outlet calculation therefore remains a static denominator-sensitivity test."
+}

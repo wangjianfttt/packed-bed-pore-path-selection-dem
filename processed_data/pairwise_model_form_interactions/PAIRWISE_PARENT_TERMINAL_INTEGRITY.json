@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "status": "complete_pairwise_parent_terminal_integrity",
+  "generated_at_utc": "2026-08-16T03:29:43.314215+00:00",
+  "config": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/configs/pairwise_model_form_interactions.json",
+  "config_sha256": "f328a3f8b20be91267f3bdccbb9bc09dde4bbdb5db988999e74b1e9d65b68b79",
+  "parent_count": 9,
+  "all_parent_endpoints_complete": true,
+  "issues": [],
+  "artifacts": {
+    "analysis/combined_finite_re_full_vector/sensitivity_runtime_audit.csv": "8d5c29e0f854e252732cc0b2d7c2427293ea5b712eefbd98837259279bca2e05",
+    "analysis/combined_finite_re_dynamic_bed/sensitivity_runtime_audit.csv": "ceaa3809d53320053c067bf57863fb8cea747fba6ae43f59ab7337623aa3e38a",
+    "analysis/combined_full_vector_dynamic_bed/sensitivity_runtime_audit.csv": "b8d35e3c2539cb49eb5b3bf0b8f2659a848b28811ab6aaf1f78bec80a5bb2283"
+  },
+  "records": [
+    {
+      "pairwise_model": "finite_re_dynamic_bed",
+      "run_id": "paper1_combined_finite_re_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04",
+      "latest_step": 81000000,
+      "target_step": 81000000,
+      "dangerous_neighbor_builds_total": 0,
+      "checkpoint_continuation_count": 0,
+      "checkpoint_continuation_step": null,
+      "solver_stdout_sources": "run_stdout.log",
+      "solver_stderr_source": "run_stderr.log"
+    },
+    {
+      "pairwise_model": "finite_re_dynamic_bed",
+      "run_id": "paper1_combined_finite_re_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12",
+      "latest_step": 241000000,
+      "target_step": 241000000,
+      "dangerous_neighbor_builds_total": 0,
+      "checkpoint_continuation_count": 1,
+      "checkpoint_continuation_step": 129600000,
+      "solver_stdout_sources": "run_stdout.log;accelerated_run_stdout.log",
+      "solver_stderr_source": "accelerated_run_stderr.log"
+    },
+    {
+      "pairwise_model": "finite_re_dynamic_bed",
+      "run_id": "paper1_combined_finite_re_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04",
+      "latest_step": 81000000,
+      "target_step": 81000000,
+      "dangerous_neighbor_builds_total": 0,
+      "checkpoint_continuation_count": 0,
+      "checkpoint_continuation_step": null,
+      "solver_stdout_sources": "run_stdout.log",
+      "solver_stderr_source": "run_stderr.log"
+    },
+    {
+      "pairwise_model": "finite_re_full_vector",
+      "run_id": "paper1_combined_finite_re_full_vector_open_df0p0175_ug3_b401_r401_t0p04",
+      "latest_step": 81000000,
+      "target_step": 81000000,
+      "dangerous_neighbor_builds_total": 0,
+      "checkpoint_continuation_count": 0,
+      "checkpoint_continuation_step": null,
+      "solver_stdout_sources": "run_stdout.log",
+      "solver_stderr_source": "run_stderr.log"
+    },
+    {
+      "pairwise_model": "finite_re_full_vector",
+      "run_id": "paper1_combined_finite_re_full_vector_open_df0p0225_ug2_b401_r401_t0p12",
+      "latest_step": 241000000,
+      "target_step": 241000000,
+      "dangerous_neighbor_builds_total": 0,
+      "checkpoint_continuation_count": 1,
+      "checkpoint_continuation_step": 97200000,
+      "solver_stdout_sources": "run_stdout.log;accelerated_run_stdout.log",
+      "solver_stderr_source": "accelerated_run_stderr.log"
+    },
+    {
+      "pairwise_model": "finite_re_full_vector",
+      "run_id": "paper1_combined_finite_re_full_vector_open_df0p025_ug1_b401_r401_t0p04",
+      "latest_step": 81000000,
+      "target_step": 81000000,
+      "dangerous_neighbor_builds_total": 0,
+      "checkpoint_continuation_count": 0,
+      "checkpoint_continuation_step": null,
+      "solver_stdout_sources": "run_stdout.log",
+      "solver_stderr_source": "run_stderr.log"
+    },
+    {
+      "pairwise_model": "full_vector_dynamic_bed",
+      "run_id": "paper1_combined_full_vector_dynamic_bed_open_df0p0175_ug3_b401_r401_t0p04",
+      "latest_step": 81000000,
+      "target_step": 81000000,
+      "dangerous_neighbor_builds_total": 0,
+      "checkpoint_continuation_count": 0,
+      "checkpoint_continuation_step": null,
+      "solver_stdout_sources": "run_stdout.log",
+      "solver_stderr_source": "run_stderr.log"
+    },
+    {
+      "pairwise_model": "full_vector_dynamic_bed",
+      "run_id": "paper1_combined_full_vector_dynamic_bed_open_df0p0225_ug2_b401_r401_t0p12",
+      "latest_step": 241000000,
+      "target_step": 241000000,
+      "dangerous_neighbor_builds_total": 0,
+      "checkpoint_continuation_count": 1,
+      "checkpoint_continuation_step": 145800000,
+      "solver_stdout_sources": "run_stdout.log;accelerated_run_stdout.log",
+      "solver_stderr_source": "accelerated_run_stderr.log"
+    },
+    {
+      "pairwise_model": "full_vector_dynamic_bed",
+      "run_id": "paper1_combined_full_vector_dynamic_bed_open_df0p025_ug1_b401_r401_t0p04",
+      "latest_step": 81000000,
+      "target_step": 81000000,
+      "dangerous_neighbor_builds_total": 0,
+      "checkpoint_continuation_count": 0,
+      "checkpoint_continuation_step": null,
+      "solver_stdout_sources": "run_stdout.log",
+      "solver_stderr_source": "run_stderr.log"
+    }
+  ],
+  "scope": "nine predeclared pairwise parent trajectories at their individual solver endpoints, including checkpoint-continuation log sources"
+}

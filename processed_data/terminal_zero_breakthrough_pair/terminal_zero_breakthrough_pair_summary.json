@@ -1,0 +1,242 @@
+{
+  "status": "complete_terminal_pair",
+  "comparability": {
+    "same_bed_sha256": true,
+    "same_particle_ids": true,
+    "same_saved_timesteps": true,
+    "same_particle_count": true,
+    "same_terminal_step": true,
+    "bed_data_sha256": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+    "particle_count": 3000,
+    "frame_count": 51,
+    "terminal_step": 81000000,
+    "particle_id_sha256": "aea31f052be356a640b3979342a0b50f640118a5726837c41a72fee2cbd1a872",
+    "scope": "Same bed, release seed and saved times; particle-level initial coordinates differ after changing fine-particle diameter, so comparisons are distributional rather than paired-ID inference."
+  },
+  "cases": [
+    {
+      "label": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "run_id": "paper1_rescue_open_df0p0225_ug1p5_b401_r401_t0p04",
+      "fine_diameter_m": 2.25e-05,
+      "gas_velocity_m_s": 1.5,
+      "stokes_drag_to_weight": 44.584909657267715,
+      "particle_count": 3000,
+      "terminal_time_s": 0.0405,
+      "outlet_m": 0.045,
+      "btc_final": 0.0,
+      "retention_final": 1.0,
+      "mean_terminal_x_m": 0.010937108184666653,
+      "median_terminal_x_m": 0.01124915,
+      "x90_terminal_m": 0.01430539,
+      "x99_terminal_m": 0.021600191999999997,
+      "maximum_terminal_x_m": 0.0287349
+    },
+    {
+      "label": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "run_id": "paper1_rescue_open_df0p025_ug1_b401_r401_t0p04",
+      "fine_diameter_m": 2.5e-05,
+      "gas_velocity_m_s": 1.0,
+      "stokes_drag_to_weight": 24.075851214924565,
+      "particle_count": 3000,
+      "terminal_time_s": 0.0405,
+      "outlet_m": 0.045,
+      "btc_final": 0.0,
+      "retention_final": 1.0,
+      "mean_terminal_x_m": 0.008293795773666648,
+      "median_terminal_x_m": 0.00842633,
+      "x90_terminal_m": 0.01067885999999991,
+      "x99_terminal_m": 0.016345953999999996,
+      "maximum_terminal_x_m": 0.023633
+    }
+  ],
+  "stage_survival": [
+    {
+      "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "threshold_m": 0.005,
+      "threshold_mm": 5.0,
+      "particle_count_at_or_beyond": 2780,
+      "cumulative_fraction": 0.9266666666666666,
+      "conditional_fraction_from_previous_stage": 0.9266666666666666
+    },
+    {
+      "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "threshold_m": 0.01,
+      "threshold_mm": 10.0,
+      "particle_count_at_or_beyond": 2108,
+      "cumulative_fraction": 0.7026666666666667,
+      "conditional_fraction_from_previous_stage": 0.758273381294964
+    },
+    {
+      "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "threshold_m": 0.015,
+      "threshold_mm": 15.0,
+      "particle_count_at_or_beyond": 242,
+      "cumulative_fraction": 0.08066666666666666,
+      "conditional_fraction_from_previous_stage": 0.11480075901328272
+    },
+    {
+      "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "threshold_m": 0.02,
+      "threshold_mm": 20.0,
+      "particle_count_at_or_beyond": 68,
+      "cumulative_fraction": 0.02266666666666667,
+      "conditional_fraction_from_previous_stage": 0.2809917355371901
+    },
+    {
+      "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "threshold_m": 0.025,
+      "threshold_mm": 25.0,
+      "particle_count_at_or_beyond": 10,
+      "cumulative_fraction": 0.0033333333333333335,
+      "conditional_fraction_from_previous_stage": 0.14705882352941177
+    },
+    {
+      "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "threshold_m": 0.005,
+      "threshold_mm": 5.0,
+      "particle_count_at_or_beyond": 2725,
+      "cumulative_fraction": 0.9083333333333333,
+      "conditional_fraction_from_previous_stage": 0.9083333333333333
+    },
+    {
+      "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "threshold_m": 0.01,
+      "threshold_mm": 10.0,
+      "particle_count_at_or_beyond": 479,
+      "cumulative_fraction": 0.15966666666666668,
+      "conditional_fraction_from_previous_stage": 0.17577981651376148
+    },
+    {
+      "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "threshold_m": 0.015,
+      "threshold_mm": 15.0,
+      "particle_count_at_or_beyond": 55,
+      "cumulative_fraction": 0.018333333333333333,
+      "conditional_fraction_from_previous_stage": 0.11482254697286012
+    },
+    {
+      "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "threshold_m": 0.02,
+      "threshold_mm": 20.0,
+      "particle_count_at_or_beyond": 6,
+      "cumulative_fraction": 0.002,
+      "conditional_fraction_from_previous_stage": 0.1090909090909091
+    },
+    {
+      "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "threshold_m": 0.025,
+      "threshold_mm": 25.0,
+      "particle_count_at_or_beyond": 0,
+      "cumulative_fraction": 0.0,
+      "conditional_fraction_from_previous_stage": 0.0
+    }
+  ],
+  "deep_pathway_metrics": [
+    {
+      "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "metric": "sampled_tortuosity",
+      "metric_label": "Tortuosity",
+      "deep_threshold_m": 0.015,
+      "deep_particle_count": 242,
+      "shallow_particle_count": 2758,
+      "deep_median": 1.1540534785907823,
+      "shallow_median": 1.2958446748743233,
+      "deep_to_shallow_median_ratio": 0.8905800988090702
+    },
+    {
+      "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "metric": "sampled_backtracking_fraction",
+      "metric_label": "Backtracking",
+      "deep_threshold_m": 0.015,
+      "deep_particle_count": 242,
+      "shallow_particle_count": 2758,
+      "deep_median": 0.0010575831108783,
+      "shallow_median": 0.00743015751531545,
+      "deep_to_shallow_median_ratio": 0.1423365667145483
+    },
+    {
+      "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "metric": "sampled_transverse_to_axial_path",
+      "metric_label": "Transverse/axial path",
+      "deep_threshold_m": 0.015,
+      "deep_particle_count": 242,
+      "shallow_particle_count": 2758,
+      "deep_median": 0.43378382118671754,
+      "shallow_median": 0.6606869906611381,
+      "deep_to_shallow_median_ratio": 0.6565647989415344
+    },
+    {
+      "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+      "metric": "sampled_bed_proximity_fraction",
+      "metric_label": "Bed proximity",
+      "deep_threshold_m": 0.015,
+      "deep_particle_count": 242,
+      "shallow_particle_count": 2758,
+      "deep_median": 0.14,
+      "shallow_median": 0.2765957446808511,
+      "deep_to_shallow_median_ratio": 0.5061538461538462
+    },
+    {
+      "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "metric": "sampled_tortuosity",
+      "metric_label": "Tortuosity",
+      "deep_threshold_m": 0.015,
+      "deep_particle_count": 55,
+      "shallow_particle_count": 2945,
+      "deep_median": 1.113367624535834,
+      "shallow_median": 1.3116885672764795,
+      "deep_to_shallow_median_ratio": 0.84880485529242
+    },
+    {
+      "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "metric": "sampled_backtracking_fraction",
+      "metric_label": "Backtracking",
+      "deep_threshold_m": 0.015,
+      "deep_particle_count": 55,
+      "shallow_particle_count": 2945,
+      "deep_median": 0.0006635158171962,
+      "shallow_median": 0.0102730948266596,
+      "deep_to_shallow_median_ratio": 0.06458772438022445
+    },
+    {
+      "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "metric": "sampled_transverse_to_axial_path",
+      "metric_label": "Transverse/axial path",
+      "deep_threshold_m": 0.015,
+      "deep_particle_count": 55,
+      "shallow_particle_count": 2945,
+      "deep_median": 0.3459954175625379,
+      "shallow_median": 0.664373664731729,
+      "deep_to_shallow_median_ratio": 0.5207843656810949
+    },
+    {
+      "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+      "metric": "sampled_bed_proximity_fraction",
+      "metric_label": "Bed proximity",
+      "deep_threshold_m": 0.015,
+      "deep_particle_count": 55,
+      "shallow_particle_count": 2945,
+      "deep_median": 0.1136363636363636,
+      "shallow_median": 0.2857142857142857,
+      "deep_to_shallow_median_ratio": 0.39772727272727265
+    }
+  ],
+  "input_sha256": {
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p0225_ug1p5_b401_r401_t0p04_20260723/audit.json": "a0ee687ee0a7faec9c6848a64a642ec08ce890987c0a582ced3a24544ccca47b",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p0225_ug1p5_b401_r401_t0p04_20260723/breakthrough_timeseries.csv": "5ccbd50af7c5478f029be6a1f7689d6f18f34e65ccb9665c9875f2b2b92a8748",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p0225_ug1p5_b401_r401_t0p04_20260723/particle_first_passage.csv": "358c650cf4f247c3084a5f1c9c099e47d507d390f71196bba94da0187655af31",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p025_ug1_b401_r401_t0p04_20260723/audit.json": "1492998d6bff23b992eb2c1f7e5d2c78133fbfcc1823c9aa51fd292f10dcc109",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p025_ug1_b401_r401_t0p04_20260723/breakthrough_timeseries.csv": "599ddea0c9a87e8256f3973b91a9e28293eccaba45ee59a45fd1b169d28844ad",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/terminal_df0p025_ug1_b401_r401_t0p04_20260723/particle_first_passage.csv": "394041bcbbb55a73fb177231a83c681e4ec1c99f0af6fa5a552ad84701d8e72a"
+  },
+  "output_sha256": {
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair_stage_survival.csv": "1798407733022e98c51ea95d65c0b9a9ad49e1847a40082485c20541f115aa7f",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair_release_cohorts.csv": "7149552e03b87bb373bdd731b6061dbbd162ea52645d2b340db29aa970ecbfb3",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair_pathway_metrics.csv": "496055b84c5d2bfbfecd7d712b946725ab55e421cbb6ad7611fcb422fd5841fc",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.pdf": "4414d578cf5051999ae01424ea101479e75a2f6b2ad78f93823f2b1f500f8c46",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.eps": "6993f0ed1377cf1b832618144ad3f783e22b37e219d67951fa697ba80ba1d8a1",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.tiff": "25f77ecf1d48e6692759dd8062c2c348588621a1e724b88423cc9b728df302eb",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair.png": "9caaa3bfdf36d620a8886a662c2ef8a87ffb65ff3400b73b9c877a38d7745e6b"
+  },
+  "interpretation_scope": "Two completed conditions from one bed and one release realization. Values describe terminal in-bed migration and serial depth selection; they do not establish the complete size-velocity response or between-realization uncertainty."
+}

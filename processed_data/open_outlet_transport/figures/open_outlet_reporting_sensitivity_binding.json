@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "status": "verified_reporting_sensitivity_figure",
+  "release_realizations": [
+    401,
+    501,
+    601
+  ],
+  "observation_windows_s": [
+    0.04,
+    0.08,
+    0.12
+  ],
+  "count_based_btc_reporting_levels": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "input_sha256": {
+    "observation_window_realizations": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_observation_window_realizations.csv",
+      "sha256": "713215a94772b80a6a3d1fecb301caf75e107f6adf1af52a7b47151a39ebe483"
+    },
+    "criterion_sensitivity": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_criterion_sensitivity.csv",
+      "sha256": "64936b9f0f13ce8004cff5bb0ca341da9e9f59c90f8192c7444b3545f8e95a19"
+    }
+  },
+  "output_sha256": {
+    "pdf": "47656765926b384ae752fe983c9a262957b29bd041c06e18fa75532d81518556",
+    "eps": "08356f7961500062b3ff5d8c47843b03d8860edbc08e96a0b50986ffbdb996e0",
+    "tiff": "e8574e188c7eb765de5322eac7c95b2917a45d89fa43a06ce8362ffd058cceb0",
+    "png": "e5b43d673987db264df9ffa097f2e499119b1f4e8cfe65eb48fc1c50f3b260b1"
+  },
+  "metadata_path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/figures/open_outlet_reporting_sensitivity_figure.json",
+  "metadata_sha256": "60ca64ef69934d696706ab89208ebb617e2a8a22ea9744c1a3ab5719166d3e84",
+  "scope": "Source and render integrity for finite-window count-based reporting sensitivity; reporting levels are not physical critical thresholds."
+}

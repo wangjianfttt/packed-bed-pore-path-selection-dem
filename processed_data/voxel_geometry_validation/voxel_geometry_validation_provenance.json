@@ -1,0 +1,32 @@
+{
+  "status": "complete_analytic_voxel_geometry_validation",
+  "script_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/validate_voxel_geometry.py",
+  "script_sha256": "840b9246c173c169f664131ac666cfc76a6d84462f529f7e98a9987ff90acfe4",
+  "parameters": {
+    "radius_m": 0.0005,
+    "domain_m": [
+      0.002,
+      0.002,
+      0.002
+    ],
+    "voxel_sizes_m": [
+      0.0002,
+      0.0001,
+      5e-05,
+      2.5e-05
+    ],
+    "error_limits": {
+      "5e-05": 0.01,
+      "2.5e-05": 0.002
+    }
+  },
+  "artifact_sha256": {
+    "voxel_geometry_validation.csv": "f18a65ee55a58036a884743cc2a8affb108245d20d17669ef231b9fcad9f8f18",
+    "voxel_geometry_validation.json": "928df42b02cd23fd672b2a9486986885205ab831a3ab3cdee504dc230aaad66e",
+    "voxel_geometry_validation.pdf": "0af2bfdd2a8af4a8fb57a90b90dc736ee73c896e5ba9037e43a6c75098bd1e3d",
+    "voxel_geometry_validation.eps": "21ebd77bf9871d04315d581a2b7c836abcbc84249616dec3304e1dd2c3828adb",
+    "voxel_geometry_validation.tiff": "8fd0bb5c349ecc9dabec10ec2cbcf6f9ed5917eb224a9053fcaa45d1e85bda56",
+    "voxel_geometry_validation.png": "79af401ecc0f68ecf2cb79ccdd47e62fe5b1cf0c87b31d234b94123e16e92908"
+  },
+  "scope": "Analytic verification of centre-sampled sphere volume and overlap union handling; not validation of experimental CT segmentation."
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:30:13.975826+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_mechanism_figures.R",
+    "bytes": 63555,
+    "sha256": "cc6f667df122b78988bec8ab966c676a2969ebcd8704515156dbb76f5801bf4e"
+  },
+  "panel_count": 4,
+  "bed_count": 3,
+  "bed_seeds": [
+    401,
+    501,
+    601
+  ],
+  "all_beds_same_response_direction": true,
+  "scope": "Numerical-CT geometry and porosity-derived Kozeny-Carman resistance only; no pressure field, adhesion law or two-way gas feedback is solved.",
+  "input_sha256": {
+    "endpoint_metrics": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct_metrics.csv",
+      "bytes": 1497,
+      "sha256": "0fb4aaffe782ea26e39e53965b9c6790445e35a826a33d22fddb5143cf02d421"
+    },
+    "paired_metrics": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct_paired.csv",
+      "bytes": 1099,
+      "sha256": "e4838e404026975ea51340e772f3db64a43a7cf01b4d24f11ad542420ba123c0"
+    },
+    "summary": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct_summary.json",
+      "bytes": 7838,
+      "sha256": "36203a743c042fdfab5ae4617c8e92c6de9cf4fd5adb2584f7930b6c5a7fee83"
+    },
+    "independent_r_validation": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/validation_summary/completed_mechanisms_r_validation.json",
+      "bytes": 9506,
+      "sha256": "d2d7c3b773cd07be21073eebeb9c71a2d16b0728c6d7b2b1894e8db021d2836b"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct.pdf",
+      "bytes": 26992,
+      "sha256": "2737571eefcfe1c58549fc1f7bb08da0cc01c1e112c8df27487672707c13c187"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct.eps",
+      "bytes": 79613,
+      "sha256": "0e314da4b9384a63b108e94a9d01dfc275a84786b69efc7f103c54176bdcc9ff"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct.tiff",
+      "bytes": 360618,
+      "sha256": "e411cb82343aa74ca8326825a9a76fd921b1f8092cb3a71814c66f37f0f66f19"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct.png",
+      "bytes": 134302,
+      "sha256": "52762b72a2255b5cf700003d54d7017cba46f2246deb6cdc92261244435827bd"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct.svg",
+      "bytes": 27543,
+      "sha256": "b1f7ed12220a90b4b7d744ca7d5988f561b3c92f9f8ff9993535585d122bd6bc"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "completed_matched_terminal_snapshot",
+  "common_timestep": 81000000,
+  "elapsed_time_s": 0.0405,
+  "solver_completion_fraction": 1.0,
+  "case_count": 3,
+  "bed_rms_displacement_over_dp_range": [
+    0.0013349703675827114,
+    0.007998217636945465
+  ],
+  "bed_q95_displacement_over_dp_range": [
+    6.723389999481336e-05,
+    0.016441715438214353
+  ],
+  "bed_max_displacement_over_dp_range": [
+    0.08354205293466113,
+    0.1464662676535652
+  ],
+  "maximum_fraction_above_0p01_dp": 0.0904,
+  "component_rms_displacement_over_dp_ranges": {
+    "x": [
+      0.0008209328519151808,
+      0.00397989443041563
+    ],
+    "y": [
+      0.000977168911117731,
+      0.003574334363518471
+    ],
+    "z": [
+      0.0003916070148954381,
+      0.0059460961603780985
+    ]
+  },
+  "maximum_abs_center_of_mass_shift_over_dp": 0.0019101816298213222,
+  "scope": "Completed terminal bed-motion response; transport consequences are reported by the paired frozen/dynamic comparison."
+}

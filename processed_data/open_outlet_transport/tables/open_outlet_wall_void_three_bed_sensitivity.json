@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "complete_three_bed_clean_outlet_reference_sensitivity",
+  "scope": "Static denominator sensitivity across the three accepted clean beds. First-passage events occurred in b401; b501 and b601 are reference substitutions, not replicated crossing experiments.",
+  "matrix_sha256": "bb41fd49b5882d6cc17e95b805459de534bcd15a714c225fb51d4a84de3e0fb2",
+  "accepted_ct_summary_sha256": "2fb6ae712aa9e59118f0eec389d86dc0e22553831493ac40d2b45671a52c4018",
+  "bed_data_sha256": {
+    "b401": "0679b410ec1fb367e3bebe99daed7445a473db1ad0bb8aa3950daa9e00a902a9",
+    "b501": "8e463f8e248f6eb5985892e897259ac1b986fde8296aa8c1f12be9678dd9d577",
+    "b601": "cb32c3b0ed281c6fdbd4d9d4308f09450e2ee787b2fa6584422660bacb144a16"
+  },
+  "bed_count": 3,
+  "crossing_condition_count": 7,
+  "resolved_events_from_b401": 42,
+  "resolution_um": 2.5,
+  "outlet_plane_m": 0.045,
+  "bands": [
+    {
+      "wall_band_dp": 0.5,
+      "bed_count": 3,
+      "reference_fraction_min": 0.13943096052466752,
+      "reference_fraction_max": 0.13986574890358414,
+      "reference_fraction_cv": 0.0016387167778516643,
+      "reference_substitution_enrichment_min": 6.468788190492575,
+      "reference_substitution_enrichment_max": 6.4889598505049255,
+      "physically_paired_b401_enrichment": 6.468788190492575
+    },
+    {
+      "wall_band_dp": 1.0,
+      "bed_count": 3,
+      "reference_fraction_min": 0.26753810586308624,
+      "reference_fraction_max": 0.26818279462611794,
+      "reference_fraction_cv": 0.0012353655493092912,
+      "reference_substitution_enrichment_min": 3.5512380788957643,
+      "reference_substitution_enrichment_max": 3.5597955263551775,
+      "physically_paired_b401_enrichment": 3.553787718055679
+    }
+  ],
+  "interpretation": "The calculation tests whether the clean-bed outlet-area denominator is unusually specific to b401. It does not show first-passage replication across independent beds or local gas flux redistribution."
+}

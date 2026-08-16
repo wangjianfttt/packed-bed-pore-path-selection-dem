@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "status": "complete_bounded_disagreement",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:29:59.507236+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_validation_figures.R",
+    "bytes": 33068,
+    "sha256": "061d48c432f2a721d00675a7d10dcf76df12b11be3f25fe51d7c53175208f9f5"
+  },
+  "run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+  "panel_count": 4,
+  "figure_size_mm": [
+    183,
+    133
+  ],
+  "panels": {
+    "a": "collection-conditional radial profiles",
+    "b": "area-weighted radial cumulative distributions",
+    "c": "terminal profile-drift ratios relative to predeclared stability limits",
+    "d": "finite-window particle-ID first-passage history"
+  },
+  "profile_stability_passed": true,
+  "experiment_shape_agreement_passed": false,
+  "finite_window_crossing_fraction": 0.4721666666666667,
+  "scope": "collection-conditional radial-shape convergence; not absolute recovery validation",
+  "benchmark_r_validation": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/validation_summary/completed_benchmarks_r_validation.json",
+    "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0",
+    "status": "complete_benchmarks_r_validation",
+    "check_count": 27
+  },
+  "input_sha256": {
+    "radial_profiles": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/radial_collection_profiles.csv",
+      "bytes": 1456,
+      "sha256": "25a8a0a2fc2f41e6bbe084a5d89d96ede604d627820060ddab36c460b2799c39"
+    },
+    "first_passage_events": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_first_passage_events.csv",
+      "bytes": 389914,
+      "sha256": "3842a8d51a5823e1307ed4f32dcabe4b8281fade6e47f1e5dc52b451b27ca2e4"
+    },
+    "validation_metrics": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_validation_metrics.csv",
+      "bytes": 5457,
+      "sha256": "84ed73d308856d66f3feeb4121369107a1a6b4ab93249191f4366cde9e147571"
+    },
+    "profile_stability": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/kikuchi_profile_stability.json",
+      "bytes": 1370,
+      "sha256": "f875f53b099b244adb8d71f0035d2236818be40f774cbe3c819840bb6df5ac01"
+    },
+    "digitized_experiment": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/kikuchi2015_digitized_profile.csv",
+      "bytes": 571,
+      "sha256": "4dde00fb6d9acbec6573c38050b71b223181dac3e59069daa173fd2f87e60610"
+    },
+    "digitized_published_dem": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/published_benchmark/kikuchi2015_digitized_calculation_profile.csv",
+      "bytes": 661,
+      "sha256": "5177919bf9afa36a4cf769a2f9b4510ca3bfc5405612f172d4f4876b3ddcfef6"
+    },
+    "benchmark_r_validation": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/validation_summary/completed_benchmarks_r_validation.json",
+      "bytes": 2659,
+      "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_validation.pdf",
+      "bytes": 44362,
+      "sha256": "ba46ad50b53834bc51eb99c0c8649a853039be657a494b6e638a9e4a222b3faf"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_validation.eps",
+      "bytes": 168797,
+      "sha256": "c4624d088be8af29832b329455fe79d58aa8f68d87aaf2f2722bc920499e4000"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_validation.tiff",
+      "bytes": 508586,
+      "sha256": "7af9591d599069895c443a876225c6437a6345ef23d5b19eedc9b1f2b70dc539"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_validation.png",
+      "bytes": 204622,
+      "sha256": "99258ce47d7e072cee87de4db913d0c5c0de6e19ed062435d26ee3f781497f9b"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/published_benchmark/published_dispersion_validation.svg",
+      "bytes": 117178,
+      "sha256": "edf46cb7f9c0cbf3c1ef9a16fd341177cceb7c2efc206aa69cd884069f47bc5b"
+    }
+  }
+}

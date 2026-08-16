@@ -1,0 +1,45 @@
+source_model:
+  rolling_coefficient_alpha: 0.1
+  torque_law: "M = (3/8) * alpha * b * Fn"
+  contact_radius_approximation: "b = sqrt(Reff * overlap)"
+  source_pdf_sha256: "f50547be73b3dc87efa0c9c2bd762827e2ff8a306259dcc6a7db483cf55319d7"
+
+liggghts_cdt_model:
+  rolling_coefficient: 0.1
+  torque_law: "M = mu_r * Fn * Reff"
+  implementation_file: "rolling_model_cdt.h"
+  implementation_lines: [91, 145]
+  implementation_sha256: "afb799caf316da93f12580b7e16fa592f1609eae0b70a3f688651c9a12afa760"
+
+hooke_contact:
+  youngs_modulus_pa: 4.0e11
+  poisson_ratio: 0.24
+  density_kg_m3: 3950.0
+  characteristic_velocity_m_s: 1.0
+  gravity_m_s2: 9.81
+  fine_weight_multipliers: [1.0, 10.0, 100.0, 1000.0]
+  implementation_file: "normal_model_hooke.h"
+  implementation_lines: [272, 289]
+  implementation_sha256: "20380888223a4360bf5931ed75dc91f5016c276f4d94ab3f80b32faed4a194a5"
+  solver_binary_sha256: "9e4f427b3692c4ef92bfe9a69707053b9e61cd04a87da24f7d4149ddb17a5efa"
+
+overlap_to_effective_radius:
+  - 1.0e-10
+  - 1.0e-9
+  - 1.0e-8
+  - 1.0e-7
+  - 1.0e-6
+  - 1.0e-5
+  - 1.0e-4
+  - 1.0e-3
+
+particle_pairs:
+  fine_fine:
+    radius_i_m: 0.00025
+    radius_j_m: 0.00025
+  fine_bed:
+    radius_i_m: 0.00025
+    radius_j_m: 0.005
+  bed_bed:
+    radius_i_m: 0.005
+    radius_j_m: 0.005

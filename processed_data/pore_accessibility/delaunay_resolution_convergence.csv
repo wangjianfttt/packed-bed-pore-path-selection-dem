@@ -1,0 +1,4 @@
+face_resolution,widest_path_diameter_ratio,relative_widest_path_error_vs_30,max_abs_passable_fraction_error_vs_30,max_abs_accessible_volume_error_vs_30,all_formal_sizes_outlet_connected
+10,0.2507186799790824,0.03557681054829213,0.0003028331725701827,0.0,True
+15,0.25822383485445477,0.0067072209236199104,0.00028040108571303346,0.0,True
+30,0.25996749427149357,0.0,0.0,0.0,True

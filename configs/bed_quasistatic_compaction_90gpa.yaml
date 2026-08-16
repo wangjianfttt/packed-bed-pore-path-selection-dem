@@ -1,0 +1,25 @@
+bed_labels: [401, 501, 601]
+youngs_modulus_pa: 9.0e10
+poisson_ratio: 0.25
+friction: 0.3
+physical_restitution_input: 0.43624
+time_step_s: 1.0e-8
+start_lid_m: 0.0155
+target_lid_m: 0.0130
+lid_increment_m: 1.0e-6
+steps_per_increment: 2000
+physical_relaxation_steps: 5000000
+dump_interval_steps: 100000
+thermo_interval_steps: 100000
+timestep_check_interval_steps: 1000
+target_steps: 10000000
+acceptance:
+  particle_count: 10000
+  maximum_final_rms_speed_m_s: 1.0e-3
+  maximum_final_speed_m_s: 1.0e-2
+  maximum_late_q95_incremental_displacement_over_dp: 1.0e-3
+  maximum_late_max_incremental_displacement_over_dp: 1.0e-2
+  maximum_late_height_relative_range: 1.0e-3
+  maximum_overlap_over_dp: 1.0e-3
+  packing_fraction_min: 0.57
+  packing_fraction_max: 0.62

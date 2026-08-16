@@ -1,0 +1,8 @@
+omitted_run_id,retained_top_lid_event_count,retained_other_wall_event_count,top_lid_upstream_exposure_fraction,other_wall_upstream_top_lid_exposure_fraction,exposure_fraction_difference
+paper1_rescue_open_df0p0175_ug2p5_b401_r401_t0p04,28,10,1.0,0.3,0.7
+paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04,10,8,1.0,0.375,0.625
+paper1_rescue_open_df0p0225_ug3_b401_r401_t0p04,28,12,1.0,0.4166666666666667,0.5833333333333333
+paper1_rescue_open_df0p025_ug2p5_b401_r401_t0p04,30,11,1.0,0.45454545454545453,0.5454545454545454
+paper1_rescue_open_df0p025_ug3_b401_r401_t0p04,29,11,1.0,0.45454545454545453,0.5454545454545454
+paper1_rescue_open_df0p02_ug2p5_b401_r401_t0p04,30,11,1.0,0.45454545454545453,0.5454545454545454
+paper1_rescue_open_df0p02_ug3_b401_r401_t0p04,25,9,1.0,0.4444444444444444,0.5555555555555556

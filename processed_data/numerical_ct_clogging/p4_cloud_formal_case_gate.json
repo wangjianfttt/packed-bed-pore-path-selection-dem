@@ -1,0 +1,1318 @@
+{
+  "target_step": 25125000,
+  "latest_step": 25125000,
+  "expected_fine": 30000,
+  "insertion_complete_step": 14995001,
+  "expected_total_atoms": 40000,
+  "particle_accounting_mode": "open_outlet_saved_domain_reconciliation",
+  "thermo_steps_unmatched_to_saved_frame": [],
+  "post_insertion_samples": 44,
+  "post_insertion_atom_conservation": true,
+  "all_sampled_atom_conservation": true,
+  "thermo_conservation_samples": [
+    {
+      "step": 0,
+      "observed_atoms": 10000,
+      "expected_atoms": 10000,
+      "passed": true
+    },
+    {
+      "step": 250000,
+      "observed_atoms": 10500,
+      "expected_atoms": 10500,
+      "passed": true
+    },
+    {
+      "step": 500000,
+      "observed_atoms": 11000,
+      "expected_atoms": 11000,
+      "passed": true
+    },
+    {
+      "step": 750000,
+      "observed_atoms": 11500,
+      "expected_atoms": 11500,
+      "passed": true
+    },
+    {
+      "step": 1000000,
+      "observed_atoms": 12000,
+      "expected_atoms": 12000,
+      "passed": true
+    },
+    {
+      "step": 1250000,
+      "observed_atoms": 12500,
+      "expected_atoms": 12500,
+      "passed": true
+    },
+    {
+      "step": 1500000,
+      "observed_atoms": 13000,
+      "expected_atoms": 13000,
+      "passed": true
+    },
+    {
+      "step": 1750000,
+      "observed_atoms": 13500,
+      "expected_atoms": 13500,
+      "passed": true
+    },
+    {
+      "step": 2000000,
+      "observed_atoms": 14000,
+      "expected_atoms": 14000,
+      "passed": true
+    },
+    {
+      "step": 2250000,
+      "observed_atoms": 14500,
+      "expected_atoms": 14500,
+      "passed": true
+    },
+    {
+      "step": 2500000,
+      "observed_atoms": 15000,
+      "expected_atoms": 15000,
+      "passed": true
+    },
+    {
+      "step": 2750000,
+      "observed_atoms": 15500,
+      "expected_atoms": 15500,
+      "passed": true
+    },
+    {
+      "step": 3000000,
+      "observed_atoms": 16000,
+      "expected_atoms": 16000,
+      "passed": true
+    },
+    {
+      "step": 3250000,
+      "observed_atoms": 16500,
+      "expected_atoms": 16500,
+      "passed": true
+    },
+    {
+      "step": 3500000,
+      "observed_atoms": 17000,
+      "expected_atoms": 17000,
+      "passed": true
+    },
+    {
+      "step": 3750000,
+      "observed_atoms": 17500,
+      "expected_atoms": 17500,
+      "passed": true
+    },
+    {
+      "step": 4000000,
+      "observed_atoms": 18000,
+      "expected_atoms": 18000,
+      "passed": true
+    },
+    {
+      "step": 4250000,
+      "observed_atoms": 18500,
+      "expected_atoms": 18500,
+      "passed": true
+    },
+    {
+      "step": 4500000,
+      "observed_atoms": 19000,
+      "expected_atoms": 19000,
+      "passed": true
+    },
+    {
+      "step": 4750000,
+      "observed_atoms": 19500,
+      "expected_atoms": 19500,
+      "passed": true
+    },
+    {
+      "step": 5000000,
+      "observed_atoms": 20000,
+      "expected_atoms": 20000,
+      "passed": true
+    },
+    {
+      "step": 5250000,
+      "observed_atoms": 20500,
+      "expected_atoms": 20500,
+      "passed": true
+    },
+    {
+      "step": 5500000,
+      "observed_atoms": 21000,
+      "expected_atoms": 21000,
+      "passed": true
+    },
+    {
+      "step": 5750000,
+      "observed_atoms": 21500,
+      "expected_atoms": 21500,
+      "passed": true
+    },
+    {
+      "step": 6000000,
+      "observed_atoms": 22000,
+      "expected_atoms": 22000,
+      "passed": true
+    },
+    {
+      "step": 6250000,
+      "observed_atoms": 22500,
+      "expected_atoms": 22500,
+      "passed": true
+    },
+    {
+      "step": 6500000,
+      "observed_atoms": 23000,
+      "expected_atoms": 23000,
+      "passed": true
+    },
+    {
+      "step": 6750000,
+      "observed_atoms": 23500,
+      "expected_atoms": 23500,
+      "passed": true
+    },
+    {
+      "step": 7000000,
+      "observed_atoms": 24000,
+      "expected_atoms": 24000,
+      "passed": true
+    },
+    {
+      "step": 7250000,
+      "observed_atoms": 24500,
+      "expected_atoms": 24500,
+      "passed": true
+    },
+    {
+      "step": 7500000,
+      "observed_atoms": 25000,
+      "expected_atoms": 25000,
+      "passed": true
+    },
+    {
+      "step": 7500000,
+      "observed_atoms": 25000,
+      "expected_atoms": 25000,
+      "passed": true
+    },
+    {
+      "step": 7750000,
+      "observed_atoms": 25500,
+      "expected_atoms": 25500,
+      "passed": true
+    },
+    {
+      "step": 8000000,
+      "observed_atoms": 26000,
+      "expected_atoms": 26000,
+      "passed": true
+    },
+    {
+      "step": 8250000,
+      "observed_atoms": 26500,
+      "expected_atoms": 26500,
+      "passed": true
+    },
+    {
+      "step": 8500000,
+      "observed_atoms": 27000,
+      "expected_atoms": 27000,
+      "passed": true
+    },
+    {
+      "step": 8750000,
+      "observed_atoms": 27500,
+      "expected_atoms": 27500,
+      "passed": true
+    },
+    {
+      "step": 9000000,
+      "observed_atoms": 28000,
+      "expected_atoms": 28000,
+      "passed": true
+    },
+    {
+      "step": 9250000,
+      "observed_atoms": 28500,
+      "expected_atoms": 28500,
+      "passed": true
+    },
+    {
+      "step": 9500000,
+      "observed_atoms": 29000,
+      "expected_atoms": 29000,
+      "passed": true
+    },
+    {
+      "step": 9750000,
+      "observed_atoms": 29500,
+      "expected_atoms": 29500,
+      "passed": true
+    },
+    {
+      "step": 10000000,
+      "observed_atoms": 30000,
+      "expected_atoms": 30000,
+      "passed": true
+    },
+    {
+      "step": 10250000,
+      "observed_atoms": 30500,
+      "expected_atoms": 30500,
+      "passed": true
+    },
+    {
+      "step": 10500000,
+      "observed_atoms": 31000,
+      "expected_atoms": 31000,
+      "passed": true
+    },
+    {
+      "step": 10750000,
+      "observed_atoms": 31500,
+      "expected_atoms": 31500,
+      "passed": true
+    },
+    {
+      "step": 11000000,
+      "observed_atoms": 32000,
+      "expected_atoms": 32000,
+      "passed": true
+    },
+    {
+      "step": 11250000,
+      "observed_atoms": 32500,
+      "expected_atoms": 32500,
+      "passed": true
+    },
+    {
+      "step": 11500000,
+      "observed_atoms": 33000,
+      "expected_atoms": 33000,
+      "passed": true
+    },
+    {
+      "step": 11750000,
+      "observed_atoms": 33500,
+      "expected_atoms": 33500,
+      "passed": true
+    },
+    {
+      "step": 12000000,
+      "observed_atoms": 34000,
+      "expected_atoms": 34000,
+      "passed": true
+    },
+    {
+      "step": 12250000,
+      "observed_atoms": 34500,
+      "expected_atoms": 34500,
+      "passed": true
+    },
+    {
+      "step": 12500000,
+      "observed_atoms": 35000,
+      "expected_atoms": 35000,
+      "passed": true
+    },
+    {
+      "step": 12750000,
+      "observed_atoms": 35500,
+      "expected_atoms": 35500,
+      "passed": true
+    },
+    {
+      "step": 13000000,
+      "observed_atoms": 36000,
+      "expected_atoms": 36000,
+      "passed": true
+    },
+    {
+      "step": 13250000,
+      "observed_atoms": 36500,
+      "expected_atoms": 36500,
+      "passed": true
+    },
+    {
+      "step": 13500000,
+      "observed_atoms": 37000,
+      "expected_atoms": 37000,
+      "passed": true
+    },
+    {
+      "step": 13750000,
+      "observed_atoms": 37500,
+      "expected_atoms": 37500,
+      "passed": true
+    },
+    {
+      "step": 14000000,
+      "observed_atoms": 38000,
+      "expected_atoms": 38000,
+      "passed": true
+    },
+    {
+      "step": 14250000,
+      "observed_atoms": 38500,
+      "expected_atoms": 38500,
+      "passed": true
+    },
+    {
+      "step": 14500000,
+      "observed_atoms": 39000,
+      "expected_atoms": 39000,
+      "passed": true
+    },
+    {
+      "step": 14750000,
+      "observed_atoms": 39500,
+      "expected_atoms": 39500,
+      "passed": true
+    },
+    {
+      "step": 15000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 15000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 15250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 15500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 15750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 16000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 16250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 16500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 16750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 17000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 17250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 17500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 17750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 18000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 18250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 18500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 18750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 19000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 19250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 19500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 19750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 20000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 20000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 20250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 20500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 20750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 21000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 21250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 21500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 21750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 22000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 22250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 22500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 22750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 23000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 23250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 23500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 23750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 24000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 24250000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 24500000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 24750000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 25000000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    },
+    {
+      "step": 25125000,
+      "observed_atoms": 40000,
+      "expected_atoms": 40000,
+      "passed": true
+    }
+  ],
+  "timestep_safety_limit": 0.1,
+  "runtime_timestep_safety": true,
+  "timestep_safety_samples": [
+    {
+      "step": 0,
+      "rayleigh_fraction": 0.0,
+      "hertz_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "step": 250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0064455926,
+      "passed": true
+    },
+    {
+      "step": 500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0068583467,
+      "passed": true
+    },
+    {
+      "step": 750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0072081697,
+      "passed": true
+    },
+    {
+      "step": 1000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0075069986,
+      "passed": true
+    },
+    {
+      "step": 1250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.007766948,
+      "passed": true
+    },
+    {
+      "step": 1500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.007996929,
+      "passed": true
+    },
+    {
+      "step": 1750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0082032802,
+      "passed": true
+    },
+    {
+      "step": 2000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.008390573,
+      "passed": true
+    },
+    {
+      "step": 2250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0085621829,
+      "passed": true
+    },
+    {
+      "step": 2500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0087206628,
+      "passed": true
+    },
+    {
+      "step": 2750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.008867986,
+      "passed": true
+    },
+    {
+      "step": 3000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0090057086,
+      "passed": true
+    },
+    {
+      "step": 3250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0091350785,
+      "passed": true
+    },
+    {
+      "step": 3500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0092571119,
+      "passed": true
+    },
+    {
+      "step": 3750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0093726475,
+      "passed": true
+    },
+    {
+      "step": 4000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0094823857,
+      "passed": true
+    },
+    {
+      "step": 4250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0095869177,
+      "passed": true
+    },
+    {
+      "step": 4500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0096867471,
+      "passed": true
+    },
+    {
+      "step": 4750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0097823064,
+      "passed": true
+    },
+    {
+      "step": 5000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0098739702,
+      "passed": true
+    },
+    {
+      "step": 5250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.0099620651,
+      "passed": true
+    },
+    {
+      "step": 5500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010046878,
+      "passed": true
+    },
+    {
+      "step": 5750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.01012866,
+      "passed": true
+    },
+    {
+      "step": 6000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010207637,
+      "passed": true
+    },
+    {
+      "step": 6250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010284008,
+      "passed": true
+    },
+    {
+      "step": 6500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010357952,
+      "passed": true
+    },
+    {
+      "step": 6750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.01042963,
+      "passed": true
+    },
+    {
+      "step": 7000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010499423,
+      "passed": true
+    },
+    {
+      "step": 7250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010569118,
+      "passed": true
+    },
+    {
+      "step": 7500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010632451,
+      "passed": true
+    },
+    {
+      "step": 7500000,
+      "rayleigh_fraction": 0.0,
+      "hertz_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "step": 7750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010696387,
+      "passed": true
+    },
+    {
+      "step": 8000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010757431,
+      "passed": true
+    },
+    {
+      "step": 8250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010818164,
+      "passed": true
+    },
+    {
+      "step": 8500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010877409,
+      "passed": true
+    },
+    {
+      "step": 8750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010935243,
+      "passed": true
+    },
+    {
+      "step": 9000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.010991738,
+      "passed": true
+    },
+    {
+      "step": 9250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011046958,
+      "passed": true
+    },
+    {
+      "step": 9500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011100967,
+      "passed": true
+    },
+    {
+      "step": 9750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011134922,
+      "passed": true
+    },
+    {
+      "step": 10000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011187064,
+      "passed": true
+    },
+    {
+      "step": 10250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011111628,
+      "passed": true
+    },
+    {
+      "step": 10500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011164257,
+      "passed": true
+    },
+    {
+      "step": 10750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011216426,
+      "passed": true
+    },
+    {
+      "step": 11000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011222064,
+      "passed": true
+    },
+    {
+      "step": 11250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011149366,
+      "passed": true
+    },
+    {
+      "step": 11500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011201897,
+      "passed": true
+    },
+    {
+      "step": 11750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011253333,
+      "passed": true
+    },
+    {
+      "step": 12000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011182621,
+      "passed": true
+    },
+    {
+      "step": 12250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011160087,
+      "passed": true
+    },
+    {
+      "step": 12500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011132878,
+      "passed": true
+    },
+    {
+      "step": 12750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011186525,
+      "passed": true
+    },
+    {
+      "step": 13000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011211118,
+      "passed": true
+    },
+    {
+      "step": 13250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011262952,
+      "passed": true
+    },
+    {
+      "step": 13500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011139091,
+      "passed": true
+    },
+    {
+      "step": 13750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011162173,
+      "passed": true
+    },
+    {
+      "step": 14000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011213752,
+      "passed": true
+    },
+    {
+      "step": 14250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011264285,
+      "passed": true
+    },
+    {
+      "step": 14500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011126477,
+      "passed": true
+    },
+    {
+      "step": 14750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011147289,
+      "passed": true
+    },
+    {
+      "step": 15000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.01120362,
+      "passed": true
+    },
+    {
+      "step": 15000000,
+      "rayleigh_fraction": 0.0,
+      "hertz_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "step": 15250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011255368,
+      "passed": true
+    },
+    {
+      "step": 15500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011265753,
+      "passed": true
+    },
+    {
+      "step": 15750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011148955,
+      "passed": true
+    },
+    {
+      "step": 16000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011162148,
+      "passed": true
+    },
+    {
+      "step": 16250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011172574,
+      "passed": true
+    },
+    {
+      "step": 16500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.01113863,
+      "passed": true
+    },
+    {
+      "step": 16750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.01119275,
+      "passed": true
+    },
+    {
+      "step": 17000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011121974,
+      "passed": true
+    },
+    {
+      "step": 17250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011175394,
+      "passed": true
+    },
+    {
+      "step": 17500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.01112677,
+      "passed": true
+    },
+    {
+      "step": 17750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011158743,
+      "passed": true
+    },
+    {
+      "step": 18000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011210995,
+      "passed": true
+    },
+    {
+      "step": 18250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011086865,
+      "passed": true
+    },
+    {
+      "step": 18500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011106303,
+      "passed": true
+    },
+    {
+      "step": 18750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011147666,
+      "passed": true
+    },
+    {
+      "step": 19000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011142875,
+      "passed": true
+    },
+    {
+      "step": 19250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011194319,
+      "passed": true
+    },
+    {
+      "step": 19500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011129996,
+      "passed": true
+    },
+    {
+      "step": 19750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011131719,
+      "passed": true
+    },
+    {
+      "step": 20000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011122244,
+      "passed": true
+    },
+    {
+      "step": 20000000,
+      "rayleigh_fraction": 0.0,
+      "hertz_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "step": 20250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011171536,
+      "passed": true
+    },
+    {
+      "step": 20500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011262181,
+      "passed": true
+    },
+    {
+      "step": 20750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011232168,
+      "passed": true
+    },
+    {
+      "step": 21000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011141177,
+      "passed": true
+    },
+    {
+      "step": 21250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011195617,
+      "passed": true
+    },
+    {
+      "step": 21500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011248954,
+      "passed": true
+    },
+    {
+      "step": 21750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.01116263,
+      "passed": true
+    },
+    {
+      "step": 22000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011183726,
+      "passed": true
+    },
+    {
+      "step": 22250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011236161,
+      "passed": true
+    },
+    {
+      "step": 22500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011195897,
+      "passed": true
+    },
+    {
+      "step": 22750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011249142,
+      "passed": true
+    },
+    {
+      "step": 23000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011195864,
+      "passed": true
+    },
+    {
+      "step": 23250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011187064,
+      "passed": true
+    },
+    {
+      "step": 23500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011200444,
+      "passed": true
+    },
+    {
+      "step": 23750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011194277,
+      "passed": true
+    },
+    {
+      "step": 24000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011203431,
+      "passed": true
+    },
+    {
+      "step": 24250000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011255871,
+      "passed": true
+    },
+    {
+      "step": 24500000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011307438,
+      "passed": true
+    },
+    {
+      "step": 24750000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011348825,
+      "passed": true
+    },
+    {
+      "step": 25000000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011283297,
+      "passed": true
+    },
+    {
+      "step": 25125000,
+      "rayleigh_fraction": 0.090664927,
+      "hertz_fraction": 0.011303925,
+      "passed": true
+    }
+  ],
+  "fatal_signature": false,
+  "thermo_step_regression_count": 0,
+  "insertion_step_regression_count": 0,
+  "insertion_count_regression_count": 0,
+  "log_sequence_monotonic": true,
+  "dangerous_neighbor_builds_audited": true,
+  "dangerous_neighbor_builds_counts": [
+    0
+  ],
+  "dangerous_neighbor_builds_total": 0,
+  "dangerous_neighbor_builds_passed": true,
+  "passed": true,
+  "checkpoint_continuation_count": 3,
+  "checkpoint_continuation_step": 20000000,
+  "checkpoint_continuation_steps": [
+    7500000,
+    15000000,
+    20000000
+  ],
+  "precheckpoint_insertion_samples_retained": 3000,
+  "precheckpoint_thermo_samples_retained": 83,
+  "solver_stdout_sources": [
+    "run_stdout.log",
+    "accelerated_run_stdout.log",
+    "cloud_run_stdout.log"
+  ],
+  "solver_stderr_source": "cloud_run_stderr.log",
+  "representative_pid": 2147483647,
+  "representative_process_alive": false,
+  "active_executor_count": 0,
+  "duplicate_executor": false,
+  "frozen_bed_frames": 102,
+  "frozen_bed_discovered_frames": 102,
+  "frozen_bed_latest_dump": "paper1_clogging_df0p1_ug0p5_n30000_all_25125000.dump",
+  "frozen_bed_incomplete_newest_skipped": false,
+  "frozen_bed_particle_count": 10000,
+  "frozen_bed_immutable": true,
+  "frozen_bed_mismatched_frames": [],
+  "verdict": "passed_audit_only",
+  "observed_at_utc": "2026-08-14T08:09:12.973925+00:00"
+}

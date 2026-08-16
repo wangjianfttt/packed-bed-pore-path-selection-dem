@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "status": "complete_baseline_parameter_scan_r_validation",
+  "backend": "R_only",
+  "terminal_mode": true,
+  "case_count": 25,
+  "check_count": 18,
+  "checks": {
+    "exact_25_cell_design": true,
+    "unique_run_ids": true,
+    "terminal_case_status": true,
+    "finite_scan_values": true,
+    "particle_accounting_complete": true,
+    "common_inserted_count": true,
+    "requested_horizon_bracketed": true,
+    "btc_min_matches_claim": true,
+    "btc_max_matches_claim": true,
+    "nonzero_case_count_matches_claim": true,
+    "maximum_outlet_count_matches_claim": true,
+    "sampling_lag_before_matches_claim": true,
+    "sampling_lag_after_matches_claim": true,
+    "sampling_bracket_matches_claim": true,
+    "btc_interval_width_matches_claim": true,
+    "velocity_monotonicity_matches_claim": true,
+    "size_monotonicity_matches_claim": true,
+    "single_size_exception_at_2p5_m_s": true
+  },
+  "all_checks_passed": true,
+  "recomputed": {
+    "btc_min": 0,
+    "btc_max": 0.0080000000000000002,
+    "cases_with_nonzero_btc": 7,
+    "outlet_count_max": 24,
+    "maximum_lag_before_s": 0.00030999999999999778,
+    "maximum_lag_after_s": 0.00050000000000000044,
+    "maximum_bracket_width_s": 0.00080999999999999822,
+    "maximum_btc_interval_width": 0.001,
+    "velocity_monotonic_sequences": 5,
+    "size_monotonic_sequences": 4,
+    "size_violation_velocities_m_s": 2.5
+  },
+  "scope": "R independently checks the complete 5 x 5 size--velocity scan, finite-window sampling bracket, BTC response range and the single size-monotonicity exception."
+}

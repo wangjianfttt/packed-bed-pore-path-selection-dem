@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "scope": "Resolved first outlet events in the completed 25-case baseline matrix, normalized by the rectangular area accessible to a sphere centre of the corresponding fine-particle diameter.",
+  "input_csv": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/open_outlet_evidence/tables/open_outlet_baseline_matrix.csv",
+  "input_sha256": "bb41fd49b5882d6cc17e95b805459de534bcd15a714c225fb51d4a84de3e0fb2",
+  "baseline_runs": 25,
+  "runs_with_resolved_events": 7,
+  "resolved_events": 42,
+  "bands": [
+    {
+      "wall_band_dp": 0.5,
+      "resolved_events": 42,
+      "observed_wall_events": 38,
+      "observed_wall_fraction": 0.9047619047619048,
+      "uniform_accessible_area_expected_events": 5.806311905617714,
+      "uniform_accessible_area_fraction": 0.13824552156232653,
+      "geometry_normalized_enrichment": 6.544601912142249,
+      "leave_one_crossing_run_out_observed_fraction_min": 0.8947368421052632,
+      "leave_one_crossing_run_out_observed_fraction_max": 0.9444444444444444,
+      "leave_one_crossing_run_out_enrichment_min": 6.472023641244055,
+      "leave_one_crossing_run_out_enrichment_max": 6.830818238914229
+    },
+    {
+      "wall_band_dp": 1.0,
+      "resolved_events": 42,
+      "observed_wall_events": 40,
+      "observed_wall_fraction": 0.9523809523809523,
+      "uniform_accessible_area_expected_events": 11.183075772426019,
+      "uniform_accessible_area_fraction": 0.2662637088672862,
+      "geometry_normalized_enrichment": 3.5768334950056886,
+      "leave_one_crossing_run_out_observed_fraction_min": 0.9411764705882353,
+      "leave_one_crossing_run_out_observed_fraction_max": 1.0,
+      "leave_one_crossing_run_out_enrichment_min": 3.5348189707605857,
+      "leave_one_crossing_run_out_enrichment_max": 3.7552388258964666
+    }
+  ],
+  "interpretation": "This is a geometry-only uniform-centre reference. It demonstrates boundary-biased outlet pathways relative to available area, but it does not represent the packed-bed void-area distribution, local gas flux, or a hydrodynamic wall-channeling coefficient."
+}

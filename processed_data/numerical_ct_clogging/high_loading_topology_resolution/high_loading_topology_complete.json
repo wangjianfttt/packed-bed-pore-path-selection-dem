@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "evidence_status": "complete_exploratory_high_loading_topology",
+  "completed_at_utc": "2026-08-14T08:33:43.292743+00:00",
+  "artifacts": {
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_resolution/df0p1_n30000/ct_topology_resolution.csv": "594ab3b10af95eb759414204a37ac88cf6270383e453e6ad0f920afdae826667",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_resolution/df0p1_n30000/ct_topology_resolution.json": "8f45e8e5776148a4b6a2f9e54bfdefc9e30313d9cbaac6c06f713e52b27a9572",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_resolution/df0p1_n30000/ct_grid_phase_sensitivity.csv": "d25498d193134e64da74ff0543eb488e650f8ad76403b00cff581e395955948c",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_resolution/df0p1_n30000/ct_grid_phase_sensitivity.json": "ac5564d32ba7932e773dc293eded358226be6898c2844c62cf6f12909fe01939",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_resolution/df0p2_n30000/ct_topology_resolution.csv": "10afd924e909dd5fdb45728258e56d702f8cd23c270c1af2e57b279dcdcc85d0",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_resolution/df0p2_n30000/ct_topology_resolution.json": "f1766ae393686528302485de0cb21d8584a108bf3dfc43b11776eb4a027160ab",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_resolution/df0p2_n30000/ct_grid_phase_sensitivity.csv": "f106e607ada1e02916b6e781b6e1f9c84ed335f786e9e1f0e13a3515d023ae50",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/high_loading_topology_resolution/df0p2_n30000/ct_grid_phase_sensitivity.json": "87fd5a26aa43af5ffb3e99919444b47473e016d7698bc4a943dfbbe771d2bd68"
+  },
+  "interpretation_scope": "Diagnostic only until resolution stability and effect magnitude are reviewed; completion does not authorize an automatic manuscript claim."
+}

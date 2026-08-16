@@ -1,0 +1,87 @@
+{
+  "schema_version": 2,
+  "status": "complete",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:29:59.507236+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_validation_figures.R",
+    "bytes": 33068,
+    "sha256": "061d48c432f2a721d00675a7d10dcf76df12b11be3f25fe51d7c53175208f9f5"
+  },
+  "panel_count": 4,
+  "panel_layout": "2x2 component-verification grid",
+  "figure_size_mm": [
+    183,
+    128
+  ],
+  "collision_target_restitution": 0.5,
+  "collision_measured_restitution": 0.49998253894999994,
+  "maximum_voxel_volume_error_at_h_over_r_0p1_percent": 0.8405719430249139,
+  "maximum_voxel_volume_error_at_h_over_r_0p05_percent": 0.12437469911138238,
+  "scope": "Analytical checks of prescribed force integration, contact response, and centre-sampled voxel geometry; not experimental validation of gas-swept packed-bed transport or CT segmentation.",
+  "benchmark_r_validation": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/validation_summary/completed_benchmarks_r_validation.json",
+    "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0",
+    "status": "complete_benchmarks_r_validation",
+    "check_count": 27
+  },
+  "input_sha256": {
+    "stokes_velocity": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/single_particle_stokes_velocity.csv",
+      "bytes": 9982,
+      "sha256": "a800001fb226cad9026f169970662556a3da399859b1c6dd2352b6214d86451e"
+    },
+    "orthogonal_forces": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/single_particle_orthogonal_forces.csv",
+      "bytes": 18872,
+      "sha256": "c6c526c07b84eb090d05ea2f0de2a3236fdce7d21a0b61e505a50c978cc932e5"
+    },
+    "collision_trajectory": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/fine_bed_collision_limitforce_calibrated/dt5p0em10/trajectory.csv",
+      "bytes": 274721,
+      "sha256": "89e7c7a7aa69a0f13490dbe4aefa5123540db67ba500aa50e875da018ce2f702"
+    },
+    "collision_metrics": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/validation/fine_bed_collision_limitforce_calibrated/dt5p0em10/collision_metrics.json",
+      "bytes": 407,
+      "sha256": "08178207a008ace0fbe285f0624a85a8b517f30bf964765337174ef43015b60d"
+    },
+    "voxel_geometry": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/voxel_geometry_validation/voxel_geometry_validation.csv",
+      "bytes": 1382,
+      "sha256": "f18a65ee55a58036a884743cc2a8affb108245d20d17669ef231b9fcad9f8f18"
+    },
+    "benchmark_r_validation": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/validation_summary/completed_benchmarks_r_validation.json",
+      "bytes": 2659,
+      "sha256": "45ec7618754dbb2c8c860c0ca38e49524ba02cde4910c87c8122fb663dc0a5c0"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/solver_verification/paper1_solver_verification.pdf",
+      "bytes": 32609,
+      "sha256": "a5608eca4f833e1070453313c35707965519a7c8c8cfdb1a1e6c3f4b8c9103a1"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/solver_verification/paper1_solver_verification.eps",
+      "bytes": 93675,
+      "sha256": "425e18c72171393fffa1810f582e2b7120bc622ac28796ea4964655b018e46d1"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/solver_verification/paper1_solver_verification.tiff",
+      "bytes": 453482,
+      "sha256": "09b4d8b4b4282c6bcc7f585aca885a1cb27041002ff480e10d512109281bc8d2"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/solver_verification/paper1_solver_verification.png",
+      "bytes": 199440,
+      "sha256": "416b45ad35af299a547aa7bd4288dff794794a9993737ec9dbea88f9595cc2cd"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/solver_verification/paper1_solver_verification.svg",
+      "bytes": 120308,
+      "sha256": "0fcaf5ad7e27a15e05aa3f6cc0c14a9fc3d52dc1d47779f5d2af189d9a7fa07d"
+    }
+  }
+}

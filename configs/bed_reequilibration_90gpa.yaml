@@ -1,0 +1,22 @@
+bed_labels: [401, 501, 601]
+youngs_modulus_pa: 9.0e10
+poisson_ratio: 0.25
+friction: 0.3
+damping_stage_restitution_input: 0.06
+physical_restitution_input: 0.43624
+time_step_s: 1.0e-8
+damping_steps: 2000000
+physical_relaxation_steps: 3000000
+dump_interval_steps: 100000
+thermo_interval_steps: 100000
+lid_clearance_m: 1.0e-6
+acceptance:
+  particle_count: 10000
+  maximum_final_rms_speed_m_s: 1.0e-3
+  maximum_final_speed_m_s: 1.0e-2
+  maximum_late_q95_incremental_displacement_over_dp: 1.0e-3
+  maximum_late_max_incremental_displacement_over_dp: 1.0e-2
+  maximum_late_height_relative_range: 1.0e-3
+  maximum_overlap_over_dp: 1.0e-3
+  packing_fraction_min: 0.57
+  packing_fraction_max: 0.62

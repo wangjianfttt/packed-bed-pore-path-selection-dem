@@ -1,0 +1,15 @@
+bed_labels: [501]
+youngs_modulus_pa: 9.0e10
+poisson_ratio: 0.25
+friction: 0.3
+physical_restitution_input: 0.43624
+time_step_s: 1.0e-8
+start_lid_m: 0.0155
+target_lid_m: 0.015497
+lid_increment_m: 1.0e-6
+steps_per_increment: 1
+physical_relaxation_steps: 1
+dump_interval_steps: 1
+thermo_interval_steps: 1
+timestep_check_interval_steps: 1
+target_steps: 4

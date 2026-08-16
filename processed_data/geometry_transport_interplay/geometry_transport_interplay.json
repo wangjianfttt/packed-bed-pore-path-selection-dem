@@ -1,0 +1,340 @@
+{
+  "status": "complete_loading_branch_geometry_transport_interplay",
+  "fine_particle_count": 3000,
+  "small_df_over_dp": 0.1,
+  "large_df_over_dp": 0.2,
+  "all_tested_sizes_have_static_inlet_to_outlet_path": true,
+  "static_accessible_volume_fraction": {
+    "small": 0.999939830349859,
+    "large": 0.928265185796171,
+    "relative_change": -0.07167895745148034
+  },
+  "realized_in_bed_fraction": {
+    "small": 0.6453333333333333,
+    "large": 0.1136666666666666,
+    "relative_change": -0.8238636363636365
+  },
+  "maximum_local_porosity_loss": {
+    "small": 0.0093233507557564,
+    "large": 0.0232092078537576,
+    "relative_change": 1.4893633696477449
+  },
+  "porosity_loss_centroid_mm": {
+    "small": 0.9936496476839001,
+    "large": 0.3975450987066
+  },
+  "equal_count_direction": {
+    "classification": "same_direction_realized_stronger",
+    "static_direction": "decrease",
+    "realized_direction": "decrease",
+    "absolute_realized_to_static_change_ratio": 11.493800491187553,
+    "scope": "directional comparison of one equal-count size pair; not an independent causal decomposition of size, volume and dynamics"
+  },
+  "interpretation": "Static accessibility and realized in-bed occupation change in the same direction, with the realized fractional change larger in magnitude. Within this equal-count pair, the finite-time realized size separation therefore exceeds the static-access separation; the comparison alone does not assign that difference to one cause.",
+  "scope": "Descriptive comparison of two completed cases. Size changes static accessibility, Stokes response time, and fine-particle volume together; the present pair does not isolate their independent causal effects.",
+  "completed_case_count": 5,
+  "expected_case_count": 5,
+  "loading_branch_design_complete": true,
+  "observed_size_count_pairs": [
+    {
+      "df_over_dp": 0.1,
+      "fine_particle_count": 3000
+    },
+    {
+      "df_over_dp": 0.1,
+      "fine_particle_count": 30000
+    },
+    {
+      "df_over_dp": 0.2,
+      "fine_particle_count": 3000
+    },
+    {
+      "df_over_dp": 0.2,
+      "fine_particle_count": 10000
+    },
+    {
+      "df_over_dp": 0.2,
+      "fine_particle_count": 30000
+    }
+  ],
+  "loading_response_by_size": {
+    "0.10": {
+      "fine_particle_counts": [
+        3000,
+        30000
+      ],
+      "in_bed_centre_fraction_of_inserted": {
+        "values": [
+          0.6453333333333333,
+          0.4872
+        ],
+        "highest_minus_lowest_loading": -0.1581333333333333,
+        "consecutive_changes": [
+          -0.1581333333333333
+        ],
+        "monotonic_direction": "nonincreasing",
+        "total_absolute_consecutive_change": 0.1581333333333333,
+        "maximum_absolute_single_interval_change": 0.1581333333333333,
+        "maximum_single_interval_share_of_total_absolute_change": 1.0,
+        "dominant_loading_intervals": [
+          {
+            "lower_fine_particle_count": 3000,
+            "upper_fine_particle_count": 30000
+          }
+        ],
+        "scope": "post-specified descriptive shape over fixed loading points; not a fitted loading law, population trend or independent replication"
+      },
+      "max_local_porosity_loss": {
+        "values": [
+          0.0093233507557564,
+          0.0535522443832033
+        ],
+        "highest_minus_lowest_loading": 0.044228893627446905,
+        "consecutive_changes": [
+          0.044228893627446905
+        ],
+        "monotonic_direction": "nondecreasing",
+        "total_absolute_consecutive_change": 0.044228893627446905,
+        "maximum_absolute_single_interval_change": 0.044228893627446905,
+        "maximum_single_interval_share_of_total_absolute_change": 1.0,
+        "dominant_loading_intervals": [
+          {
+            "lower_fine_particle_count": 3000,
+            "upper_fine_particle_count": 30000
+          }
+        ],
+        "scope": "post-specified descriptive shape over fixed loading points; not a fitted loading law, population trend or independent replication"
+      },
+      "connectivity_loss": {
+        "values": [
+          0.0003042626581899,
+          0.0022569941966958
+        ],
+        "highest_minus_lowest_loading": 0.0019527315385059,
+        "consecutive_changes": [
+          0.0019527315385059
+        ],
+        "monotonic_direction": "nondecreasing",
+        "total_absolute_consecutive_change": 0.0019527315385059,
+        "maximum_absolute_single_interval_change": 0.0019527315385059,
+        "maximum_single_interval_share_of_total_absolute_change": 1.0,
+        "dominant_loading_intervals": [
+          {
+            "lower_fine_particle_count": 3000,
+            "upper_fine_particle_count": 30000
+          }
+        ],
+        "scope": "post-specified descriptive shape over fixed loading points; not a fitted loading law, population trend or independent replication"
+      },
+      "kozeny_carman_viscous_resistance_increase": {
+        "values": [
+          0.0012878488860406,
+          0.0090852088259374
+        ],
+        "highest_minus_lowest_loading": 0.0077973599398967995,
+        "consecutive_changes": [
+          0.0077973599398967995
+        ],
+        "monotonic_direction": "nondecreasing",
+        "total_absolute_consecutive_change": 0.0077973599398967995,
+        "maximum_absolute_single_interval_change": 0.0077973599398967995,
+        "maximum_single_interval_share_of_total_absolute_change": 1.0,
+        "dominant_loading_intervals": [
+          {
+            "lower_fine_particle_count": 3000,
+            "upper_fine_particle_count": 30000
+          }
+        ],
+        "scope": "post-specified descriptive shape over fixed loading points; not a fitted loading law, population trend or independent replication"
+      }
+    },
+    "0.20": {
+      "fine_particle_counts": [
+        3000,
+        10000,
+        30000
+      ],
+      "in_bed_centre_fraction_of_inserted": {
+        "values": [
+          0.1136666666666666,
+          0.0833,
+          0.0620666666666666
+        ],
+        "highest_minus_lowest_loading": -0.05159999999999999,
+        "consecutive_changes": [
+          -0.030366666666666597,
+          -0.021233333333333396
+        ],
+        "monotonic_direction": "nonincreasing",
+        "total_absolute_consecutive_change": 0.05159999999999999,
+        "maximum_absolute_single_interval_change": 0.030366666666666597,
+        "maximum_single_interval_share_of_total_absolute_change": 0.5885012919896628,
+        "dominant_loading_intervals": [
+          {
+            "lower_fine_particle_count": 3000,
+            "upper_fine_particle_count": 10000
+          }
+        ],
+        "scope": "post-specified descriptive shape over fixed loading points; not a fitted loading law, population trend or independent replication"
+      },
+      "max_local_porosity_loss": {
+        "values": [
+          0.0232092078537576,
+          0.056614759647935,
+          0.1326878808395397
+        ],
+        "highest_minus_lowest_loading": 0.1094786729857821,
+        "consecutive_changes": [
+          0.033405551794177396,
+          0.0760731211916047
+        ],
+        "monotonic_direction": "nondecreasing",
+        "total_absolute_consecutive_change": 0.1094786729857821,
+        "maximum_absolute_single_interval_change": 0.0760731211916047,
+        "maximum_single_interval_share_of_total_absolute_change": 0.6948670377241808,
+        "dominant_loading_intervals": [
+          {
+            "lower_fine_particle_count": 10000,
+            "upper_fine_particle_count": 30000
+          }
+        ],
+        "scope": "post-specified descriptive shape over fixed loading points; not a fitted loading law, population trend or independent replication"
+      },
+      "connectivity_loss": {
+        "values": [
+          0.0004130630054544,
+          0.000994896156794,
+          0.0022351710748847
+        ],
+        "highest_minus_lowest_loading": 0.0018221080694303003,
+        "consecutive_changes": [
+          0.0005818331513396001,
+          0.0012402749180907002
+        ],
+        "monotonic_direction": "nondecreasing",
+        "total_absolute_consecutive_change": 0.0018221080694303003,
+        "maximum_absolute_single_interval_change": 0.0012402749180907002,
+        "maximum_single_interval_share_of_total_absolute_change": 0.6806813157237618,
+        "dominant_loading_intervals": [
+          {
+            "lower_fine_particle_count": 10000,
+            "upper_fine_particle_count": 30000
+          }
+        ],
+        "scope": "post-specified descriptive shape over fixed loading points; not a fitted loading law, population trend or independent replication"
+      },
+      "kozeny_carman_viscous_resistance_increase": {
+        "values": [
+          0.0013909692257929,
+          0.0032423677535378,
+          0.0076502372902145
+        ],
+        "highest_minus_lowest_loading": 0.0062592680644216,
+        "consecutive_changes": [
+          0.0018513985277449003,
+          0.0044078695366767
+        ],
+        "monotonic_direction": "nondecreasing",
+        "total_absolute_consecutive_change": 0.0062592680644216,
+        "maximum_absolute_single_interval_change": 0.0044078695366767,
+        "maximum_single_interval_share_of_total_absolute_change": 0.7042148524891492,
+        "dominant_loading_intervals": [
+          {
+            "lower_fine_particle_count": 10000,
+            "upper_fine_particle_count": 30000
+          }
+        ],
+        "scope": "post-specified descriptive shape over fixed loading points; not a fitted loading law, population trend or independent replication"
+      }
+    }
+  },
+  "equal_count_size_pair": {
+    "status": "partial_equal_count_size_pair",
+    "fine_particle_count": 3000,
+    "small_df_over_dp": 0.1,
+    "large_df_over_dp": 0.2,
+    "all_tested_sizes_have_static_inlet_to_outlet_path": true,
+    "static_accessible_volume_fraction": {
+      "small": 0.999939830349859,
+      "large": 0.928265185796171,
+      "relative_change": -0.07167895745148034
+    },
+    "realized_in_bed_fraction": {
+      "small": 0.6453333333333333,
+      "large": 0.1136666666666666,
+      "relative_change": -0.8238636363636365
+    },
+    "maximum_local_porosity_loss": {
+      "small": 0.0093233507557564,
+      "large": 0.0232092078537576,
+      "relative_change": 1.4893633696477449
+    },
+    "porosity_loss_centroid_mm": {
+      "small": 0.9936496476839001,
+      "large": 0.3975450987066
+    },
+    "equal_count_direction": {
+      "classification": "same_direction_realized_stronger",
+      "static_direction": "decrease",
+      "realized_direction": "decrease",
+      "absolute_realized_to_static_change_ratio": 11.493800491187553,
+      "scope": "directional comparison of one equal-count size pair; not an independent causal decomposition of size, volume and dynamics"
+    },
+    "interpretation": "Static accessibility and realized in-bed occupation change in the same direction, with the realized fractional change larger in magnitude. Within this equal-count pair, the finite-time realized size separation therefore exceeds the static-access separation; the comparison alone does not assign that difference to one cause.",
+    "scope": "Descriptive comparison of two completed cases. Size changes static accessibility, Stokes response time, and fine-particle volume together; the present pair does not isolate their independent causal effects."
+  },
+  "near_matched_solid_loading_pair": {
+    "status": "near_matched",
+    "relative_loading_difference": 0.22222222222222232,
+    "intended_relative_loading_difference": 0.22222222222222232,
+    "achieved_relative_loading_difference": 0.22222222222222232,
+    "maximum_relative_loading_difference": 0.25,
+    "case_a": {
+      "run_id": "paper1_clogging_df0p1_ug0p5_n30000",
+      "df_over_dp": 0.1,
+      "fine_particle_count": 30000,
+      "supplied_fine_solid_loading": 0.003,
+      "intended_fine_solid_loading": 0.003,
+      "achieved_fine_solid_loading": 0.003,
+      "insertion_completion_fraction": 1.0,
+      "btc_final": 0.0,
+      "in_bed_centre_fraction_of_inserted": 0.4872,
+      "max_local_porosity_loss": 0.0535522443832033,
+      "connectivity_loss": 0.0022569941966958,
+      "kozeny_carman_viscous_resistance_ratio": 1.0090852088259374,
+      "porosity_loss_axial_centroid_m": 0.0011832738161515,
+      "porosity_loss_x90_m": 0.002625
+    },
+    "case_b": {
+      "run_id": "paper1_clogging_df0p2_ug0p5_n3000",
+      "df_over_dp": 0.2,
+      "fine_particle_count": 3000,
+      "supplied_fine_solid_loading": 0.0024,
+      "intended_fine_solid_loading": 0.0024,
+      "achieved_fine_solid_loading": 0.0024,
+      "insertion_completion_fraction": 1.0,
+      "btc_final": 0.0,
+      "in_bed_centre_fraction_of_inserted": 0.1136666666666666,
+      "max_local_porosity_loss": 0.0232092078537576,
+      "connectivity_loss": 0.0004130630054544,
+      "kozeny_carman_viscous_resistance_ratio": 1.001390969225793,
+      "porosity_loss_axial_centroid_m": 0.0003975450987066,
+      "porosity_loss_x90_m": 0.001025
+    },
+    "interpretation_boundary": "Near matching requires both intended and achieved fine-solid loading differences to satisfy the declared tolerance. This reduces, but does not eliminate, collective-loading differences; particle size still changes geometry and dynamics."
+  },
+  "full_branch_scope": "Five predeclared size-loading cases are retained as controlled DEM trajectories, not independent population replicates. Static accessibility has only two size levels and is not replicated by repeated loading rows.",
+  "loading_shape_scope": "Consecutive changes and monotonic labels are post-specified descriptions of fixed loading points. They are not fitted loading laws, population trends or independent replication.",
+  "source_provenance": {
+    "static_accessibility": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/delaunay_stage2/delaunay_size_accessibility.csv",
+      "sha256": "fdd4ab9b3af1f449b54e499b5a58afcfbe1f7ec6090b815fcf4d1ef4f99cd3e8",
+      "rows": 10
+    },
+    "terminal_ct_results": {
+      "path": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/geometric_clogging/geometric_clogging_results.csv",
+      "sha256": "544f9939d994f0bd278c9fd54abcecac720f67b89ddfd292ccefc3aff777a668",
+      "rows": 5
+    }
+  }
+}

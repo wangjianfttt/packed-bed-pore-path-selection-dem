@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "package_name": "paper1_packed_bed_fine_particle_reproducibility",
+  "version": "1.0.0",
+  "paper_root_relative_to_project_root": "papers/paper1_dem_breakthrough/paper1_rescue_revision",
+  "title": "Pore access, breakthrough and bed response in a gas-swept packed bed: particle-resolved DEM of fine-particle transport",
+  "authors": [
+    "Jian Wang",
+    "Mingzhun Lei",
+    "Qigang Wu",
+    "Haishun Deng",
+    "Wei Wen",
+    "Gang Shen"
+  ],
+  "keywords": [
+    "packed bed",
+    "discrete element method",
+    "fine-particle transport",
+    "breakthrough curve",
+    "pore accessibility",
+    "pore-network connectivity"
+  ],
+  "licenses": {
+    "code": "TO_CONFIRM",
+    "processed_data": "TO_CONFIRM",
+    "confirmed": false
+  },
+  "repository": {
+    "platform": "GitHub",
+    "identifier": "wangjianfttt/packed-bed-pore-path-selection-dem",
+    "landing_page": "https://github.com/wangjianfttt/packed-bed-pore-path-selection-dem",
+    "confirmed": true
+  },
+  "raw_data_repository": {
+    "platform": "TO_CONFIRM",
+    "identifier": "TO_CONFIRM",
+    "landing_page": "TO_CONFIRM",
+    "access_mode": "TO_CONFIRM",
+    "confirmed": false
+  },
+  "r_runtime": {
+    "base": "paper_root",
+    "root_relative_to_config": "..",
+    "script_root": "scripts",
+    "requirements": "configs/r_runtime_requirements.json",
+    "checker": "scripts/check_r_runtime_requirements.R"
+  },
+  "scientific_coverage": {
+    "base": "paper_root",
+    "source": "results/reports/scientific_evidence_coverage_current.json",
+    "require_all_items_complete_for_release": true
+  },
+  "model_credibility_coverage": {
+    "base": "paper_root",
+    "source": "results/reports/model_credibility_coverage_current.json",
+    "expected_component_count": 15
+  },
+  "initial_bed_binding": {
+    "enabled": true,
+    "expected_standard_case_count": 58,
+    "expected_unique_initial_bed_count": 3,
+    "raw_inventory_destination": "raw_data/raw_data_inventory.json",
+    "initial_bed_destination": "raw_data/initial_beds"
+  },
+  "required_files": [
+    {
+      "base": "paper_root",
+      "source": "results/tables/rescue_unique_run_manifest.csv",
+      "destination": "manifests/rescue_unique_run_manifest.csv"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/manuscript/audited_results_macros.tex",
+      "destination": "manuscript/audited_results_macros.tex"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/manuscript/audited_results_provenance.json",
+      "destination": "manuscript/audited_results_provenance.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/manuscript/audited_prose_provenance.json",
+      "destination": "manuscript/audited_prose_provenance.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/manuscript/audited_manuscript_assembly_provenance.json",
+      "destination": "manuscript/audited_manuscript_assembly_provenance.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/manuscript/response_to_previous_reviewers_audited.md",
+      "destination": "internal_records/response_to_previous_reviewers.md"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/manuscript/response_to_previous_reviewers_provenance.json",
+      "destination": "internal_records/response_to_previous_reviewers_provenance.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/submission_gate_current.json",
+      "destination": "verification/submission_gate.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/reviewer_closure_current.json",
+      "destination": "verification/reviewer_closure.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/scientific_evidence_coverage_current.json",
+      "destination": "verification/scientific_evidence_coverage.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/model_credibility_coverage_current.json",
+      "destination": "verification/model_credibility_coverage.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/model_credibility_coverage_current.csv",
+      "destination": "verification/model_credibility_coverage.csv"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/final_argument_evidence_current.json",
+      "destination": "verification/final_argument_evidence.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/final_argument_evidence_current.csv",
+      "destination": "verification/final_argument_evidence.csv"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/paper_completion_dashboard_current.json",
+      "destination": "verification/paper_completion_dashboard.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/remote_progress_summary_current.json",
+      "destination": "verification/principal_transport_35_case_completion_summary.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/rescue_open_transport_results.csv",
+      "destination": "processed_data/open_outlet_transport/rescue_open_transport_results.csv"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/main_transport_postprocess_complete.json",
+      "destination": "verification/main_transport_postprocess_complete.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/raw_data_inventory.json",
+      "destination": "raw_data/raw_data_inventory.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/equal_volume_independent_ct/raw_inputs/beds/paper1_bed_b401_reequilibrated_stage2_90gpa.data",
+      "destination": "raw_data/initial_beds/paper1_bed_b401_reequilibrated_stage2_90gpa.data"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/equal_volume_independent_ct/raw_inputs/beds/paper1_bed_b501_reequilibrated_stage2_90gpa.data",
+      "destination": "raw_data/initial_beds/paper1_bed_b501_reequilibrated_stage2_90gpa.data"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/equal_volume_independent_ct/raw_inputs/beds/paper1_bed_b601_reequilibrated_stage2_90gpa.data",
+      "destination": "raw_data/initial_beds/paper1_bed_b601_reequilibrated_stage2_90gpa.data"
+    },
+    {
+      "base": "project_root",
+      "source": "papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/source/main_audited_final.tex",
+      "destination": "manuscript/main_audited_final.tex"
+    },
+    {
+      "base": "project_root",
+      "source": "papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/source/main_audited_final.pdf",
+      "destination": "manuscript/main_audited_final.pdf"
+    },
+    {
+      "base": "project_root",
+      "source": "papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/SUBMISSION_RELEASE_MANIFEST.json",
+      "destination": "verification/submission_release_manifest.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/manuscript/audited_figure_provenance.json",
+      "destination": "verification/audited_figure_provenance.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/figures/graphical_abstract_paper1_current.svg",
+      "destination": "figures/graphical_abstract_paper1.svg"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/figures/graphical_abstract_paper1_current.provenance.json",
+      "destination": "verification/graphical_abstract_provenance.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/reports/remaining_scientific_evidence_contract_current.json",
+      "destination": "verification/remaining_scientific_evidence_contract.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/single_particle_stokes_metrics.json",
+      "destination": "verification/numerical_and_source_checks/single_particle_stokes_metrics.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/single_particle_orthogonal_forces_metrics.json",
+      "destination": "verification/numerical_and_source_checks/single_particle_orthogonal_forces_metrics.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/fine_bed_collision_limitforce_calibrated/fine_bed_collision_timestep_audit.json",
+      "destination": "verification/numerical_and_source_checks/fine_bed_collision_timestep_audit.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/fine_bed_collision_limitforce_calibrated/dt5p0em10/collision_metrics.json",
+      "destination": "verification/numerical_and_source_checks/fine_bed_collision_metrics.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/bed_reequilibration_audit.json",
+      "destination": "verification/numerical_and_source_checks/bed_reequilibration_audit.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/frozen_bed_immutability_audit.json",
+      "destination": "verification/numerical_and_source_checks/frozen_bed_immutability_audit.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/frozen_bed_pair_exclusion_audit.json",
+      "destination": "verification/numerical_and_source_checks/frozen_bed_pair_exclusion_audit.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/solver_runtime_environment.json",
+      "destination": "verification/numerical_and_source_checks/solver_runtime_environment.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/type_selective_outlet_support_metrics.json",
+      "destination": "verification/numerical_and_source_checks/type_selective_outlet_support_metrics.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/packed_bed_lid_geometry_audit.json",
+      "destination": "verification/numerical_and_source_checks/packed_bed_lid_geometry_audit.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/validation/three_regime_packing_repeats/three_regime_packing_repeat_terminal_audit.json",
+      "destination": "verification/numerical_and_source_checks/three_regime_packing_repeat_terminal_audit.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/literature_evidence/primary_source_audit.json",
+      "destination": "verification/literature/primary_source_audit.json"
+    },
+    {
+      "base": "paper_root",
+      "source": "results/literature_evidence/crushing_dem_scope_record.json",
+      "destination": "verification/literature/crushing_dem_scope_record.json"
+    },
+    {
+      "base": "project_root",
+      "source": "papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/source/main_methods_compact.tex",
+      "destination": "manuscript/components/main_methods_compact.tex"
+    },
+    {
+      "base": "project_root",
+      "source": "papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/source/paper1_references.bib",
+      "destination": "manuscript/paper1_references.bib"
+    }
+  ],
+  "include_trees": [
+    {
+      "base": "paper_root",
+      "source": "scripts",
+      "destination": "scripts",
+      "extensions": [".py", ".sh", ".R"]
+    },
+    {
+      "base": "paper_root",
+      "source": "configs",
+      "destination": "configs",
+      "extensions": [".json", ".yaml", ".yml", ".csv"],
+      "exclude_globs": [
+        "*local_mac*",
+        "final_author_submission_confirmation.json"
+      ]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/bed_realizations_stage2",
+      "destination": "processed_data/bed_structure",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/delaunay_stage2",
+      "destination": "processed_data/pore_accessibility",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/solver_verification",
+      "destination": "processed_data/solver_verification",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/methods_overview",
+      "destination": "processed_data/methods_overview",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/voxel_geometry_validation",
+      "destination": "processed_data/voxel_geometry_validation",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/validation_summary",
+      "destination": "processed_data/validation_summary",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/formal_case_gates",
+      "destination": "verification/formal_case_gates",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/siahaan2020_single_orifice",
+      "destination": "processed_data/single_orifice_comparison",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/published_benchmark",
+      "destination": "processed_data/published_packed_bed_comparison",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/equal_solid_volume_size_control",
+      "destination": "processed_data/equal_volume_control",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/equal_volume_independent_beds_terminal",
+      "destination": "processed_data/equal_volume_independent_beds",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/equal_volume_independent_ct/summary",
+      "destination": "processed_data/equal_volume_independent_ct",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/static_geometry_transfer_df0p2",
+      "destination": "processed_data/static_geometry_transfer",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/cross_bed_entry_mechanisms_df0p2",
+      "destination": "processed_data/cross_bed_entry_mechanisms",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/early_seed_mechanism",
+      "destination": "processed_data/prebreakthrough_seed_mechanism",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/static_dynamic_entry_mechanism",
+      "destination": "processed_data/static_dynamic_entry_mechanism",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/loading_entry_saturation_terminal_n3000_n10000",
+      "destination": "processed_data/loading_entry_saturation",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/bed_proximity_equal_count",
+      "destination": "processed_data/bed_proximity_equal_count",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/inlet_geometric_selection_equal_count",
+      "destination": "processed_data/inlet_geometric_selection_equal_count",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/stagewise_penetration_equal_count",
+      "destination": "processed_data/stagewise_penetration_equal_count",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/terminal_zero_breakthrough_pair",
+      "destination": "processed_data/terminal_zero_breakthrough_pair",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/open_outlet_evidence",
+      "destination": "processed_data/open_outlet_transport",
+      "extensions": [".json", ".csv", ".md"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/common_age_time_sensitivity/summary",
+      "destination": "processed_data/common_age_mechanism/time_sensitivity",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/common_age_time_sensitivity/pathway_score",
+      "destination": "processed_data/common_age_mechanism/pathway_score",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/geometric_clogging",
+      "destination": "processed_data/numerical_ct_clogging",
+      "extensions": [".json", ".csv", ".md"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/geometry_transport_interplay",
+      "destination": "processed_data/geometry_transport_interplay",
+      "extensions": [".json", ".csv", ".md"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/screening_clogging_pathway",
+      "destination": "processed_data/screening_clogging_pathway",
+      "extensions": [".json", ".csv", ".md"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/finite_re",
+      "destination": "processed_data/finite_re_sensitivity",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/vector_stokes",
+      "destination": "processed_data/full_vector_sensitivity",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/dynamic_bed",
+      "destination": "processed_data/dynamic_bed_sensitivity",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/model_form_physics",
+      "destination": "processed_data/model_form_comparison",
+      "extensions": [".json", ".csv"]
+    },
+    {
+      "base": "paper_root",
+      "source": "results/production/pairwise_model_form_interactions",
+      "destination": "processed_data/pairwise_model_form_interactions",
+      "extensions": [".json", ".csv", ".tex"]
+    },
+    {
+      "base": "project_root",
+      "source": "papers/paper1_dem_breakthrough/submission_ready/Powder_Technology_upload_ready/figures",
+      "destination": "figures",
+      "extensions": [".pdf", ".eps", ".tiff"]
+    }
+  ],
+  "forbidden_path_terms": [
+    "quarantined",
+    "partial",
+    "legacy",
+    "superseded",
+    "pre_rescue",
+    "supplementary",
+    "build_"
+  ],
+  "forbidden_extensions": [
+    ".dump",
+    ".restart",
+    ".log",
+    ".gif",
+    ".npz",
+    ".npy",
+    ".pkl",
+    ".pyc",
+    ".docx"
+  ]
+}

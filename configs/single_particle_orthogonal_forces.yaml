@@ -1,0 +1,10 @@
+particle_diameter_m: 2.0e-5
+particle_density_kg_m3: 2390.0
+gas_viscosity_pa_s: 1.96e-5
+gas_velocity_m_s: 2.0
+gravity_m_s2: 9.81
+time_step_s: 1.0e-8
+simulation_time_s: 0.015
+output_interval_steps: 10000
+domain_size_m: 0.1
+

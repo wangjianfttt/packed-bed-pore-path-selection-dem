@@ -1,0 +1,68 @@
+{
+  "status": "completed_matched_terminal_snapshots",
+  "declared_case_count": 3,
+  "full_three_condition_design": true,
+  "finite_re_common_step": 81000000,
+  "vector_stokes_common_step": 81000000,
+  "finite_re_sampled_common_steps": [
+    1620000,
+    12960000,
+    24300000,
+    35640000,
+    46980000,
+    58320000,
+    69660000,
+    81000000
+  ],
+  "vector_stokes_sampled_common_steps": [
+    1620000,
+    12960000,
+    24300000,
+    35640000,
+    46980000,
+    58320000,
+    69660000,
+    81000000
+  ],
+  "finite_re_in_bed_correction_median_range": [
+    1.0456785415073981,
+    1.083556717400565
+  ],
+  "finite_re_in_bed_correction_q90_range": [
+    1.05189645809377,
+    1.0867354493963233
+  ],
+  "vector_in_bed_transverse_drag_to_weight_median_range": [
+    2.2006928064546445,
+    5.6301134874947465
+  ],
+  "vector_in_bed_transverse_drag_to_weight_q90_range": [
+    5.082771895093438,
+    23.518226543410766
+  ],
+  "vector_in_bed_transverse_to_axial_drag_median_range": [
+    0.042808640154514674,
+    0.12567837814881033
+  ],
+  "vector_in_bed_transverse_to_axial_drag_q90_range": [
+    0.19811496588888106,
+    0.2816792492662615
+  ],
+  "vector_fraction_transverse_drag_gt_axial_drag_in_bed_range": [
+    0.0,
+    0.0
+  ],
+  "vector_fraction_transverse_drag_gt_weight_in_bed_range": [
+    0.758,
+    0.837431693989071
+  ],
+  "finite_re_max_temporal_relative_span_of_median": 0.008134924711263085,
+  "vector_max_temporal_relative_span_of_median": 2.8166029868882605,
+  "vector_latest_to_peak_ratio_range": [
+    0.3502323740489354,
+    0.8498160583031233
+  ],
+  "vector_all_post_peak_medians_nonincreasing": true,
+  "final_step": 81000000,
+  "scope": "Completed matched-terminal force-term distributions for the full three-condition design; transport consequences are reported by the paired sensitivity comparisons."
+}

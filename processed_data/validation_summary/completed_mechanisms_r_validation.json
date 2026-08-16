@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "status": "complete_mechanisms_r_validation",
+  "backend": "R_only",
+  "terminal_mode": true,
+  "mechanism_ids": ["K1", "K2", "K3", "K4"],
+  "check_count": 25,
+  "checks": {
+    "k1_two_equal_count_cases": true,
+    "k1_stage_counts_close_to_fractions": true,
+    "k1_exact_eight_stages_per_case": true,
+    "k1_stage_names_align": true,
+    "k1_nonzero_reported_ratios_match": true,
+    "k1_outlet_is_zero_in_both_cases": true,
+    "k2_three_beds_present": true,
+    "k2_two_held_out_combined_beds": true,
+    "k2_auc_min_matches": true,
+    "k2_auc_mean_matches": true,
+    "k2_auc_max_matches": true,
+    "k2_all_auc_within_0p1_of_chance": true,
+    "k2_all_brier_skill_nonpositive": true,
+    "k3_three_independent_beds": true,
+    "k3_all_four_response_directions_agree": true,
+    "k3_ratio_means_match": true,
+    "k3_metric_rows_are_complete": true,
+    "k3_loaded_masks_reach_outlet": true,
+    "k4_two_matched_terminal_cases": true,
+    "k4_survival_counts_close": true,
+    "k4_survival_is_monotone": true,
+    "k4_conditional_survival_recomputes": true,
+    "k4_pathway_counts_close": true,
+    "k4_pathway_ratios_recompute": true,
+    "k4_btc_is_zero_in_both_cases": true
+  },
+  "all_checks_passed": true,
+  "input_sha256": {
+    "k1_stagewise_table": {
+      "path": "results/production/stagewise_penetration_equal_count/stagewise_penetration_selection.csv",
+      "bytes": 1489,
+      "sha256": "f59b8687fbfd988a9c1348f00c7777854d8ffd03817a11488566b0f266fab64b"
+    },
+    "k1_stagewise_summary": {
+      "path": "results/production/stagewise_penetration_equal_count/stagewise_penetration_selection.json",
+      "bytes": 11398,
+      "sha256": "f4bc13f5b40657e6de1a608e341b2a4ce434756750502b1cddd77c07fcc4bc1b"
+    },
+    "k2_static_geometry_table": {
+      "path": "results/production/static_geometry_transfer_df0p2/static_geometry_transfer_metrics.csv",
+      "bytes": 2940,
+      "sha256": "906dcbc74f82a6215efb50bbf4ecf17961732b887c76a22316992c23882f350e"
+    },
+    "k2_static_geometry_summary": {
+      "path": "results/production/static_geometry_transfer_df0p2/static_geometry_transfer_summary.json",
+      "bytes": 1233,
+      "sha256": "dcbd5858c0acb69dc41002a390140c7d0fef836d40669e3e9f704d6f0cefca44"
+    },
+    "k3_ct_metrics": {
+      "path": "results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct_metrics.csv",
+      "bytes": 1497,
+      "sha256": "0fb4aaffe782ea26e39e53965b9c6790445e35a826a33d22fddb5143cf02d421"
+    },
+    "k3_ct_paired": {
+      "path": "results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct_paired.csv",
+      "bytes": 1099,
+      "sha256": "e4838e404026975ea51340e772f3db64a43a7cf01b4d24f11ad542420ba123c0"
+    },
+    "k3_ct_summary": {
+      "path": "results/production/equal_volume_independent_ct/summary/equal_volume_independent_ct_summary.json",
+      "bytes": 7838,
+      "sha256": "36203a743c042fdfab5ae4617c8e92c6de9cf4fd5adb2584f7930b6c5a7fee83"
+    },
+    "k4_stage_survival": {
+      "path": "results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair_stage_survival.csv",
+      "bytes": 942,
+      "sha256": "1798407733022e98c51ea95d65c0b9a9ad49e1847a40082485c20541f115aa7f"
+    },
+    "k4_pathway_metrics": {
+      "path": "results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair_pathway_metrics.csv",
+      "bytes": 1313,
+      "sha256": "496055b84c5d2bfbfecd7d712b946725ab55e421cbb6ad7611fcb422fd5841fc"
+    },
+    "k4_summary": {
+      "path": "results/production/terminal_zero_breakthrough_pair/terminal_zero_breakthrough_pair_summary.json",
+      "bytes": 12850,
+      "sha256": "fbc5b62ef6317881a0ad3d1191cea6903c5bdde6c3ed3fae9d53a1aa0e2aa6c9"
+    }
+  },
+  "recomputed": {
+    "k1_finite_stage_ratio": [0.89956623289956616, 0.16972972972972972, 0.090909090909090898, 0.073872472783825832, 0.04550625711035268, 0.0053763440860215049, 0.17613636363636367],
+    "k2_combined_static_geometry_held_out_auc": [0.48681824522248568, 0.51791081396062078],
+    "k3_paired_ratio_means": {
+      "small_to_large_in_bed_supplied_volume_fraction_ratio": 2.9337297953369381,
+      "small_to_large_connectivity_loss_ratio": 3.1276711527279701,
+      "small_to_large_kozeny_carman_resistance_increase_ratio": 4.7114265153040789,
+      "small_to_large_porosity_loss_x90_m_ratio": 2.5221255049212039
+    },
+    "k4_terminal_survival_rows": 10,
+    "k4_pathway_metric_rows": 8,
+    "k4_survival": [
+      {
+        "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+        "threshold_m": 0.0050000000000000001,
+        "particle_count_at_or_beyond": 2780,
+        "cumulative_fraction": 0.92666666666666664,
+        "conditional_fraction_from_previous_stage": 0.92666666666666664
+      },
+      {
+        "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+        "threshold_m": 0.01,
+        "particle_count_at_or_beyond": 2108,
+        "cumulative_fraction": 0.70266666666666666,
+        "conditional_fraction_from_previous_stage": 0.75827338129496402
+      },
+      {
+        "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+        "threshold_m": 0.014999999999999999,
+        "particle_count_at_or_beyond": 242,
+        "cumulative_fraction": 0.080666666666666664,
+        "conditional_fraction_from_previous_stage": 0.11480075901328272
+      },
+      {
+        "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+        "threshold_m": 0.02,
+        "particle_count_at_or_beyond": 68,
+        "cumulative_fraction": 0.022666666666666668,
+        "conditional_fraction_from_previous_stage": 0.28099173553719009
+      },
+      {
+        "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+        "threshold_m": 0.025000000000000001,
+        "particle_count_at_or_beyond": 10,
+        "cumulative_fraction": 0.0033333333333333335,
+        "conditional_fraction_from_previous_stage": 0.14705882352941177
+      },
+      {
+        "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+        "threshold_m": 0.0050000000000000001,
+        "particle_count_at_or_beyond": 2725,
+        "cumulative_fraction": 0.90833333333333321,
+        "conditional_fraction_from_previous_stage": 0.90833333333333321
+      },
+      {
+        "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+        "threshold_m": 0.01,
+        "particle_count_at_or_beyond": 479,
+        "cumulative_fraction": 0.15966666666666668,
+        "conditional_fraction_from_previous_stage": 0.17577981651376148
+      },
+      {
+        "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+        "threshold_m": 0.014999999999999999,
+        "particle_count_at_or_beyond": 55,
+        "cumulative_fraction": 0.018333333333333333,
+        "conditional_fraction_from_previous_stage": 0.11482254697286012
+      },
+      {
+        "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+        "threshold_m": 0.02,
+        "particle_count_at_or_beyond": 6,
+        "cumulative_fraction": 0.002,
+        "conditional_fraction_from_previous_stage": 0.1090909090909091
+      },
+      {
+        "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+        "threshold_m": 0.025000000000000001,
+        "particle_count_at_or_beyond": 0,
+        "cumulative_fraction": 0,
+        "conditional_fraction_from_previous_stage": 0
+      }
+    ],
+    "k4_pathway_ratios": [
+      {
+        "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+        "metric": "sampled_tortuosity",
+        "deep_particle_count": 242,
+        "shallow_particle_count": 2758,
+        "deep_to_shallow_median_ratio": 0.89058009880907019
+      },
+      {
+        "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+        "metric": "sampled_backtracking_fraction",
+        "deep_particle_count": 242,
+        "shallow_particle_count": 2758,
+        "deep_to_shallow_median_ratio": 0.14233656671454831
+      },
+      {
+        "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+        "metric": "sampled_transverse_to_axial_path",
+        "deep_particle_count": 242,
+        "shallow_particle_count": 2758,
+        "deep_to_shallow_median_ratio": 0.65656479894153441
+      },
+      {
+        "case": "$d_f/d_p=0.0225$, $u_g=1.5$ m/s",
+        "metric": "sampled_bed_proximity_fraction",
+        "deep_particle_count": 242,
+        "shallow_particle_count": 2758,
+        "deep_to_shallow_median_ratio": 0.50615384615384618
+      },
+      {
+        "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+        "metric": "sampled_tortuosity",
+        "deep_particle_count": 55,
+        "shallow_particle_count": 2945,
+        "deep_to_shallow_median_ratio": 0.84880485529242
+      },
+      {
+        "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+        "metric": "sampled_backtracking_fraction",
+        "deep_particle_count": 55,
+        "shallow_particle_count": 2945,
+        "deep_to_shallow_median_ratio": 0.064587724380224448
+      },
+      {
+        "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+        "metric": "sampled_transverse_to_axial_path",
+        "deep_particle_count": 55,
+        "shallow_particle_count": 2945,
+        "deep_to_shallow_median_ratio": 0.52078436568109487
+      },
+      {
+        "case": "$d_f/d_p=0.025$, $u_g=1.0$ m/s",
+        "metric": "sampled_bed_proximity_fraction",
+        "deep_particle_count": 55,
+        "shallow_particle_count": 2945,
+        "deep_to_shallow_median_ratio": 0.39772727272727265
+      }
+    ]
+  },
+  "scope": "R independently recomputes the completed K1--K4 headline quantities from frozen CSV tables. The checks remain descriptive at the stated bed/case level and add no population inference, pressure-field solution, or between-frame trajectory reconstruction."
+}

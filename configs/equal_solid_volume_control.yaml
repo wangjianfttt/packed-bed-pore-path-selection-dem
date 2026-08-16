@@ -1,0 +1,37 @@
+comparison_name: exact_equal_supplied_fine_solid_volume
+reference:
+  df_over_dp: 0.10
+  fine_particle_count: 3000
+control:
+  df_over_dp: 0.20
+  fine_particle_count: 375
+  seed: 20266375
+volume_matching:
+  relation: N_control * df_over_dp_control^3 = N_reference * df_over_dp_reference^3
+  control_to_reference_solid_volume_ratio: 1.0
+injection:
+  reference_particle_rate_s: 500000.0
+  control_particle_rate_s: 62500.0
+  insertion_duration_s: 0.006
+  control_insert_every_steps: 10000
+shared_physics:
+  gas_velocity_m_s: 0.5
+  bed_particle_diameter_m: 0.001
+  youngs_modulus_pa: 9.0e10
+  freeze_bed: true
+  drag_model: one_way_axial_stokes
+  drag_multiplier: 1.0
+  simulation_time_s: 0.0605
+  bed_realization: b401
+independent_bed_repeats:
+  purpose: Test whether the age-corrected entry and stagewise penetration contrast persists across independently packed beds.
+  cases:
+    - bed_seed: 501
+      smaller_release_seed: 20266507
+      larger_release_seed: 20267537
+    - bed_seed: 601
+      smaller_release_seed: 20268503
+      larger_release_seed: 20269517
+interpretation:
+  primary_question: Does size-dependent entry and shallow penetration persist after removing the eightfold supplied-volume difference of the equal-count pair?
+  remaining_coupled_changes: Particle count, Stokes response time, particle-bed collision geometry, and number of particle-particle encounters still vary with particle size.

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "status": "complete_terminal_k5_r_validation",
+  "backend": "R_only",
+  "terminal_mode": true,
+  "case_count": 5,
+  "expected_design_passed": true,
+  "near_matched_pair_passed": true,
+  "equal_count_direction_passed": true,
+  "equal_count_direction": {
+    "classification": "same_direction_realized_stronger",
+    "static_direction": "decrease",
+    "realized_direction": "decrease",
+    "absolute_realized_to_static_change_ratio": 11.493800491187553
+  },
+  "intended_relative_loading_difference": 0.22222222222222232,
+  "achieved_relative_loading_difference": 0.22222222222222232,
+  "loading_shape_check_count": 10,
+  "loading_shape_checks": {
+    "0.10_counts": true,
+    "0.10_in_bed_centre_fraction_of_inserted": true,
+    "0.10_max_local_porosity_loss": true,
+    "0.10_connectivity_loss": true,
+    "0.10_kozeny_carman_viscous_resistance_increase": true,
+    "0.20_counts": true,
+    "0.20_in_bed_centre_fraction_of_inserted": true,
+    "0.20_max_local_porosity_loss": true,
+    "0.20_connectivity_loss": true,
+    "0.20_kozeny_carman_viscous_resistance_increase": true
+  },
+  "all_loading_shape_checks_passed": true,
+  "loading_response_by_size": {
+    "0.10": {
+      "fine_particle_counts": [3000, 30000],
+      "metrics": {
+        "in_bed_centre_fraction_of_inserted": {
+          "values": [0.64533333333333331, 0.48720000000000002],
+          "consecutive_changes": -0.15813333333333329,
+          "highest_minus_lowest_loading": -0.15813333333333329,
+          "monotonic_direction": "nonincreasing",
+          "total_absolute_consecutive_change": 0.15813333333333329,
+          "maximum_absolute_single_interval_change": 0.15813333333333329,
+          "maximum_single_interval_share_of_total_absolute_change": 1,
+          "summary_match": true
+        },
+        "max_local_porosity_loss": {
+          "values": [0.0093233507557563995, 0.053552244383203301],
+          "consecutive_changes": 0.044228893627446905,
+          "highest_minus_lowest_loading": 0.044228893627446905,
+          "monotonic_direction": "nondecreasing",
+          "total_absolute_consecutive_change": 0.044228893627446905,
+          "maximum_absolute_single_interval_change": 0.044228893627446905,
+          "maximum_single_interval_share_of_total_absolute_change": 1,
+          "summary_match": true
+        },
+        "connectivity_loss": {
+          "values": [0.00030426265818990001, 0.0022569941966957999],
+          "consecutive_changes": 0.0019527315385058999,
+          "highest_minus_lowest_loading": 0.0019527315385058999,
+          "monotonic_direction": "nondecreasing",
+          "total_absolute_consecutive_change": 0.0019527315385058999,
+          "maximum_absolute_single_interval_change": 0.0019527315385058999,
+          "maximum_single_interval_share_of_total_absolute_change": 1,
+          "summary_match": true
+        },
+        "kozeny_carman_viscous_resistance_increase": {
+          "values": [0.0012878488860405999, 0.0090852088259373992],
+          "consecutive_changes": 0.0077973599398967995,
+          "highest_minus_lowest_loading": 0.0077973599398967995,
+          "monotonic_direction": "nondecreasing",
+          "total_absolute_consecutive_change": 0.0077973599398967995,
+          "maximum_absolute_single_interval_change": 0.0077973599398967995,
+          "maximum_single_interval_share_of_total_absolute_change": 1,
+          "summary_match": true
+        }
+      }
+    },
+    "0.20": {
+      "fine_particle_counts": [3000, 10000, 30000],
+      "metrics": {
+        "in_bed_centre_fraction_of_inserted": {
+          "values": [0.1136666666666666, 0.083299999999999999, 0.062066666666666603],
+          "consecutive_changes": [-0.030366666666666597, -0.021233333333333396],
+          "highest_minus_lowest_loading": -0.051599999999999993,
+          "monotonic_direction": "nonincreasing",
+          "total_absolute_consecutive_change": 0.051599999999999993,
+          "maximum_absolute_single_interval_change": 0.030366666666666597,
+          "maximum_single_interval_share_of_total_absolute_change": 0.58850129198966283,
+          "summary_match": true
+        },
+        "max_local_porosity_loss": {
+          "values": [0.023209207853757598, 0.056614759647934998, 0.1326878808395397],
+          "consecutive_changes": [0.033405551794177396, 0.076073121191604698],
+          "highest_minus_lowest_loading": 0.10947867298578209,
+          "monotonic_direction": "nondecreasing",
+          "total_absolute_consecutive_change": 0.10947867298578209,
+          "maximum_absolute_single_interval_change": 0.076073121191604698,
+          "maximum_single_interval_share_of_total_absolute_change": 0.69486703772418079,
+          "summary_match": true
+        },
+        "connectivity_loss": {
+          "values": [0.00041306300545439998, 0.00099489615679399998, 0.0022351710748847002],
+          "consecutive_changes": [0.00058183315133960006, 0.0012402749180907002],
+          "highest_minus_lowest_loading": 0.0018221080694303003,
+          "monotonic_direction": "nondecreasing",
+          "total_absolute_consecutive_change": 0.0018221080694303003,
+          "maximum_absolute_single_interval_change": 0.0012402749180907002,
+          "maximum_single_interval_share_of_total_absolute_change": 0.68068131572376178,
+          "summary_match": true
+        },
+        "kozeny_carman_viscous_resistance_increase": {
+          "values": [0.0013909692257928999, 0.0032423677535378002, 0.0076502372902144998],
+          "consecutive_changes": [0.0018513985277449003, 0.0044078695366766996],
+          "highest_minus_lowest_loading": 0.0062592680644216001,
+          "monotonic_direction": "nondecreasing",
+          "total_absolute_consecutive_change": 0.0062592680644216001,
+          "maximum_absolute_single_interval_change": 0.0044078695366766996,
+          "maximum_single_interval_share_of_total_absolute_change": 0.70421485248914917,
+          "summary_match": true
+        }
+      }
+    }
+  },
+  "scope": "R independently recomputes the fixed-point loading response used by K5. These deterministic contrasts are descriptive and are not fitted loading laws."
+}

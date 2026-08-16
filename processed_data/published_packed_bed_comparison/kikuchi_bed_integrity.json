@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "passed": true,
+  "scope": "mechanical settling and geometric integrity of the corrected Kikuchi benchmark bed",
+  "criteria": {
+    "expected_particle_count": 813,
+    "minimum_late_snapshots": 5,
+    "wall_radius_m": 0.05,
+    "floor_z_m": 0.0,
+    "bed_particle_diameter_m": 0.01,
+    "gravity_m_s2": 9.81,
+    "minimum_packing_fraction": 0.45,
+    "maximum_packing_fraction": 0.68,
+    "maximum_rms_velocity_over_sqrt_gdp": 0.01,
+    "maximum_peak_velocity_over_sqrt_gdp": 0.05,
+    "maximum_relative_bed_height_span": 0.01,
+    "maximum_mean_displacement_over_dp": 0.01,
+    "boundary_tolerance_m": 1e-06,
+    "maximum_boundary_violation_fraction": 0.0
+  },
+  "checks": {
+    "particle_count_conserved": true,
+    "packing_fraction_plausible": true,
+    "rms_velocity_settled": true,
+    "peak_velocity_settled": true,
+    "bed_height_stable": true,
+    "late_displacement_small": true,
+    "particles_inside_container": true
+  },
+  "late_snapshot_count": 5,
+  "late_snapshots": [
+    {
+      "file": "kikuchi2015_bed_b401_bed_9600000.dump",
+      "timestep": 9600000,
+      "particle_count": 813,
+      "bed_height_m": 0.105543,
+      "packing_fraction": 0.5135347678197513,
+      "rms_velocity_m_s": 5.584473241035134e-06,
+      "peak_velocity_m_s": 0.0001592309503252835,
+      "boundary_violation_fraction": 0.0
+    },
+    {
+      "file": "kikuchi2015_bed_b401_bed_9700000.dump",
+      "timestep": 9700000,
+      "particle_count": 813,
+      "bed_height_m": 0.105543,
+      "packing_fraction": 0.5135347678197513,
+      "rms_velocity_m_s": 5.527402098296825e-06,
+      "peak_velocity_m_s": 0.0001576036719943292,
+      "boundary_violation_fraction": 0.0
+    },
+    {
+      "file": "kikuchi2015_bed_b401_bed_9800000.dump",
+      "timestep": 9800000,
+      "particle_count": 813,
+      "bed_height_m": 0.105543,
+      "packing_fraction": 0.5135347678197513,
+      "rms_velocity_m_s": 5.470330955554871e-06,
+      "peak_velocity_m_s": 0.00015597639366337493,
+      "boundary_violation_fraction": 0.0
+    },
+    {
+      "file": "kikuchi2015_bed_b401_bed_9900000.dump",
+      "timestep": 9900000,
+      "particle_count": 813,
+      "bed_height_m": 0.105543,
+      "packing_fraction": 0.5135347678197513,
+      "rms_velocity_m_s": 5.413259794260779e-06,
+      "peak_velocity_m_s": 0.0001543491148034235,
+      "boundary_violation_fraction": 0.0
+    },
+    {
+      "file": "kikuchi2015_bed_b401_bed_10000000.dump",
+      "timestep": 10000000,
+      "particle_count": 813,
+      "bed_height_m": 0.105543,
+      "packing_fraction": 0.5135347678197513,
+      "rms_velocity_m_s": 5.356188651518881e-06,
+      "peak_velocity_m_s": 0.00015272183647246912,
+      "boundary_violation_fraction": 0.0
+    }
+  ],
+  "final_particle_count": 813,
+  "final_bed_height_m": 0.105543,
+  "final_packing_fraction": 0.5135347678197513,
+  "final_rms_velocity_over_sqrt_gdp": 1.7100994263426726e-05,
+  "final_peak_velocity_over_sqrt_gdp": 0.00048760329766859087,
+  "late_relative_bed_height_span": 0.0,
+  "final_interval_mean_displacement_over_dp": 3.81811351302553e-07,
+  "interpretation": "Passing establishes a settled, conserved benchmark matrix; it does not validate the subsequent fine-particle transport model.",
+  "bed_data_file": "USER_HOME/CodexLocalWork/projects/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/local_runs/paper1_kikuchi_rolling_stage1_20260720/kikuchi2015_bed_b401/kikuchi2015_bed_b401.data"
+}

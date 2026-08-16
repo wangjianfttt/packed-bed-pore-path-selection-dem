@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-08-14T08:09:23.353540+00:00",
+  "easycloud_job_id": 18388,
+  "cloud_return_archive_sha256": "aa15a0af9e6687897d2383f9f601dcce009814d7999ab8bf4e414d1db7d16144",
+  "actual_completion_staging_tool_sha256": "8fef11aa7901a52e35c756dcefa4bd2005698829194854842f603728f1e41b81",
+  "promoted_case": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/cloud_completed_trajectory_job_18388/paper1_clogging_df0p1_ug0p5_n30000",
+  "preserved_workstation_branch": "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/workstation_backup_after_cloud_job_18388/paper1_clogging_df0p1_ug0p5_n30000",
+  "formal_case_gate_sha256": "7290c6488c73a34ad39f8f428753b3ce5b0cbd1238ab9cc68ba607526067f490",
+  "cloud_continuation_provenance_sha256": "a733eae49a271cddd37b8b64466191cef68a1198724aae5ddea44fb2f36a83a8",
+  "original_workstation_branch_deleted": false
+}

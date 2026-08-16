@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "verified_final_eight_panel_ct_resolution_figure",
+  "panel_count": 8,
+  "topology_case_labels": [
+    "b401_df0p1_n30000",
+    "b401_df0p2_n30000"
+  ],
+  "input_sha256": {
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/ct_resolution_convergence.csv": "732b2b126b02fd31c71f0025cad8ac488ec3923255ecf62a51926fc6e1192166",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_resolution/df0p1_n30000/ct_topology_resolution.csv": "594ab3b10af95eb759414204a37ac88cf6270383e453e6ad0f920afdae826667",
+    "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/high_loading_topology_resolution/df0p2_n30000/ct_topology_resolution.csv": "10afd924e909dd5fdb45728258e56d702f8cd23c270c1af2e57b279dcdcc85d0"
+  },
+  "output_sha256": {
+    "pdf": "255e6805e5243ffada281af69197af3d5e49c355903c8003af69c06155aeb4f2",
+    "eps": "b9af7de91985ecc82789adb4ba248d13a397f5c8e4c1d09588ff803d69600c29",
+    "tiff": "b616bc774435913b6d701427f1edf931303fdd95945674887abb08ba7e2d1375",
+    "png": "48934a7e209d06cde2472fdf85533df4b136403e3e8bf6245e853d5171a7f9d7"
+  },
+  "metadata_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/ct_resolution_convergence_figure.json",
+  "metadata_sha256": "35e1efa32b73e52113ff592d647efe0d67fa70e9c1d395debb92be9122adf3b9",
+  "resolution_summary_path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/geometric_clogging/ct_resolution_convergence.json",
+  "resolution_summary_sha256": "c6be04bf00a7e7be3be85610d2d107a82717b7573977523fda68baf1d8514523",
+  "scope": "Source and render integrity for the final CT-resolution figure; scientific interpretation remains controlled by the numerical stability decisions in the source summaries."
+}

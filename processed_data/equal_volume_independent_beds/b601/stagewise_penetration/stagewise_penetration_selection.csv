@@ -1,0 +1,17 @@
+run_id,df_over_dp,stage_order,stage,particle_count,fraction_of_supplied,supplied_count
+paper1_equal_volume_df0p1_b601_r601,0.1,0,static route nominally passable,3000,1.0,3000
+paper1_equal_volume_df0p1_b601_r601,0.1,1,entered packed section,2759,0.9196666666666666,3000
+paper1_equal_volume_df0p1_b601_r601,0.1,2,maximum depth >= 0.25 dp,1850,0.6166666666666667,3000
+paper1_equal_volume_df0p1_b601_r601,0.1,3,maximum depth >= 0.5 dp,1333,0.44433333333333336,3000
+paper1_equal_volume_df0p1_b601_r601,0.1,4,maximum depth >= 1 dp,867,0.289,3000
+paper1_equal_volume_df0p1_b601_r601,0.1,5,maximum depth >= 2 dp,175,0.058333333333333334,3000
+paper1_equal_volume_df0p1_b601_r601,0.1,6,inside bed at terminal frame,1917,0.639,3000
+paper1_equal_volume_df0p1_b601_r601,0.1,7,crossed physical outlet,0,0.0,3000
+paper1_equal_volume_df0p2_b601_r601,0.2,0,static route nominally passable,340,0.9066666666666666,375
+paper1_equal_volume_df0p2_b601_r601,0.2,1,entered packed section,137,0.36533333333333334,375
+paper1_equal_volume_df0p2_b601_r601,0.2,2,maximum depth >= 0.25 dp,54,0.144,375
+paper1_equal_volume_df0p2_b601_r601,0.2,3,maximum depth >= 0.5 dp,21,0.056,375
+paper1_equal_volume_df0p2_b601_r601,0.2,4,maximum depth >= 1 dp,5,0.013333333333333334,375
+paper1_equal_volume_df0p2_b601_r601,0.2,5,maximum depth >= 2 dp,0,0.0,375
+paper1_equal_volume_df0p2_b601_r601,0.2,6,inside bed at terminal frame,98,0.2613333333333333,375
+paper1_equal_volume_df0p2_b601_r601,0.2,7,crossed physical outlet,0,0.0,375

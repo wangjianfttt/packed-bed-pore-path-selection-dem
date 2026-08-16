@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "status": "complete_terminal_p4_r_validation",
+  "backend": "R_only",
+  "terminal_mode": true,
+  "completed_case_count": 5,
+  "check_count": 11,
+  "checks": {
+    "exact_five_case_design": true,
+    "unique_run_ids": true,
+    "profiles_cover_all_cases": true,
+    "result_values_finite": true,
+    "inventory_partition_closed": true,
+    "insertion_completion_minimum_0p95": true,
+    "resolution_two_complete_triplets": true,
+    "resolution_values_finite": true,
+    "topology_two_complete_triplets": true,
+    "topology_values_finite": true,
+    "clean_euler_nonzero": true
+  },
+  "all_checks_passed": true,
+  "maximum_inventory_partition_error": 1.1102230246251565e-16,
+  "minimum_inventory_partition_sum": 0.99999999999999989,
+  "resolution_50_to_25_absolute_differences": {
+    "paper1_clogging_df0p2_ug0p5_n30000": {
+      "combined_porosity": 0.0012099766698926984,
+      "connectivity_loss": 1.7202339149912597e-05,
+      "max_local_porosity_loss": 0.00043918745689264238,
+      "max_axial_connected_area_loss": 0.00043918745689264238,
+      "bottleneck_connected_area_loss": 0.00039664198175473619,
+      "kozeny_carman_viscous_resistance_ratio": 8.2566296494501756e-05
+    },
+    "paper1_clogging_df0p1_ug0p5_n30000": {
+      "combined_porosity": 0.001226043973799551,
+      "connectivity_loss": 0.00010334931084711105,
+      "max_local_porosity_loss": 0.00068066246672604525,
+      "max_axial_connected_area_loss": 0.002905833654692408,
+      "bottleneck_connected_area_loss": 0.0001883860268679198,
+      "kozeny_carman_viscous_resistance_ratio": 0.00024098986418286117
+    }
+  },
+  "topology_resolution_values": {
+    "b401_df0p1_n30000": {
+      "voxel_size_um": [25, 50, 100],
+      "delta_interface_box_dimension": [0.00096759725551986964, 0.00099267493334087575, 0.00086233368965338286],
+      "relative_abs_euler_change_percent": [38.46291723094081, 8.9361891219338787, 1.0382654858941534]
+    },
+    "b401_df0p2_n30000": {
+      "voxel_size_um": [25, 50, 100],
+      "delta_interface_box_dimension": [0.00046356167260919179, 0.00047918135530755634, 0.00051135144629554929],
+      "relative_abs_euler_change_percent": [10.889827132956265, 7.3897973693565584, 0.61779145427638538]
+    }
+  },
+  "topology_descriptor_interpretation": "Interface and Euler panels are secondary numerical diagnostics. Quantitative interpretation requires both resolution and grid-origin stability; a plotted value alone is not evidence of a topological phase transition.",
+  "scope": "R independently checks the completed five-case P4 table, particle inventory partition, 100/50/25 um CT convergence inputs and two topology triplets."
+}

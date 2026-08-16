@@ -1,0 +1,8 @@
+run_id,formal_event_count,top_lid_event_count,top_lid_events_with_upstream_exposure,other_wall_event_count,other_wall_events_with_upstream_top_lid_exposure
+paper1_rescue_open_df0p0175_ug2p5_b401_r401_t0p04,4,2,2,2,2
+paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04,24,20,20,4,2
+paper1_rescue_open_df0p0225_ug3_b401_r401_t0p04,2,2,2,0,0
+paper1_rescue_open_df0p025_ug2p5_b401_r401_t0p04,1,0,0,1,0
+paper1_rescue_open_df0p025_ug3_b401_r401_t0p04,2,1,1,1,0
+paper1_rescue_open_df0p02_ug2p5_b401_r401_t0p04,1,0,0,1,0
+paper1_rescue_open_df0p02_ug3_b401_r401_t0p04,8,5,5,3,1

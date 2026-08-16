@@ -1,0 +1,36 @@
+{
+  "status": "matched_time_running_snapshot",
+  "common_timestep": 48600000,
+  "elapsed_time_s": 0.024300000000000002,
+  "solver_completion_fraction": 0.6,
+  "case_count": 3,
+  "bed_rms_displacement_over_dp_range": [
+    0.001306856677624685,
+    0.007945821451390203
+  ],
+  "bed_q95_displacement_over_dp_range": [
+    6.532581556332648e-05,
+    0.016241441516077832
+  ],
+  "bed_max_displacement_over_dp_range": [
+    0.08319685054676954,
+    0.14544661806761683
+  ],
+  "maximum_fraction_above_0p01_dp": 0.0898,
+  "component_rms_displacement_over_dp_ranges": {
+    "x": [
+      0.0007871164405498466,
+      0.0039303801292415105
+    ],
+    "y": [
+      0.0009684746472821708,
+      0.0035645111632049294
+    ],
+    "z": [
+      0.00038778723862453854,
+      0.005914596414331549
+    ]
+  },
+  "maximum_abs_center_of_mass_shift_over_dp": 0.001881576729821326,
+  "scope": "Matched-time intermediate bed motion only; transport sensitivity requires completed dynamic and frozen trajectories."
+}

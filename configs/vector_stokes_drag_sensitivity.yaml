@@ -1,0 +1,19 @@
+gas_viscosity_pa_s: 1.96e-5
+observation_time_s: 0.04
+run_steps: 81000000
+acceptance:
+  max_abs_delta_btc: 0.05
+  max_abs_relative_rmst_change: 0.15
+cases:
+  - df_over_dp: 0.025
+    gas_velocity_m_s: 1.0
+    source_run_id: paper1_rescue_open_df0p025_ug1_b401_r401_t0p04
+    role: low_drive_large_fine
+  - df_over_dp: 0.0225
+    gas_velocity_m_s: 2.0
+    source_run_id: paper1_rescue_open_df0p0225_ug2_b401_r401_t0p12
+    role: central_parameter_point
+  - df_over_dp: 0.0175
+    gas_velocity_m_s: 3.0
+    source_run_id: paper1_rescue_open_df0p0175_ug3_b401_r401_t0p04
+    role: high_drive_small_fine

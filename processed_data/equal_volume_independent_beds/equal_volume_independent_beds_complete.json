@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-07-16T02:50:45.735684+00:00",
+  "files": {
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_volume_independent_beds/equal_volume_independent_beds.csv": "2dd621aae58cad43502a82e25bd4ae07c3dcc23ff8003342af6ccfb2bc8b4ba2",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_volume_independent_beds/equal_volume_independent_beds_summary.json": "aa03e3cab54ea2eaae6d7bd171c5b6f68396ad10c7ec2211859ad8a3a104c95c",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_volume_independent_beds/b501/equal_volume_combined_summary.json": "07af60a0f74721c644fd3ff62de61e8cd283f5249c487a8cd4c53a85a4f5a9fd",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_volume_independent_beds/b601/equal_volume_combined_summary.json": "702ba7ae8897d7b6cb1bfdc0a7015c339299a4af48544b9cd38c22c23f3e5976",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_volume_independent_beds/b501/stage_bottleneck_decomposition.json": "b133f0d17e133612156d4d86080caf993cccef5b7d605c4744c2fa1a17375028",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_volume_independent_beds/b601/stage_bottleneck_decomposition.json": "4b041d4af8201b64305fa1860ac50592377e92120438bc141dd9494a5d689991",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_volume_independent_beds/equal_volume_independent_beds.pdf": "9eb67a6f821978c6a4879a66c8c6f9c70b41e5e664c0ac59eeb3b4a26a0b6023",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/equal_volume_independent_beds/equal_volume_independent_beds.tiff": "c3dc2f0b9220584b31d0c921485b0b28be4b3795b5e346026ab16590996d06bc",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/static_geometry_transfer_df0p1/static_geometry_transfer_summary.json": "a97d9ded245d5690ffbc179a186382fba675924cb044e8c34d1c72a10148e42f",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/cross_bed_entry_mechanisms_df0p2/cross_bed_entry_mechanisms.json": "247e2ce2f6880bedd68f38613b4631b7428f416f6dcaaebd5e1779fb785e465f",
+    "/data1/wangjian/fractional_dem_project/cases/clogging_scan/paper1_rescue_revision/analysis_results/static_geometry_transfer_df0p2/static_geometry_transfer_summary.json": "869c3c27f2df7cdf6d507a5ba063825f72ea717f5539ddac5a3bf81ab1199d69"
+  }
+}

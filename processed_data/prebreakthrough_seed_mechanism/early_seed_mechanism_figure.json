@@ -1,0 +1,77 @@
+{
+  "schema_version": 2,
+  "status": "complete_bounded_prebreakthrough_mechanism",
+  "backend": "R_only",
+  "created_at_utc": "2026-08-16T03:30:13.975826+00:00",
+  "r_script": {
+    "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/scripts/render_completed_mechanism_figures.R",
+    "bytes": 63555,
+    "sha256": "cc6f667df122b78988bec8ab966c676a2969ebcd8704515156dbb76f5801bf4e"
+  },
+  "panel_count": 4,
+  "case_count": 7,
+  "release_seed_case_count": 5,
+  "packed_bed_case_count": 3,
+  "common_frame_count": 25,
+  "outlet_event_observed": false,
+  "scope": "Pre-breakthrough case-level path-selection evidence; not terminal BTC uncertainty and not an independent-particle confidence interval.",
+  "input_sha256": {
+    "summary": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_seed_variability_summary.json",
+      "bytes": 9921,
+      "sha256": "e37494b7ef344aa92d1470c05d1d910ebee16040a3406adfb3e628030d815f4c"
+    },
+    "endpoint_cases": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_seed_variability.csv",
+      "bytes": 3164,
+      "sha256": "7e0b010aa61e69460c158a19e45c42997890397d62c3fef8c02acdab7898d560"
+    },
+    "evolution_cases": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_seed_evolution_cases.csv",
+      "bytes": 73427,
+      "sha256": "4360848e968437ae4e91e6a537e58f91251ce6f7ae365691bd13f47cd5cd4aaf"
+    },
+    "evolution_metrics": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_seed_evolution_metrics.csv",
+      "bytes": 37113,
+      "sha256": "abc06c3b061dd54fa0cacbeb0321097884e4137590399e9bd01136c9e476b429"
+    },
+    "persistence": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_leading_cohort_persistence.csv",
+      "bytes": 15727,
+      "sha256": "d324e8abdab2da5aac3115d2c62b39c8948253e1a468dbdb8cd780313727b598"
+    },
+    "membership": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/partial/seed_variability_evolution_20260723_19p44ms/partial_leading_cohort_membership.csv",
+      "bytes": 493281,
+      "sha256": "bd3c372f757727da461a973e2c6464c55002c7f1a3225ec19767db43f1e20824"
+    }
+  },
+  "output_sha256": {
+    "pdf": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_seed_mechanism/early_seed_mechanism.pdf",
+      "bytes": 27873,
+      "sha256": "28007cf81a31eb19c3e84b398b41abe271758c690ca2deeeed137c16ed8b94e9"
+    },
+    "eps": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_seed_mechanism/early_seed_mechanism.eps",
+      "bytes": 83781,
+      "sha256": "a29c761bc055abcfb256d65c519369fb81bf76557afb09e47b46276f05beb28c"
+    },
+    "tiff": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_seed_mechanism/early_seed_mechanism.tiff",
+      "bytes": 477206,
+      "sha256": "9e40c5418c6854e5f170388289d099468aa8a2ce375efc31669f4d267400e386"
+    },
+    "png": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_seed_mechanism/early_seed_mechanism.png",
+      "bytes": 175048,
+      "sha256": "ac2c62cdabd22cfbe457ba7035c203397c65e2d931830d8b83493ed3f8190bf1"
+    },
+    "svg": {
+      "path": "USER_HOME/Library/CloudStorage/SynologyDrive-mac/\u8bba\u6587\u76f8\u5173/\u5206\u6570\u9636\u6a21\u578b\u7814\u7a76/project/papers/paper1_dem_breakthrough/paper1_rescue_revision/results/production/early_seed_mechanism/early_seed_mechanism.svg",
+      "bytes": 41159,
+      "sha256": "b948e6e6a9ffa259233949c6c9a285ba1faf6578fb224cc1c8c06ab7791c925f"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "route": "stop_parameter_matrix_and_report_bounded_disagreement",
+  "selected_run_id": "kikuchi2015_disp_b401_n6000_e0p5_cv1p0_dynamicbed",
+  "selected_bed_mode": "dynamic",
+  "selected_particle_count": 6000,
+  "selected_observation_end_time_s": 0.8,
+  "selected_observation_kind": "bounded_collection_conditional_radial_profile",
+  "source_terminal_collection_fraction_reported": false,
+  "absolute_crossing_fraction_is_source_validation_target": false,
+  "profile_stability_passed": true,
+  "experiment_shape_agreement_passed": false,
+  "external_profile_evidence_status": "stable_bounded_disagreement",
+  "external_profile_validation_supported": false,
+  "profile_based_parameter_tuning_used": false,
+  "bed_treatment_sensitivity_available": false
+}

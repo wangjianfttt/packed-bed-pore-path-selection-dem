@@ -1,0 +1,320 @@
+{
+  "paper1_clogging_df0p1_ug0p5_n3000": {
+    "df_over_dp": 0.1,
+    "supplied_count": 3000,
+    "stages": [
+      {
+        "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+        "df_over_dp": 0.1,
+        "stage_order": 0,
+        "stage": "static route nominally passable",
+        "particle_count": 2997,
+        "fraction_of_supplied": 0.999,
+        "supplied_count": 3000
+      },
+      {
+        "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+        "df_over_dp": 0.1,
+        "stage_order": 1,
+        "stage": "entered packed section",
+        "particle_count": 2775,
+        "fraction_of_supplied": 0.925,
+        "supplied_count": 3000
+      },
+      {
+        "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+        "df_over_dp": 0.1,
+        "stage_order": 2,
+        "stage": "maximum depth >= 0.25 dp",
+        "particle_count": 1793,
+        "fraction_of_supplied": 0.5976666666666667,
+        "supplied_count": 3000
+      },
+      {
+        "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+        "df_over_dp": 0.1,
+        "stage_order": 3,
+        "stage": "maximum depth >= 0.5 dp",
+        "particle_count": 1286,
+        "fraction_of_supplied": 0.42866666666666664,
+        "supplied_count": 3000
+      },
+      {
+        "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+        "df_over_dp": 0.1,
+        "stage_order": 4,
+        "stage": "maximum depth >= 1 dp",
+        "particle_count": 879,
+        "fraction_of_supplied": 0.293,
+        "supplied_count": 3000
+      },
+      {
+        "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+        "df_over_dp": 0.1,
+        "stage_order": 5,
+        "stage": "maximum depth >= 2 dp",
+        "particle_count": 186,
+        "fraction_of_supplied": 0.062,
+        "supplied_count": 3000
+      },
+      {
+        "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+        "df_over_dp": 0.1,
+        "stage_order": 6,
+        "stage": "inside bed at terminal frame",
+        "particle_count": 1936,
+        "fraction_of_supplied": 0.6453333333333333,
+        "supplied_count": 3000
+      },
+      {
+        "run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+        "df_over_dp": 0.1,
+        "stage_order": 7,
+        "stage": "crossed physical outlet",
+        "particle_count": 0,
+        "fraction_of_supplied": 0.0,
+        "supplied_count": 3000
+      }
+    ]
+  },
+  "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume": {
+    "df_over_dp": 0.2,
+    "supplied_count": 375,
+    "stages": [
+      {
+        "run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+        "df_over_dp": 0.2,
+        "stage_order": 0,
+        "stage": "static route nominally passable",
+        "particle_count": 338,
+        "fraction_of_supplied": 0.9013333333333333,
+        "supplied_count": 375
+      },
+      {
+        "run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+        "df_over_dp": 0.2,
+        "stage_order": 1,
+        "stage": "entered packed section",
+        "particle_count": 120,
+        "fraction_of_supplied": 0.32,
+        "supplied_count": 375
+      },
+      {
+        "run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+        "df_over_dp": 0.2,
+        "stage_order": 2,
+        "stage": "maximum depth >= 0.25 dp",
+        "particle_count": 35,
+        "fraction_of_supplied": 0.09333333333333334,
+        "supplied_count": 375
+      },
+      {
+        "run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+        "df_over_dp": 0.2,
+        "stage_order": 3,
+        "stage": "maximum depth >= 0.5 dp",
+        "particle_count": 18,
+        "fraction_of_supplied": 0.048,
+        "supplied_count": 375
+      },
+      {
+        "run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+        "df_over_dp": 0.2,
+        "stage_order": 4,
+        "stage": "maximum depth >= 1 dp",
+        "particle_count": 4,
+        "fraction_of_supplied": 0.010666666666666666,
+        "supplied_count": 375
+      },
+      {
+        "run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+        "df_over_dp": 0.2,
+        "stage_order": 5,
+        "stage": "maximum depth >= 2 dp",
+        "particle_count": 0,
+        "fraction_of_supplied": 0.0,
+        "supplied_count": 375
+      },
+      {
+        "run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+        "df_over_dp": 0.2,
+        "stage_order": 6,
+        "stage": "inside bed at terminal frame",
+        "particle_count": 78,
+        "fraction_of_supplied": 0.208,
+        "supplied_count": 375
+      },
+      {
+        "run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+        "df_over_dp": 0.2,
+        "stage_order": 7,
+        "stage": "crossed physical outlet",
+        "particle_count": 0,
+        "fraction_of_supplied": 0.0,
+        "supplied_count": 375
+      }
+    ]
+  },
+  "pair_comparison": {
+    "smaller_run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+    "larger_run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+    "larger_to_smaller_stage_fraction_ratio": {
+      "static route nominally passable": 0.9022355689022356,
+      "entered packed section": 0.3459459459459459,
+      "maximum depth >= 0.25 dp": 0.15616285554935863,
+      "maximum depth >= 0.5 dp": 0.11197511664074651,
+      "maximum depth >= 1 dp": 0.03640500568828214,
+      "maximum depth >= 2 dp": 0.0,
+      "inside bed at terminal frame": 0.32231404958677684,
+      "crossed physical outlet": null
+    },
+    "comparison_basis": "equal_supplied_fine_solid_volume",
+    "smaller_supplied_fine_solid_volume_proxy": 3.000000000000001,
+    "larger_supplied_fine_solid_volume_proxy": 3.000000000000001,
+    "relative_supplied_volume_difference": 0.0,
+    "interpretation": "The size contrast amplifies sequentially from static route availability to realized entry and finite penetration depth.",
+    "scope": "Exact supplied-fine-solid-volume comparison in one common bed; particle size still changes Stokes response, collision geometry, and particle count."
+  },
+  "sampling_scope": "Maximum depth and entry are based on saved particle-centre frames; between-frame excursions are not reconstructed.",
+  "conditional_transitions": {
+    "interval_scope": "Wilson intervals describe finite particles in one DEM realization, not independent packed-bed replication.",
+    "runs": {
+      "paper1_clogging_df0p1_ug0p5_n3000": {
+        "df_over_dp": 0.1,
+        "transitions": {
+          "passable static route -> entry": {
+            "source_count": 2997,
+            "success_count": 2772,
+            "conditional_probability": 0.924924924924925,
+            "wilson_lower": 0.9149371119026484,
+            "wilson_upper": 0.9338248220253607
+          },
+          "non-passable static route -> entry": {
+            "source_count": 3,
+            "success_count": 3,
+            "conditional_probability": 1.0,
+            "wilson_lower": 0.4385029682449546,
+            "wilson_upper": 1.0
+          },
+          "entry -> 0.25 dp": {
+            "source_count": 2775,
+            "success_count": 1793,
+            "conditional_probability": 0.6461261261261261,
+            "wilson_lower": 0.628144311023164,
+            "wilson_upper": 0.6637039329368127
+          },
+          "0.25 dp -> 0.5 dp": {
+            "source_count": 1793,
+            "success_count": 1286,
+            "conditional_probability": 0.7172336865588399,
+            "wilson_lower": 0.6959413687010755,
+            "wilson_upper": 0.7375971586831237
+          },
+          "0.5 dp -> 1 dp": {
+            "source_count": 1286,
+            "success_count": 879,
+            "conditional_probability": 0.6835147744945568,
+            "wilson_lower": 0.6575800614284036,
+            "wilson_upper": 0.7083563850799534
+          },
+          "1 dp -> 2 dp": {
+            "source_count": 879,
+            "success_count": 186,
+            "conditional_probability": 0.21160409556313994,
+            "wilson_lower": 0.18588707932451826,
+            "wilson_upper": 0.23983087384313867
+          }
+        }
+      },
+      "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume": {
+        "df_over_dp": 0.2,
+        "transitions": {
+          "passable static route -> entry": {
+            "source_count": 338,
+            "success_count": 113,
+            "conditional_probability": 0.3343195266272189,
+            "wilson_lower": 0.2861375685373048,
+            "wilson_upper": 0.3862251683104006
+          },
+          "non-passable static route -> entry": {
+            "source_count": 37,
+            "success_count": 7,
+            "conditional_probability": 0.1891891891891892,
+            "wilson_lower": 0.09479978730312018,
+            "wilson_upper": 0.3420469692983842
+          },
+          "entry -> 0.25 dp": {
+            "source_count": 120,
+            "success_count": 35,
+            "conditional_probability": 0.2916666666666667,
+            "wilson_lower": 0.2178156362103854,
+            "wilson_upper": 0.3784423497974078
+          },
+          "0.25 dp -> 0.5 dp": {
+            "source_count": 35,
+            "success_count": 18,
+            "conditional_probability": 0.5142857142857142,
+            "wilson_lower": 0.35568804595868564,
+            "wilson_upper": 0.6700576399749026
+          },
+          "0.5 dp -> 1 dp": {
+            "source_count": 18,
+            "success_count": 4,
+            "conditional_probability": 0.2222222222222222,
+            "wilson_lower": 0.09000928108601694,
+            "wilson_upper": 0.45214584316212625
+          },
+          "1 dp -> 2 dp": {
+            "source_count": 4,
+            "success_count": 0,
+            "conditional_probability": 0.0,
+            "wilson_lower": 0.0,
+            "wilson_upper": 0.4898908364545973
+          }
+        }
+      }
+    },
+    "pair_comparison": {
+      "smaller_run_id": "paper1_clogging_df0p1_ug0p5_n3000",
+      "larger_run_id": "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume",
+      "larger_to_smaller_conditional_probability_ratio": {
+        "passable static route -> entry": 0.3614558518404672,
+        "non-passable static route -> entry": 0.1891891891891892,
+        "entry -> 0.25 dp": 0.4514082543223648,
+        "0.25 dp -> 0.5 dp": 0.7170406576316374,
+        "0.5 dp -> 1 dp": 0.3251169257995196,
+        "1 dp -> 2 dp": 0.0
+      }
+    }
+  },
+  "static_route_entry_association": {
+    "scope": "Particle-level association within each fixed bed and release; not replication uncertainty across independently packed beds.",
+    "interpretation": "A small entry-probability difference, odds ratio near one, and Matthews correlation near zero indicate that the nearest binary static-route label alone does not predict realized entry.",
+    "runs": {
+      "paper1_clogging_df0p1_ug0p5_n3000": {
+        "passable_and_entered": 2772,
+        "passable_and_not_entered": 225,
+        "nonpassable_and_entered": 3,
+        "nonpassable_and_not_entered": 0,
+        "entry_probability_if_passable": 0.924924924924925,
+        "entry_probability_if_nonpassable": 1.0,
+        "entry_probability_difference": -0.07507507507507505,
+        "fisher_odds_ratio": 0.0,
+        "fisher_two_sided_p": 1.0,
+        "matthews_correlation": -0.009009009009009009
+      },
+      "paper1_clogging_df0p2_ug0p5_n375_equal_solid_volume": {
+        "passable_and_entered": 113,
+        "passable_and_not_entered": 225,
+        "nonpassable_and_entered": 7,
+        "nonpassable_and_not_entered": 30,
+        "entry_probability_if_passable": 0.3343195266272189,
+        "entry_probability_if_nonpassable": 0.1891891891891892,
+        "entry_probability_difference": 0.14513033743802972,
+        "fisher_odds_ratio": 2.1523809523809523,
+        "fisher_two_sided_p": 0.09385819133593273,
+        "matthews_correlation": 0.09278049900220857
+      }
+    }
+  }
+}
